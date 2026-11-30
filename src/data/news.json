@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-11-29T23:19:40.074Z",
+ "generatedAt": "2026-11-30T00:21:46.382Z",
  "count": 6000,
  "dedupe": {
-  "exact": 5338,
-  "syndicated": 485,
+  "exact": 5330,
+  "syndicated": 486,
   "similar": 700,
-  "syndicatedTotal": 6489,
-  "syndicatedLeft": 1296
+  "syndicatedTotal": 6488,
+  "syndicatedLeft": 1299
  },
  "calendar": [
   {
@@ -97,52 +97,6 @@
    "title": "”ラテクマデザイン”着ぐるみのハローキティ、マイメロディたちが可愛い！ガシャポン「サンリオキャラクターズ」フロッキークリップが11月第4週発売",
    "link": "https://www.inside-games.jp/article/2026/11/16/191037.html",
    "source": "インサイド",
-   "sources": 1,
-   "categories": [],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
-   "date": "2026-11-15",
-   "precision": "day",
-   "verb": "event",
-   "label": "開催",
-   "work": "エヴァ",
-   "title": "「感動ではなく絶望しましたね」現代美術家・村上隆がアニメ業界を諦めた過去を告白 きっかけは『エヴァ』との出会い(KAI-YOU)",
-   "link": "https://news.yahoo.co.jp/articles/7523f9cfe3323c71c7883f234c8057f794372217?source=rss",
-   "source": "KAI-YOU（Yahoo!ニュース エンタメ）",
-   "sources": 2,
-   "categories": [
-    "movie",
-    "event",
-    "business"
-   ],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
-   "date": "2026-11-15",
-   "precision": "day",
-   "verb": "stream",
-   "label": "配信",
-   "work": "ハズレスキルだけど大丈夫!",
-   "title": "「ピッコマ」11月のおすすめオリジナル新作第4弾！SMARTOON®3作品が11月15日から順次独占配信、『ハズレスキルだけど大丈夫！』は原作ノベルのキャンペーンも",
-   "link": "https://nijimen.kusuguru.co.jp/topics/658717",
-   "source": "にじめん",
-   "sources": 1,
-   "categories": [],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
-   "date": "2026-11-15",
-   "precision": "day",
-   "verb": "broadcast",
-   "label": "放送",
-   "work": "イノセンス",
-   "title": "アニメ『イノセンス』が11月15日19時からBS12で無料放送",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvSWo2Z25CMTZSbURaVENQMjhJN1lQUGZSQVlqbWludGpYbm5FeDBmLVhPTUNpX09IN2MzVFpDV1g2dG1wREVNSXJacHRPLXdVRFRpaGdqN0g?oc=5",
-   "source": "電ファミニコゲーマー",
    "sources": 1,
    "categories": [],
    "platforms": [],
@@ -1572,6 +1526,20 @@
    "title": "「ハウルの動く城」カルシファーの暖炉が万年カレンダーに！回して色を変えられる色円盤の壁掛け時計も11月21日発売",
    "link": "https://nijimen.kusuguru.co.jp/topics/660366",
    "source": "にじめん",
+   "sources": 1,
+   "categories": [],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-11-21",
+   "precision": "day",
+   "verb": "release",
+   "label": "発売",
+   "work": null,
+   "title": "「がんこちゃん」 「おじゃる丸」 「ニャンちゅう」がしまむらに大集合！かわいい巾着付きソックスが11月21日発売",
+   "link": "https://www.inside-games.jp/article/2026/11/17/191091.html",
+   "source": "インサイド",
    "sources": 1,
    "categories": [],
    "platforms": [],
@@ -9227,11 +9195,11 @@
    "name": "コミックナタリー",
    "kind": "specialist",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
-   "archived": 893,
-   "accepted": 891
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
+   "archived": 892,
+   "accepted": 890
   },
   {
    "id": "lisani",
@@ -9249,9 +9217,9 @@
    "name": "声優グランプリ",
    "kind": "specialist",
    "lang": "ja",
-   "ok": false,
-   "error": "Request timed out after 30000ms",
-   "fetched": 0,
+   "ok": true,
+   "error": null,
+   "fetched": 10,
    "archived": 47,
    "accepted": 47
   },
@@ -9260,9 +9228,9 @@
    "name": "アニメーションビジネス・ジャーナル",
    "kind": "specialist",
    "lang": "ja",
-   "ok": false,
-   "error": "Request timed out after 30000ms",
-   "fetched": 0,
+   "ok": true,
+   "error": null,
+   "fetched": 10,
    "archived": 5,
    "accepted": 5
   },
@@ -9274,28 +9242,28 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 1779,
-   "accepted": 669
+   "archived": 1778,
+   "accepted": 668
   },
   {
    "id": "gnews-anime",
    "name": "Googleニュース「アニメ」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
-   "archived": 5072,
-   "accepted": 4789
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
+   "archived": 5065,
+   "accepted": 4782
   },
   {
    "id": "gnews-tvanime",
    "name": "Googleニュース「TVアニメ 放送」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
    "archived": 1209,
    "accepted": 1144
   },
@@ -9304,20 +9272,20 @@
    "name": "Googleニュース「劇場版 アニメ」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 79,
-   "archived": 804,
-   "accepted": 725
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
+   "archived": 799,
+   "accepted": 720
   },
   {
    "id": "gnews-seiyu",
    "name": "Googleニュース「声優」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
    "archived": 2451,
    "accepted": 2179
   },
@@ -9326,9 +9294,9 @@
    "name": "映画ナタリー",
    "kind": "general",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
    "archived": 1129,
    "accepted": 176
   },
@@ -9340,8 +9308,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1638,
-   "accepted": 843
+   "archived": 1636,
+   "accepted": 844
   },
   {
    "id": "4gamer",
@@ -9351,7 +9319,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1056,
+   "archived": 1053,
    "accepted": 97
   },
   {
@@ -9362,8 +9330,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1106,
-   "accepted": 270
+   "archived": 1105,
+   "accepted": 269
   },
   {
    "id": "gamespark",
@@ -9396,7 +9364,7 @@
    "error": null,
    "fetched": 50,
    "archived": 29502,
-   "accepted": 3477
+   "accepted": 3480
   },
   {
    "id": "prtimes",
@@ -9406,7 +9374,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 26738,
+   "archived": 26736,
    "accepted": 470
   },
   {
@@ -9444,6 +9412,182 @@
   }
  ],
  "items": [
+  {
+   "title": "「ちいかわ」イベント商品、アレルギー表示に誤り 謝罪 乳・大豆の記載漏れ「速やかに医療機関に」(スポニチアネックス)",
+   "summary": "人気キャラクター「ちいかわ」の期間限定イベント「ちいかわクリスマスマーケット」は29日、公式Xを更新。会場で提供した「シュワっとシャンメリー」の商品情報に誤りがあったと発表し、謝罪した。 公式サイトに",
+   "link": "https://news.yahoo.co.jp/articles/bdc3b9de51885f713305474d26f75fc456cdc8e2?source=rss",
+   "pubDate": "2026-11-30T00:08:13.000Z",
+   "firstSeen": "2026-11-30T00:21:07.591Z",
+   "image": null,
+   "source": "スポニチアネックス（Yahoo!ニュース エンタメ）",
+   "sourceId": "yahoo-ent",
+   "syndicated": true,
+   "kind": "general",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "event",
+    "trouble"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "スポニチアネックス（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/bdc3b9de51885f713305474d26f75fc456cdc8e2?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "レーサーと電撃婚から1年、ご報告ショットの〝元オートの女神〟上川瑠佳に反響「可愛いに決まってる」「おめでとう」(西スポWEB OTTO!)",
+   "summary": "オートレース選手と電撃婚したタレントの報告ショットが話題を呼んでいる。【写真あり】レーサーと電撃婚から1年、ご報告ショット",
+   "link": "https://news.yahoo.co.jp/articles/7a1b144d47882462ba0ea7645c897b9bc72af734?source=rss",
+   "pubDate": "2026-11-30T00:00:39.000Z",
+   "firstSeen": "2026-11-30T00:21:07.591Z",
+   "image": null,
+   "source": "西スポWEB OTTO!（Yahoo!ニュース エンタメ）",
+   "sourceId": "yahoo-ent",
+   "syndicated": true,
+   "kind": "general",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "西スポWEB OTTO!（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/7a1b144d47882462ba0ea7645c897b9bc72af734?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "氷川きよし「おじゃる丸」に2日連続声優出演、本人役で弾き語り＆おばあさんの魔法使い役(音楽ナタリー)",
+   "summary": "氷川きよしが12月8日と9日にNHK Eテレで放送されるテレビアニメ「おじゃる丸」に2日連続で声優として出演する。【画像】アニメキャラクターになった氷川きよし第29シリーズのエンディングテーマを担当し",
+   "link": "https://news.yahoo.co.jp/articles/a96eca36ad1116800ee5d4be46ab678a179730c8?source=rss",
+   "pubDate": "2026-11-29T23:35:11.000Z",
+   "firstSeen": "2026-11-30T00:21:07.591Z",
+   "image": null,
+   "source": "音楽ナタリー（Yahoo!ニュース エンタメ）",
+   "sourceId": "yahoo-ent",
+   "syndicated": true,
+   "kind": "general",
+   "lang": "ja",
+   "score": 21,
+   "categories": [
+    "cast",
+    "music"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "音楽ナタリー（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/a96eca36ad1116800ee5d4be46ab678a179730c8?source=rss",
+     "syndicated": true
+    },
+    {
+     "name": "コミックナタリー（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/906b866633e18383e96645a9b9cc3cfd6de4c799?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "「おじゃる丸」氷川きよしがゲスト声優として2日連続出演！ 本人役＆魔法使い役にチャレンジ「おばあさん役は一番得意」",
+   "summary": "",
+   "link": "https://animeanime.jp/article/2026/11/30/105203.html",
+   "pubDate": "2026-11-29T23:35:03.000Z",
+   "firstSeen": "2026-11-30T00:21:07.591Z",
+   "image": null,
+   "source": "アニメ！アニメ！",
+   "sourceId": "animeanime",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 18,
+   "categories": [
+    "cast"
+   ],
+   "works": [
+    "おじゃる丸",
+    "おばあさん役は一番得意"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "アニメ！アニメ！",
+     "sourceId": "animeanime",
+     "link": "https://animeanime.jp/article/2026/11/30/105203.html"
+    },
+    {
+     "name": "アニメ！アニメ！（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/2085c34782c2f49e5f61676a851665c2cafad37a?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "氷川きよし、『おじゃる丸』で本人＆おばあさんの2役「一番得意なのは、おばあさん」(オリコン)",
+   "summary": "歌手の氷川きよしが、NHK・Eテレで放送中のテレビアニメ『おじゃる丸』に、12月8日、9日の2日連続で声優として出演することが決定した。8日は本人役として弾き語りを披露し、9日はヘンテコなおばあさんの",
+   "link": "https://news.yahoo.co.jp/articles/a63b3837df27c3f9b035a5302217081b17df1191?source=rss",
+   "pubDate": "2026-11-29T23:35:00.000Z",
+   "firstSeen": "2026-11-30T00:21:07.591Z",
+   "image": null,
+   "source": "オリコン（Yahoo!ニュース エンタメ）",
+   "sourceId": "yahoo-ent",
+   "syndicated": true,
+   "kind": "general",
+   "lang": "ja",
+   "score": 14,
+   "categories": [
+    "cast"
+   ],
+   "works": [
+    "おじゃる丸"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "オリコン（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/a63b3837df27c3f9b035a5302217081b17df1191?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "家族を起こさず夜中に小腹を満たしたい…トマトを使った簡単“レンチン”料理に「これ絶対作ってみたい」【漫画】(WEBザテレビジョン)",
+   "summary": "コミックの映像化や、ドラマのコミカライズなどが多い今、エンタメ好きとしてチェックしておきたいホットなマンガ情報をお届けする「ザテレビジョンマンガ部」。今回は、WEB漫画サイト「コミックエッセイ劇場」で",
+   "link": "https://news.yahoo.co.jp/articles/c14710613238eeb90f402518cc2936d24f75e217?source=rss",
+   "pubDate": "2026-11-29T23:30:00.000Z",
+   "firstSeen": "2026-11-30T00:21:07.591Z",
+   "image": null,
+   "source": "WEBザテレビジョン（Yahoo!ニュース エンタメ）",
+   "sourceId": "yahoo-ent",
+   "syndicated": true,
+   "kind": "general",
+   "lang": "ja",
+   "score": 5,
+   "categories": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "WEBザテレビジョン（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/c14710613238eeb90f402518cc2936d24f75e217?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
   {
    "title": "“本格落語ストーリー”新章突入 TVアニメ「あかね噺」第2期、ABEMAにて最速無料配信(WEBザテレビジョン)",
    "summary": "ABEMAが、2027年冬の新作アニメ「あかね噺」第2期を、2027年1月9日(土)夜24:00より最速無料配信することを発表した。【動画】TVアニメ『あかね噺』第2期ティザーPV■朱音をはじめとする",
@@ -160253,6 +160397,30 @@
    ]
   },
   {
+   "title": "「がんこちゃん」 「おじゃる丸」 「ニャンちゅう」がしまむらに大集合！かわいい巾着付きソックスが11月21日発売",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/11/17/191091.html",
+   "pubDate": "2026-11-17T03:45:03.000Z",
+   "firstSeen": "2026-11-17T04:19:00.690Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "general",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/11/17/191091.html"
+    }
+   ]
+  },
+  {
    "title": "「サンリオキャラクターズ」をふわふわ生地で表現！ボールチェーン付きの「缶チャーム」全12種が12月7日発売",
    "summary": "",
    "link": "https://www.inside-games.jp/article/2026/11/17/191090.html",
@@ -160702,6 +160870,32 @@
      "sourceId": "yahoo-ent",
      "link": "https://news.yahoo.co.jp/articles/fef9b9a2d9c05edb93b72736e4dd7b9cb4d925ee?source=rss",
      "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "『おじゃる丸』の顔入りモコモコ巾着付き！ソックス6足組が税込1,100円でしまむらに11月21日登場",
+   "summary": "おじゃる丸・がんこちゃん・ニャンちゅうの巾着付きソックス ソックス6足と巾着がセットになったアイテムです。ラインナップには、おじゃる丸のほか「ざわざわ森のがんこちゃん」のがんこちゃん、ニャンちゅうのデザインもそろいます。 注目は、セットにな…",
+   "link": "https://nijimen.kusuguru.co.jp/topics/660152",
+   "pubDate": "2026-11-17T03:09:48.000Z",
+   "firstSeen": "2026-11-17T03:18:29.697Z",
+   "image": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/11/a89a9917fad546f7a1a414ddbee34256.webp",
+   "source": "にじめん",
+   "sourceId": "nijimen",
+   "syndicated": false,
+   "kind": "general",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "works": [
+    "おじゃる丸"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "にじめん",
+     "sourceId": "nijimen",
+     "link": "https://nijimen.kusuguru.co.jp/topics/660152"
     }
    ]
   },
@@ -192424,232 +192618,6 @@
      "sourceId": "gnews-anime",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBucWgycURLM1p4bWFmRGItQlZBR1VZOHphaW5mcnFYUE5pYlUtdldkNlpBM2ZNSHNHb3lrczI3MTVmXzJpR08tWnU1dHpMZEZLd2d1bkN1SnBHUQ?oc=5",
      "via": "Googleニュース「アニメ」"
-    }
-   ]
-  },
-  {
-   "title": "Aquaman Romance Webtoon Gets Japanese Live-Action Series Premiering on December 25",
-   "summary": "Story explores main characters' changing feelings as they confront emotions they had not previously recognized",
-   "link": "https://www.animenewsnetwork.com/news/2026-11-13/aquaman-romance-webtoon-gets-japanese-live-action-series-premiering-on-december-25/.243785",
-   "pubDate": "2026-11-13T15:15:00.000Z",
-   "firstSeen": "2026-11-13T16:17:58.139Z",
-   "image": null,
-   "source": "Anime News Network",
-   "sourceId": "ann",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "stage"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Anime News Network",
-     "sourceId": "ann",
-     "link": "https://www.animenewsnetwork.com/news/2026-11-13/aquaman-romance-webtoon-gets-japanese-live-action-series-premiering-on-december-25/.243785"
-    }
-   ]
-  },
-  {
-   "title": "壬氏が爆笑！猫猫の“おもしろメイク姿”に「これはひどいｗ」「楽しそうだね!?」アニメ『薬屋のひとりごと』55話(ABEMA TIMES)",
-   "summary": "11月13日に放送されたアニメ『薬屋のひとりごと』第55話（順次放送中）では、猫猫（CV：悠木碧）が化粧でおもしろい顔を作り、壬氏（CV：大塚剛央）を爆笑させた。猫猫のインパクト抜群の顔が「なにしてん",
-   "link": "https://news.yahoo.co.jp/articles/50758b90802dc226be72e51d61972a97add267bf?source=rss",
-   "pubDate": "2026-11-13T15:12:17.000Z",
-   "firstSeen": "2026-11-13T15:17:58.410Z",
-   "image": null,
-   "source": "ABEMA TIMES（Yahoo!ニュース エンタメ）",
-   "sourceId": "yahoo-ent",
-   "syndicated": true,
-   "kind": "general",
-   "lang": "ja",
-   "score": 8,
-   "categories": [],
-   "works": [
-    "薬屋のひとりごと"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ABEMA TIMES（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/50758b90802dc226be72e51d61972a97add267bf?source=rss",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "『星のカービィ』新グッズがしまむら・アベイルで発売！お顔フード付きのルームガウンをはじめ、アパレルや寝具類など",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/11/14/190924.html",
-   "pubDate": "2026-11-13T15:10:03.000Z",
-   "firstSeen": "2026-11-13T15:17:58.410Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "general",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "goods"
-   ],
-   "works": [
-    "星のカービィ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/14/190924.html"
-    },
-    {
-     "name": "インサイド（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/6db57a6d3529f1a10b0a9b1875069e897b591ab2?source=rss",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "アニメ「正反対な君と僕」谷悠介がイケメン！キスはする？声優情報、プロフィールも解説 | アニメニュース | アニメフリークス",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TMWdHTzM3QkRpalFzY1JJNzRaNlN6NnZ6S1BOdXJramhWaExwTXZpc2VYVEV1ZFhYUEJWY3pTbUM0dGJrZUQtdUJNR181N2otTEJYdg?oc=5",
-   "pubDate": "2026-11-13T15:03:00.000Z",
-   "firstSeen": "2026-11-13T21:17:54.140Z",
-   "image": null,
-   "source": "ABEMA TIMES",
-   "sourceId": "gnews-seiyu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 16,
-   "categories": [
-    "cast"
-   ],
-   "works": [
-    "正反対な君と僕"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ABEMA TIMES",
-     "sourceId": "gnews-seiyu",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TMWdHTzM3QkRpalFzY1JJNzRaNlN6NnZ6S1BOdXJramhWaExwTXZpc2VYVEV1ZFhYUEJWY3pTbUM0dGJrZUQtdUJNR181N2otTEJYdg?oc=5",
-     "via": "Googleニュース「声優」"
-    }
-   ]
-  },
-  {
-   "title": "異世界転生騒動記 (アニメ) | 無料動画・見逃し配信を見るなら",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBjMTExZl9Va09fT2JHUHlCXzJ4VDFfaTJPc25yalU5SmtyT0VvS0lJaFVhdzJ2ek5kNDdfTXlocUY2OHhEc0pjcjh6bw?oc=5",
-   "pubDate": "2026-11-13T15:00:51.000Z",
-   "firstSeen": "2026-11-14T12:18:04.179Z",
-   "image": null,
-   "source": "ABEMA",
-   "sourceId": "gnews-anime",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ABEMA",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBjMTExZl9Va09fT2JHUHlCXzJ4VDFfaTJPc25yalU5SmtyT0VvS0lJaFVhdzJ2ek5kNDdfTXlocUY2OHhEc0pjcjh6bw?oc=5",
-     "via": "Googleニュース「アニメ」"
-    }
-   ]
-  },
-  {
-   "title": "アニメ映画監督・富野由悠季さんの創作の「原点」たどる 小田原城で展覧会始まる",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxRl9qRkpuV1UzZ0lXRGdXQlNzby1ZZWtwandsZkw1SmFJX2txSTczeXJBRnBYd1UtNUJaRW9Dc2hDREExWHNFZzlkSk1SMlI5dmNmdmptVzZjQ2FqcG1SaS1ubV8?oc=5",
-   "pubDate": "2026-11-13T15:00:00.000Z",
-   "firstSeen": "2026-11-13T16:17:58.139Z",
-   "image": null,
-   "source": "タウンニュース",
-   "sourceId": "gnews-anime",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 12,
-   "categories": [
-    "cast",
-    "movie",
-    "event"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "タウンニュース",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxRl9qRkpuV1UzZ0lXRGdXQlNzby1ZZWtwandsZkw1SmFJX2txSTczeXJBRnBYd1UtNUJaRW9Dc2hDREExWHNFZzlkSk1SMlI5dmNmdmptVzZjQ2FqcG1SaS1ubV8?oc=5",
-     "via": "Googleニュース「アニメ」"
-    }
-   ]
-  },
-  {
-   "title": "【今週の注目記事】1位は「映画ちいかわ」入場者特典 本日よりエアーびんよよ配布",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB4aWtjVTBsZUtTN2QyUk5WTWp0c25lejlnSzBMZG5RbnBvclJxb2Z4UDR1VkhTZlhua0xUNFRZekdrNWNTc1oyV3lsNWc?oc=5",
-   "pubDate": "2026-11-13T15:00:00.000Z",
-   "firstSeen": "2026-11-13T22:17:57.810Z",
-   "image": null,
-   "source": "コミックナタリー",
-   "sourceId": "natalie-comic",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "movie"
-   ],
-   "works": [
-    "ちいかわ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "コミックナタリー",
-     "sourceId": "natalie-comic",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB4aWtjVTBsZUtTN2QyUk5WTWp0c25lejlnSzBMZG5RbnBvclJxb2Z4UDR1VkhTZlhua0xUNFRZekdrNWNTc1oyV3lsNWc?oc=5"
-    }
-   ]
-  },
-  {
-   "title": "『VIVANT』『8番出口』でブレイク・河内大和（47）、夫婦ショットに反響「めちゃ可愛い奥様」「夫婦でおしゃれさん」(ABEMA TIMES)",
-   "summary": "俳優の河内大和（47）が夫婦ショットを公開し、反響が寄せられている。 【映像】河内大和の夫婦ショット（複数カット） 2023年に、TBS系ドラマ『VIVANT』で、バルカ共和国の外務大臣・ワニズを演じ",
-   "link": "https://news.yahoo.co.jp/articles/e26421f820434fca44849af9fdef757ed3037a13?source=rss",
-   "pubDate": "2026-11-13T14:51:17.000Z",
-   "firstSeen": "2026-11-13T15:17:58.410Z",
-   "image": null,
-   "source": "ABEMA TIMES（Yahoo!ニュース エンタメ）",
-   "sourceId": "yahoo-ent",
-   "syndicated": true,
-   "kind": "general",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "works": [
-    "VIVANT",
-    "8番出口"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ABEMA TIMES（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/e26421f820434fca44849af9fdef757ed3037a13?source=rss",
-     "syndicated": true
     }
    ]
   }
