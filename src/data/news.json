@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-01T17:18:49.793Z",
+ "generatedAt": "2026-12-01T18:18:50.158Z",
  "count": 6000,
  "dedupe": {
-  "exact": 5433,
+  "exact": 5440,
   "syndicated": 504,
   "similar": 725,
-  "syndicatedTotal": 6589,
-  "syndicatedLeft": 1289
+  "syndicatedTotal": 6592,
+  "syndicatedLeft": 1287
  },
  "calendar": [
   {
@@ -6239,14 +6239,14 @@
    "precision": "month",
    "verb": "broadcast",
    "label": "放送",
-   "work": "ねこねこ三国志",
-   "title": "『ねこねこ三国志』アニメ化で来年1月放送 映像公開で出演は山寺宏一、小林ゆう…豪華キャスト",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1sNWtkTDJ0akFyeFVCT0FSNndXQUJwZlRxZXhJaE5vZkdiNFoxczhGVVQ4VHhZTjRORGVZX1RqZjdUSk55Q19UbmYwQURBM1k?oc=5",
-   "source": "オリコンニュース",
-   "sources": 6,
+   "work": "異世界道楽に飽きたら",
+   "title": "丸山純奈、2027年1月放送開始のTVアニメ『異世界道楽に飽きたら』EDテーマに決定！新曲「寄り道スケッチ」を1月8日（金）に配信リリース！",
+   "link": "https://www.lisani.jp/0000323368/",
+   "source": "リスアニ！",
+   "sources": 7,
    "categories": [
-    "new",
-    "cast"
+    "broadcast",
+    "music"
    ],
    "platforms": [],
    "spoiler": false
@@ -6256,14 +6256,14 @@
    "precision": "month",
    "verb": "broadcast",
    "label": "放送",
-   "work": "異世界道楽に飽きたら",
-   "title": "丸山純奈、2027年1月放送開始のTVアニメ『異世界道楽に飽きたら』EDテーマに決定！新曲「寄り道スケッチ」を1月8日（金）に配信リリース！",
-   "link": "https://www.lisani.jp/0000323368/",
-   "source": "リスアニ！",
-   "sources": 5,
+   "work": "ねこねこ三国志",
+   "title": "『ねこねこ三国志』アニメ化で来年1月放送 映像公開で出演は山寺宏一、小林ゆう…豪華キャスト",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1sNWtkTDJ0akFyeFVCT0FSNndXQUJwZlRxZXhJaE5vZkdiNFoxczhGVVQ4VHhZTjRORGVZX1RqZjdUSk55Q19UbmYwQURBM1k?oc=5",
+   "source": "オリコンニュース",
+   "sources": 6,
    "categories": [
-    "broadcast",
-    "music"
+    "new",
+    "cast"
    ],
    "platforms": [],
    "spoiler": false
@@ -7475,6 +7475,23 @@
   {
    "date": "2027-01-08",
    "precision": "day",
+   "verb": "stream",
+   "label": "配信",
+   "work": "異世界道楽に飽きたら",
+   "title": "丸山純奈、2027年1月放送開始のTVアニメ『異世界道楽に飽きたら』EDテーマに決定！新曲「寄り道スケッチ」を1月8日（金）に配信リリース！",
+   "link": "https://www.lisani.jp/0000323368/",
+   "source": "リスアニ！",
+   "sources": 2,
+   "categories": [
+    "broadcast",
+    "music"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2027-01-08",
+   "precision": "day",
    "verb": "broadcast",
    "label": "放送",
    "work": null,
@@ -7499,23 +7516,6 @@
    "categories": [
     "new",
     "broadcast"
-   ],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
-   "date": "2027-01-08",
-   "precision": "day",
-   "verb": "stream",
-   "label": "配信",
-   "work": "異世界道楽に飽きたら",
-   "title": "丸山純奈、2027年1月放送開始のTVアニメ『異世界道楽に飽きたら』EDテーマに決定！新曲「寄り道スケッチ」を1月8日（金）に配信リリース！",
-   "link": "https://www.lisani.jp/0000323368/",
-   "source": "リスアニ！",
-   "sources": 1,
-   "categories": [
-    "broadcast",
-    "music"
    ],
    "platforms": [],
    "spoiler": false
@@ -9177,7 +9177,7 @@
    "title": "映画『コナン』新作タイトル発表 来年4月16日公開 30周年の記念作品「ふたりの名探偵(シャーロック)」",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ucWhPdHJHVldmUzZkRmZ4U3V0VmY0bmkxVmV1Rkt0cDY4SXJQdTVuTzlhcy0yQVNnVjZFWHlZaWU1eFNZbmkycnJWUXBJcnc?oc=5",
    "source": "オリコンニュース",
-   "sources": 3,
+   "sources": 4,
    "categories": [
     "movie"
    ],
@@ -9653,8 +9653,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 920,
-   "accepted": 918
+   "archived": 923,
+   "accepted": 921
   },
   {
    "id": "lisani",
@@ -9719,8 +9719,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1227,
-   "accepted": 1164
+   "archived": 1230,
+   "accepted": 1167
   },
   {
    "id": "gnews-movie",
@@ -9729,9 +9729,9 @@
    "lang": "ja",
    "ok": true,
    "error": null,
-   "fetched": 98,
-   "archived": 872,
-   "accepted": 787
+   "fetched": 100,
+   "archived": 873,
+   "accepted": 788
   },
   {
    "id": "gnews-seiyu",
@@ -9741,8 +9741,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 2534,
-   "accepted": 2246
+   "archived": 2539,
+   "accepted": 2251
   },
   {
    "id": "natalie-eiga",
@@ -9752,7 +9752,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1175,
+   "archived": 1177,
    "accepted": 187
   },
   {
@@ -9818,8 +9818,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 29613,
-   "accepted": 3543
+   "archived": 29620,
+   "accepted": 3544
   },
   {
    "id": "prtimes",
@@ -9829,7 +9829,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 28900,
+   "archived": 28955,
    "accepted": 504
   },
   {
@@ -9840,8 +9840,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 676,
-   "accepted": 676
+   "archived": 677,
+   "accepted": 677
   },
   {
    "id": "mal",
@@ -9867,6 +9867,57 @@
   }
  ],
  "items": [
+  {
+   "title": "Nia Liston: The Merciless Maiden ‒ Episode 9",
+   "summary": "While less than a high water mark, this episode of Nia Liston is still a fun time and will hit home for you if your brain chemistry is at al…",
+   "link": "https://www.animenewsnetwork.com/review/nia-liston-the-merciless-maiden/episode-9/.244371",
+   "pubDate": "2026-12-01T17:30:00.000Z",
+   "firstSeen": "2026-12-01T18:17:55.521Z",
+   "image": null,
+   "source": "Anime News Network",
+   "sourceId": "ann",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Anime News Network",
+     "sourceId": "ann",
+     "link": "https://www.animenewsnetwork.com/review/nia-liston-the-merciless-maiden/episode-9/.244371"
+    }
+   ]
+  },
+  {
+   "title": "アッコとジャンボ 12月1日(火)放送分 第35話 声優学校に和田アキ子｜バラエティ｜見逃し無料配信はTVer！人気の動画見放題",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9fSUwtTW1od1NadWpTNy1sTHNTVGRBaHZQeExMa2hZeENaeE1pZ3pkNGtaTnBWWVdmbTBxVFBCNWI5QkYwejN2YWdEcw?oc=5",
+   "pubDate": "2026-12-01T17:16:37.000Z",
+   "firstSeen": "2026-12-01T18:17:55.521Z",
+   "image": null,
+   "source": "TVer",
+   "sourceId": "gnews-seiyu",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "cast"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "TVer",
+     "sourceId": "gnews-seiyu",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9fSUwtTW1od1NadWpTNy1sTHNTVGRBaHZQeExMa2hZeENaeE1pZ3pkNGtaTnBWWVdmbTBxVFBCNWI5QkYwejN2YWdEcw?oc=5",
+     "via": "Googleニュース「声優」"
+    }
+   ]
+  },
   {
    "title": "Pokémon Anime Officially Confirms Longest Hiatus in 30-Year History",
    "summary": "The Pokémon anime series is about to enter its longest hiatus period it has ever experienced, and all after celebrating its 30th anniversary…",
@@ -9918,8 +9969,8 @@
    ]
   },
   {
-   "title": "30th 'Meitantei Conan' Movie 'Futari no Meitantei (Sherlock)' Announced for 2027",
-   "summary": "The official movie website of the Meitantei Conan (Detective Conan) anime series announced Wednesday that the 30th movie, Futari no Meitante…",
+   "title": "30th 'Meitantei Conan' Movie 'Futari no Sherlock' Announced for 2027",
+   "summary": "The official movie website of the Meitantei Conan (Detective Conan) anime series announced Wednesday that the 30th movie, Futari no Sherlock…",
    "link": "https://myanimelist.net/news/75006571?_location=rss",
    "pubDate": "2026-12-01T16:45:44.000Z",
    "firstSeen": "2026-12-01T17:18:04.312Z",
@@ -10216,6 +10267,40 @@
      "name": "Anime News Network",
      "sourceId": "ann",
      "link": "https://www.animenewsnetwork.com/news/2026-12-01/marriage-toxin-season-2-main-video-unveils-more-cast-theme-songs-january-5-debut/.244368"
+    }
+   ]
+  },
+  {
+   "title": "「ミラクル☆ガールズ」の秋元奈美が外耳道がんのため死去、享年58",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5wNGRNSHF6WWRDVVJIb3U2c2lYOWpiVXFvdTJfbUdyLTF0SjAtNWhiYjJyclhxamtjc3NMbzdfOFI5MU5Hbkt6YjBEbHM?oc=5",
+   "pubDate": "2026-12-01T15:30:00.000Z",
+   "firstSeen": "2026-12-01T16:17:57.607Z",
+   "image": null,
+   "source": "コミックナタリー",
+   "sourceId": "natalie-comic",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "obituary"
+   ],
+   "works": [
+    "ミラクル☆ガールズ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "コミックナタリー",
+     "sourceId": "natalie-comic",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5wNGRNSHF6WWRDVVJIb3U2c2lYOWpiVXFvdTJfbUdyLTF0SjAtNWhiYjJyclhxamtjc3NMbzdfOFI5MU5Hbkt6YjBEbHM?oc=5"
+    },
+    {
+     "name": "コミックナタリー（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/63e526876935bfa55fb3521ddeaa726fd1ec5d0a?source=rss",
+     "syndicated": true
     }
    ]
   },
@@ -10662,6 +10747,35 @@
      "sourceId": "yahoo-ent",
      "link": "https://news.yahoo.co.jp/articles/5a87b77fb8fc7a2ddd2b012c943f92a8db77e6cf?source=rss",
      "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "映画『コナン』新作タイトル発表 来年4月16日公開 30周年の記念作品",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04LUVSZkN3MWd6UHFOUVVUbURNMUg3YVp2Q3FhdWtnYkd6cUFkODM4R3ctWVd4SnVhN1NPZmgwZ0pLcGF3WEEwWlNqbnFiNVUyMTdIa1BzV1lvSzJJTTQwSQ?oc=5",
+   "pubDate": "2026-12-01T15:00:00.000Z",
+   "firstSeen": "2026-12-01T18:17:55.521Z",
+   "image": null,
+   "source": "オリコンニュース",
+   "sourceId": "gnews-movie",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "movie"
+   ],
+   "works": [
+    "コナン"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "オリコンニュース",
+     "sourceId": "gnews-movie",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04LUVSZkN3MWd6UHFOUVVUbURNMUg3YVp2Q3FhdWtnYkd6cUFkODM4R3ctWVd4SnVhN1NPZmgwZ0pLcGF3WEEwWlNqbnFiNVUyMTdIa1BzV1lvSzJJTTQwSQ?oc=5",
+     "via": "Googleニュース「劇場版 アニメ」"
     }
    ]
   },
@@ -11742,6 +11856,37 @@
    ]
   },
   {
+   "title": "異世界ファンタジー漫画『異世界喰滅のサメ』 TVアニメ化決定 特報PV＆ビジュアル解禁 監督は深瀬重",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1EbzRHbEJMUTdjeTljdy0xWFhlbzF2dnNlY0pPMzhoT0g4ZlhHTU9NVkFmU2ctbm4tbmp6dkhjeDQ1ODNWT25HbVJkX1dKOHZvUVZkeVo2ZV9nT1dVTkNfaDRjZUFmckRHdFE?oc=5",
+   "pubDate": "2026-12-01T11:05:31.000Z",
+   "firstSeen": "2026-12-01T18:17:55.521Z",
+   "image": null,
+   "source": "uzurea.net",
+   "sourceId": "gnews-tvanime",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 26,
+   "categories": [
+    "new",
+    "visual",
+    "cast"
+   ],
+   "works": [
+    "異世界喰滅のサメ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "uzurea.net",
+     "sourceId": "gnews-tvanime",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1EbzRHbEJMUTdjeTljdy0xWFhlbzF2dnNlY0pPMzhoT0g4ZlhHTU9NVkFmU2ctbm4tbmp6dkhjeDQ1ODNWT25HbVJkX1dKOHZvUVZkeVo2ZV9nT1dVTkNfaDRjZUFmckRHdFE?oc=5",
+     "via": "Googleニュース「TVアニメ 放送」"
+    }
+   ]
+  },
+  {
    "title": "「何と贅沢な生アフレコ！！」「これやばぁぁぁぁ！！」アニメ『葬送のフリーレン』ライブで再現されたゲナウvsレヴォルテに大歓声(ABEMA TIMES)",
    "summary": "『葬送のフリーレン』アニメ公式Xにて、ゲナウ役の声優・新垣樽助とレヴォルテ役の三木眞一郎が、シンガポールで生アフレコをする様子の動画が公開され、ファンの間で大きな話題を呼んでいる。イベントのステージ上",
    "link": "https://news.yahoo.co.jp/articles/936516db6bdbd5a3fdeb745d8a62ba7de405a9f9?source=rss",
@@ -11860,6 +12005,13 @@
      "name": "リスアニ！",
      "sourceId": "lisani",
      "link": "https://www.lisani.jp/0000323368/"
+    },
+    {
+     "name": "2026年12月1日掲載（ライブドアニュース）",
+     "sourceId": "gnews-tvanime",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13SzhwZzdEMTRObW9vdnRzS1Z4YTQ3dGVUQ2VJVXd2VG9fbGhzNy1SZTZmWlpZdEJuRFF5UjZYb0hKMTJvWVppeHNBSzkzX2JDUnNTWWdBUGdQMlZKZWc?oc=5",
+     "via": "Googleニュース「TVアニメ 放送」",
+     "syndicated": true
     }
    ]
   },
@@ -11966,7 +12118,7 @@
    "firstSeen": "2026-12-01T11:17:57.343Z",
    "image": null,
    "source": "電撃オンライン",
-   "sourceId": "gnews-anime",
+   "sourceId": "gnews-seiyu",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -11981,9 +12133,40 @@
    "sources": [
     {
      "name": "電撃オンライン",
-     "sourceId": "gnews-anime",
+     "sourceId": "gnews-seiyu",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KYWhQZmd3ekxGMkxIUGQ1Q2FaS1RRb0xTclgzUGpjcnZfdXZSeG12NWMyRnZxZ3ZPNnZGSmFGQmVrRld6MjJtQ0pSa2tuMDRjZ3h3MzZhbEtrZw?oc=5",
-     "via": "Googleニュース「アニメ」"
+     "via": "Googleニュース「声優」"
+    }
+   ]
+  },
+  {
+   "title": "異世界ファンタジー小説『異世界道楽に飽きたら』 TVアニメ化決定 2027年1月よりtvkで放送開始 EDは丸山純奈 キービジュアル解禁",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xemZMVlFnbU5MYW4tTTlKOG5Ld2NSV3RkNm8xeVJHNmFyM2JhSl9NLTUyZlh5b2t0UFhFa2UzdVRXczhZN2x5SnRnMlluY29HU3NscjVJclQ0eTZaTmgxMTRtWFgyS2Q1cG5FUlhR?oc=5",
+   "pubDate": "2026-12-01T10:58:40.000Z",
+   "firstSeen": "2026-12-01T18:17:55.521Z",
+   "image": null,
+   "source": "uzurea.net",
+   "sourceId": "gnews-tvanime",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 34,
+   "categories": [
+    "new",
+    "broadcast",
+    "visual"
+   ],
+   "works": [
+    "異世界道楽に飽きたら"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "uzurea.net",
+     "sourceId": "gnews-tvanime",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xemZMVlFnbU5MYW4tTTlKOG5Ld2NSV3RkNm8xeVJHNmFyM2JhSl9NLTUyZlh5b2t0UFhFa2UzdVRXczhZN2x5SnRnMlluY29HU3NscjVJclQ0eTZaTmgxMTRtWFgyS2Q1cG5FUlhR?oc=5",
+     "via": "Googleニュース「TVアニメ 放送」"
     }
    ]
   },
@@ -12931,6 +13114,31 @@
      "name": "アニメイトタイムズ",
      "sourceId": "gnews-anime",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5tM1o3dkV4V1lTOEFfc01ORG9LVUxZSTJZQ3M1RklQd3NrS25oT29yallSY2JKMW1FYjNmVTRlWEhSRGdXQ29VZWgtNEtWSXhNd2tMZUYwVFd4ZW1IcnJ2a1F3VWluOU9Hc0Q4?oc=5",
+     "via": "Googleニュース「アニメ」"
+    }
+   ]
+  },
+  {
+   "title": "NHK「映像の世紀」でアニメーション特集。12月21日夜",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE11Mk9ISmhTcWZrZENVM2tQbHlfQ0tFckRvUU55UVpqZzhGZWpiQ3V5VjVRSFl1UHpiX01qaGs5dG9rYTBUS1UwNW1LRXhMMFhScDA5YXNCNXd5MVRwSGw3UXJCUQ?oc=5",
+   "pubDate": "2026-12-01T10:00:00.000Z",
+   "firstSeen": "2026-12-01T18:17:55.521Z",
+   "image": null,
+   "source": "AV Watch",
+   "sourceId": "gnews-anime",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 6,
+   "categories": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AV Watch",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE11Mk9ISmhTcWZrZENVM2tQbHlfQ0tFckRvUU55UVpqZzhGZWpiQ3V5VjVRSFl1UHpiX01qaGs5dG9rYTBUS1UwNW1LRXhMMFhScDA5YXNCNXd5MVRwSGw3UXJCUQ?oc=5",
      "via": "Googleニュース「アニメ」"
     }
    ]
@@ -15203,6 +15411,13 @@
      "sourceId": "gnews-seiyu",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BSEVNR0RZd0dOenduNVJVcmtNeU4zeHNSaGFpdDhYZnVLUi05cldFd1JuZGZCV3puZl9kM2dzRHhBSFlLVkhaMS1ZQjhWTmh4RkNxYWhyNzdmRlUzTUJjNVpQTzd5cUpMRTdn?oc=5",
      "via": "Googleニュース「声優」"
+    },
+    {
+     "name": "ニコニコニュース",
+     "sourceId": "gnews-seiyu",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9oeTBGV1BEM2RHSVBfWVpGbWxKSHcxeEpyekE0aGxmaGR3MDVHS2JEZDB0LTdHR2hQd1RJWUUyT1ZfN25fclFZcDBCSEZMZ3ZyVElpaw?oc=5",
+     "via": "Googleニュース「声優」",
+     "syndicated": true
     }
    ]
   },
@@ -17944,34 +18159,6 @@
    ]
   },
   {
-   "title": "「To LOVEる」20周年のフレーム切手セット、単行本全18巻の表紙アクキーも(コミックナタリー)",
-   "summary": "長谷見沙貴脚本による矢吹健太朗「To LOVEる-とらぶる-」の20周年記念フレーム切手セットが、本日12月1日より郵便局のネットショップで販売されている。【画像】原作のあのコマを再現！アクリルジオラ",
-   "link": "https://news.yahoo.co.jp/articles/a4a4a5665e709feb59cdcc217353a62ad6b41c61?source=rss",
-   "pubDate": "2026-12-01T03:00:53.000Z",
-   "firstSeen": "2026-12-01T03:17:57.897Z",
-   "image": null,
-   "source": "コミックナタリー（Yahoo!ニュース エンタメ）",
-   "sourceId": "yahoo-ent",
-   "syndicated": true,
-   "kind": "general",
-   "lang": "ja",
-   "score": 5,
-   "categories": [
-    "cast",
-    "media"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "コミックナタリー（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/a4a4a5665e709feb59cdcc217353a62ad6b41c61?source=rss",
-     "syndicated": true
-    }
-   ]
-  },
-  {
    "title": "猫猫とパズルを解き明かそう！アニメ『薬屋のひとりごと』初の公式パズルアプリゲームが2027年春リリース決定！",
    "summary": "アニメ『薬屋のひとりごと』初の公式パズルゲームが登場！ 第3期放送中のTVアニメ『薬屋のひとりごと』初の公式アプリゲーム『薬屋のひとりごと 猫猫のマージパズル【まおまじ】』（以下、『まおまじ』）の配信が、2027年春に決 […]",
    "link": "https://seigura.com/news/177849/",
@@ -18589,6 +18776,41 @@
      "sourceId": "gnews-tvanime",
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5uc1FobmNRU204QWNTaU04VUFEemZWVDZESTBTR0UzOGNZVl9qb3d3dndKV2JmZzBiclZ2LVAxUkdRVFhKSVNvNUhxNWRtX0tTaTRwcQ?oc=5",
      "via": "Googleニュース「TVアニメ 放送」",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "「To LOVEる」20周年のフレーム切手セット、単行本全18巻の表紙アクキーも（画像39枚）",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9KdlBfRXloUjNQdVNPQVk0UHhYQUh3MnRTSUtQLU5QMnYyTjhuZVVCNVlvb2pKVHoyTjFHR1NYS1ZKeFFqSlFMXzNmdzY?oc=5",
+   "pubDate": "2026-12-01T03:00:00.000Z",
+   "firstSeen": "2026-12-01T03:17:57.897Z",
+   "image": null,
+   "source": "コミックナタリー",
+   "sourceId": "natalie-comic",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 5,
+   "categories": [
+    "cast",
+    "media"
+   ],
+   "works": [
+    "To LOVEる"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "コミックナタリー",
+     "sourceId": "natalie-comic",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9KdlBfRXloUjNQdVNPQVk0UHhYQUh3MnRTSUtQLU5QMnYyTjhuZVVCNVlvb2pKVHoyTjFHR1NYS1ZKeFFqSlFMXzNmdzY?oc=5"
+    },
+    {
+     "name": "コミックナタリー（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/a4a4a5665e709feb59cdcc217353a62ad6b41c61?source=rss",
      "syndicated": true
     }
    ]
@@ -30711,10 +30933,10 @@
    "pubDate": "2026-11-30T05:06:00.000Z",
    "firstSeen": "2026-11-30T05:17:59.948Z",
    "image": null,
-   "source": "ナタリー",
-   "sourceId": "gnews-anime",
+   "source": "コミックナタリー",
+   "sourceId": "natalie-comic",
    "syndicated": false,
-   "kind": "aggregator",
+   "kind": "specialist",
    "lang": "ja",
    "score": 8,
    "categories": [
@@ -30724,10 +30946,9 @@
    "spoiler": false,
    "sources": [
     {
-     "name": "ナタリー",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBNdjNBTWdBYnl0Um1xQU43ckNKMnpQc1RXRWdvT1kyWU9kdTJvWVAwMkZoZzJaSGptWUNJUXN4WGRnQ3NiMmpYclhBdG0?oc=5",
-     "via": "Googleニュース「アニメ」"
+     "name": "コミックナタリー",
+     "sourceId": "natalie-comic",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBNdjNBTWdBYnl0Um1xQU43ckNKMnpQc1RXRWdvT1kyWU9kdTJvWVAwMkZoZzJaSGptWUNJUXN4WGRnQ3NiMmpYclhBdG0?oc=5"
     },
     {
      "name": "コミックナタリー（Yahoo!ニュース エンタメ）",
@@ -193079,227 +193300,6 @@
      "name": "アニメ！アニメ！",
      "sourceId": "animeanime",
      "link": "https://animeanime.jp/article/2026/11/16/104832.html"
-    }
-   ]
-  },
-  {
-   "title": "六花、アカネ、夢芽が天使と悪魔に「グリッドマン ユニバース」新作グッズ",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE00X1YwN0thMmNtZzVaeHNlT3Jka2tPcFMzOEJmZDlYTDJYZHVMQk5MV3pod1J5WkpUckdEd19SVVplNWlVTUp2WHByNng?oc=5",
-   "pubDate": "2026-11-16T10:40:00.000Z",
-   "firstSeen": "2026-11-16T11:17:58.179Z",
-   "image": null,
-   "source": "コミックナタリー",
-   "sourceId": "natalie-comic",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "goods"
-   ],
-   "works": [
-    "グリッドマン ユニバース"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "コミックナタリー",
-     "sourceId": "natalie-comic",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE00X1YwN0thMmNtZzVaeHNlT3Jka2tPcFMzOEJmZDlYTDJYZHVMQk5MV3pod1J5WkpUckdEd19SVVplNWlVTUp2WHByNng?oc=5"
-    }
-   ]
-  },
-  {
-   "title": "映画「我々は宇宙人」“生々しいものを見た”“他人に触れた”― 観客の感情移入を冷却する視線【藤津亮太のアニメの門V 135回】",
-   "summary": "",
-   "link": "https://animeanime.jp/article/2026/11/16/104831.html",
-   "pubDate": "2026-11-16T10:30:03.000Z",
-   "firstSeen": "2026-11-16T11:17:58.179Z",
-   "image": null,
-   "source": "アニメ！アニメ！",
-   "sourceId": "animeanime",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "movie"
-   ],
-   "works": [
-    "我々は宇宙人"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "アニメ！アニメ！",
-     "sourceId": "animeanime",
-     "link": "https://animeanime.jp/article/2026/11/16/104831.html"
-    },
-    {
-     "name": "Yahoo!ニュース",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0U0liSWhrdzhGTXI1MGNtMno0eDhpak1rUjVkNjRYUXNOZ2NQNUlaR1VtMHhfMjFacXAyOVRGcUJSeGhkN25sQlQ1SzJBWnJiYnpTUU5ySklqTmlrRjNWRzhpNmpZTFk2SFFfMGhfU0YyNGwta1RIcEtYRXg5UW8?oc=5",
-     "via": "Googleニュース「アニメ」",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "『ピクミン』お手伝いスタンドクリップがファミマで先行販売！ピクミンたち、オッチンなどを加えた全12種ラインナップ",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/11/16/191065.html",
-   "pubDate": "2026-11-16T10:30:03.000Z",
-   "firstSeen": "2026-11-16T11:17:58.179Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "general",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "works": [
-    "ピクミン"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/16/191065.html"
-    }
-   ]
-  },
-  {
-   "title": "『メイプルストーリー』の劇場版アニメは「主役になれない私たち」が世界を救う物語。ファンにも、ファン以外にも観てほしくなった上映会感想",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV09YVTl0TlY1cXRSSWFydVI5OWZpUWVxbS0wbG0xaGIzVTNzT2RmZEl5YUYwYjFFN3BrOXdqWDBGbWZSMWZkMGF2azdSdzlNOEtsZ3RqX0U2cXN3LUtNOUZHSjF5RUxvZTMycmoxbm9HWkpaNjgxdWlIS1F6VFJZdWJDRlZ6Z0RCMk1J?oc=5",
-   "pubDate": "2026-11-16T10:20:16.000Z",
-   "firstSeen": "2026-11-16T11:17:58.179Z",
-   "image": null,
-   "source": "AUTOMATON",
-   "sourceId": "gnews-movie",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 16,
-   "categories": [
-    "movie",
-    "event"
-   ],
-   "works": [
-    "メイプルストーリー"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "AUTOMATON",
-     "sourceId": "gnews-movie",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV09YVTl0TlY1cXRSSWFydVI5OWZpUWVxbS0wbG0xaGIzVTNzT2RmZEl5YUYwYjFFN3BrOXdqWDBGbWZSMWZkMGF2azdSdzlNOEtsZ3RqX0U2cXN3LUtNOUZHSjF5RUxvZTMycmoxbm9HWkpaNjgxdWlIS1F6VFJZdWJDRlZ6Z0RCMk1J?oc=5",
-     "via": "Googleニュース「劇場版 アニメ」"
-    }
-   ]
-  },
-  {
-   "title": "「ボトムズ以上にボトムズだった（郷田）」…「装甲騎兵ボトムズ 灰色の魔女」美樹本晴彦らが主人公アッシュを描く！ トリビュートイラスト＆著名人から応援コメント到着",
-   "summary": "",
-   "link": "https://animeanime.jp/article/2026/11/16/104830.html",
-   "pubDate": "2026-11-16T10:15:03.000Z",
-   "firstSeen": "2026-11-16T10:18:01.956Z",
-   "image": null,
-   "source": "アニメ！アニメ！",
-   "sourceId": "animeanime",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 6,
-   "categories": [],
-   "works": [
-    "ボトムズ以上にボトムズだった(郷田)",
-    "装甲騎兵ボトムズ 灰色の魔女"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "アニメ！アニメ！",
-     "sourceId": "animeanime",
-     "link": "https://animeanime.jp/article/2026/11/16/104830.html"
-    },
-    {
-     "name": "電撃オンライン",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80dTJxNFhoYnB0VHc4TDg5ZlNxUFV5SjBzMDMtbnc4Sm5Ib3pGQ2FyZFNydWtIY25OUFhOSVI4eTlXUzd1U21NSGE0T3BFcGhSZzIyNUFPZ3RwQQ?oc=5",
-     "via": "Googleニュース「アニメ」"
-    },
-    {
-     "name": "アニメ！アニメ！（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/f5b6bf91978f2e32bab13ecfa2b6b15167ce0313?source=rss",
-     "syndicated": true
-    },
-    {
-     "name": "Yahoo!ニュース",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLbldSQkdQcjQ1SGxlT3prRmNxTzVjb2lYaWZOQTdPbDdSeXQtWVRtVTZ6SGpjU01ZOGRqbld3ZHJRNXZnX3B3Tk4xYm8zYWpScG8zcHZ5YnVCanlKSWVRZzRybnR0YmxaSXZjNzRZV1ZYQl9SWk9zM1pST3IwSkk?oc=5",
-     "via": "Googleニュース「アニメ」",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "『警視庁麻薬取締課 MOGURA －黒トクリュウ潜入捜査－』新キャスト解禁 杉本哲太、遠藤雄弥ら集結(リアルサウンド)",
-   "summary": "ABEMAオリジナルドラマ『警視庁麻薬取締課 MOGURA －黒トクリュウ潜入捜査－』の新キャストとして、杉本哲太、遠藤雄弥、AKLO、SALU、JUBEE、SATORU、沼口拓樹、田中偉登の出演が決",
-   "link": "https://news.yahoo.co.jp/articles/b5a9dfa2fd54bbc3a2829f330821a8ff0821f13e?source=rss",
-   "pubDate": "2026-11-16T10:14:20.000Z",
-   "firstSeen": "2026-11-16T10:18:01.956Z",
-   "image": null,
-   "source": "リアルサウンド（Yahoo!ニュース エンタメ）",
-   "sourceId": "yahoo-ent",
-   "syndicated": true,
-   "kind": "general",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "broadcast",
-    "cast"
-   ],
-   "works": [
-    "警視庁麻薬取締課 MOGURA -黒トクリュウ潜入捜査-"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "リアルサウンド（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/b5a9dfa2fd54bbc3a2829f330821a8ff0821f13e?source=rss",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "「プロジェクトセカイ」，リズムゲーム楽曲「スロウライト」を追加",
-   "summary": "",
-   "link": "https://www.4gamer.net/games/476/G047609/20261116026/",
-   "pubDate": "2026-11-16T10:11:54.000Z",
-   "firstSeen": "2026-11-16T10:18:01.956Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "general",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "game"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/476/G047609/20261116026/"
     }
    ]
   }
