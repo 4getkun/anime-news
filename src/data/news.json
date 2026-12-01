@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-01T00:18:26.258Z",
+ "generatedAt": "2026-12-01T01:18:31.890Z",
  "count": 6000,
  "dedupe": {
-  "exact": 5404,
+  "exact": 5398,
   "syndicated": 497,
   "similar": 708,
-  "syndicatedTotal": 6587,
-  "syndicatedLeft": 1308
+  "syndicatedTotal": 6584,
+  "syndicatedLeft": 1306
  },
  "calendar": [
   {
@@ -5022,6 +5022,23 @@
   {
    "date": "2026-12-14",
    "precision": "day",
+   "verb": "stream",
+   "label": "配信",
+   "work": "ヴァイスシュヴァルツ オンライン",
+   "title": "『ヴァイスシュヴァルツオンライン』のSteam体験版が、期間限定で12月14日23時59分まで配信開始。『五等分の花嫁』『東方Project』など8タイトル12種類のデッキでファイトできる",
+   "link": "https://news.denfaminicogamer.jp/news/261201c",
+   "source": "電ファミニコゲーマー",
+   "sources": 3,
+   "categories": [
+    "game",
+    "broadcast"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-14",
+   "precision": "day",
    "verb": "release",
    "label": "発売",
    "work": null,
@@ -5230,6 +5247,23 @@
    "categories": [
     "broadcast",
     "game"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-18",
+   "precision": "day",
+   "verb": "stream",
+   "label": "配信",
+   "work": null,
+   "title": "エヴァ新劇場版4作、Netflixで12月18日から国内見放題独占 全7作品の見る順番",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JbGd1cHlYc29RZUZCZHM3Rng4bko2T2xhS0NWVzA5c1d2RnFSVm9RdU1vVHFBNi1LdGZ2WlNpQ3AzY1JvcTNIbHZYYktrYlZuU3ZSRkR4SzlxNHFCcVFHUVU0REVtbHg2OTM5d19IV04?oc=5",
+   "source": "https://mediadogs.jp/",
+   "sources": 1,
+   "categories": [
+    "broadcast",
+    "movie"
    ],
    "platforms": [],
    "spoiler": false
@@ -8211,24 +8245,6 @@
    "spoiler": false
   },
   {
-   "date": "2027-02-06",
-   "precision": "day",
-   "verb": "event",
-   "label": "開催",
-   "work": "アニレヴ 〜2 Time Zone !!!!!〜",
-   "title": "『アニレヴ 〜2 Time Zone !!!!!〜』第2弾出演者＆キービジュアル解禁！ さらに同日夜に『アニレヴ ~Chaos !!!!!~』の開催も決定！",
-   "link": "https://www.lisani.jp/0000322275/",
-   "source": "リスアニ！",
-   "sources": 1,
-   "categories": [
-    "visual",
-    "cast",
-    "music"
-   ],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
    "date": "2027-02-10",
    "precision": "day",
    "verb": "release",
@@ -9302,22 +9318,6 @@
    ],
    "platforms": [],
    "spoiler": false
-  },
-  {
-   "date": "2027-10",
-   "precision": "month",
-   "verb": "event",
-   "label": "開催",
-   "work": "新テニスの王子様",
-   "title": "「ミュージカル『新テニスの王子様』Revolution Live 2027」2027年10月に開催決定",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1XaEZiZVM5bjQyeW5OdXJjVVNyMEFwa3FZanBqWWpCbW9FaXpsU0VlNTVxZ1dFaTNzTGVGM1poazBxWF94NHZQSzdCOXo?oc=5",
-   "source": "コミックナタリー",
-   "sources": 1,
-   "categories": [
-    "stage"
-   ],
-   "platforms": [],
-   "spoiler": false
   }
  ],
  "feeds": [
@@ -9329,8 +9329,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 857,
-   "accepted": 850
+   "archived": 854,
+   "accepted": 847
   },
   {
    "id": "natalie-comic",
@@ -9340,8 +9340,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 910,
-   "accepted": 908
+   "archived": 912,
+   "accepted": 910
   },
   {
    "id": "lisani",
@@ -9384,7 +9384,7 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 1812,
+   "archived": 1815,
    "accepted": 675
   },
   {
@@ -9395,8 +9395,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 5107,
-   "accepted": 4826
+   "archived": 5106,
+   "accepted": 4824
   },
   {
    "id": "gnews-tvanime",
@@ -9406,8 +9406,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1225,
-   "accepted": 1161
+   "archived": 1224,
+   "accepted": 1160
   },
   {
    "id": "gnews-movie",
@@ -9417,8 +9417,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 851,
-   "accepted": 765
+   "archived": 854,
+   "accepted": 768
   },
   {
    "id": "gnews-seiyu",
@@ -9428,8 +9428,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 2509,
-   "accepted": 2228
+   "archived": 2512,
+   "accepted": 2231
   },
   {
    "id": "natalie-eiga",
@@ -9439,8 +9439,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1147,
-   "accepted": 184
+   "archived": 1148,
+   "accepted": 183
   },
   {
    "id": "inside-games",
@@ -9461,7 +9461,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1070,
+   "archived": 1073,
    "accepted": 98
   },
   {
@@ -9473,7 +9473,7 @@
    "error": null,
    "fetched": 50,
    "archived": 1126,
-   "accepted": 273
+   "accepted": 275
   },
   {
    "id": "gamespark",
@@ -9483,7 +9483,7 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1143,
+   "archived": 1145,
    "accepted": 88
   },
   {
@@ -9494,7 +9494,7 @@
    "ok": true,
    "error": null,
    "fetched": 10,
-   "archived": 116,
+   "archived": 117,
    "accepted": 19
   },
   {
@@ -9505,8 +9505,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 29581,
-   "accepted": 3542
+   "archived": 29576,
+   "accepted": 3540
   },
   {
    "id": "prtimes",
@@ -9516,8 +9516,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 27733,
-   "accepted": 484
+   "archived": 27783,
+   "accepted": 485
   },
   {
    "id": "ann",
@@ -9527,8 +9527,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 672,
-   "accepted": 672
+   "archived": 671,
+   "accepted": 671
   },
   {
    "id": "mal",
@@ -9549,11 +9549,383 @@
    "ok": true,
    "error": null,
    "fetched": 10,
-   "archived": 220,
-   "accepted": 220
+   "archived": 221,
+   "accepted": 221
   }
  ],
  "items": [
+  {
+   "title": "＜ドコモからディズニープラスに入会の方が対象＞『ディズニー ツイステッドワンダーランド ザ アニメーション ～エピソード オブ サバナクロー～』ワールドプレミア 開幕サバナクロー！に、抽選で20名様をご招待",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVVd2VmpHamp4NlFNc1dQUG5IUk1PRFdKQy1vZUVkeWxENUJUQTNJRUZGWm5Ebk9TVUlSYnRJekp2cS1OUG9tT3Uzd29US1hTclhBSkhOQ3c4ZndsMGVqa25GRVVoVDN3RUdIWV9oY3pHR3p1aHBrOWRtaklmNElEQmxyYjdaTHFKd1NOaW4tR2ZjX1I3U2JibHZjWUx3VnJXWEE?oc=5",
+   "pubDate": "2026-12-01T01:16:01.000Z",
+   "firstSeen": "2026-12-01T01:17:53.958Z",
+   "image": null,
+   "source": "Disney Plus",
+   "sourceId": "gnews-anime",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 10,
+   "categories": [
+    "broadcast"
+   ],
+   "works": [
+    "ディズニー ツイステッドワンダーランド ザ アニメーション ~エピソード オブ サバナクロー~"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Disney Plus",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVVd2VmpHamp4NlFNc1dQUG5IUk1PRFdKQy1vZUVkeWxENUJUQTNJRUZGWm5Ebk9TVUlSYnRJekp2cS1OUG9tT3Uzd29US1hTclhBSkhOQ3c4ZndsMGVqa25GRVVoVDN3RUdIWV9oY3pHR3p1aHBrOWRtaklmNElEQmxyYjdaTHFKd1NOaW4tR2ZjX1I3U2JibHZjWUx3VnJXWEE?oc=5",
+     "via": "Googleニュース「アニメ」"
+    }
+   ]
+  },
+  {
+   "title": "映画「VIVANT」で描くのは「北朝鮮」ナイツ塙が考察 薫が裏切る！根拠も指摘 「すげぇ説」「天才」(スポニチアネックス)",
+   "summary": "お笑いコンビ「ナイツ」の塙宣之（48）が、1日までに自身のYouTubeチャンネル「ナイツ塙会長の自由時間」を更新。映画化が発表されたTBS系ドラマ「VIVANT」のラストや登場人物の正体について、独",
+   "link": "https://news.yahoo.co.jp/articles/ddc85dd80d544e937fc9dfa9d8b04705b0d5daf6?source=rss",
+   "pubDate": "2026-12-01T01:11:50.000Z",
+   "firstSeen": "2026-12-01T01:17:53.958Z",
+   "image": null,
+   "source": "スポニチアネックス（Yahoo!ニュース エンタメ）",
+   "sourceId": "yahoo-ent",
+   "syndicated": true,
+   "kind": "general",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "movie"
+   ],
+   "works": [
+    "VIVANT"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "スポニチアネックス（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/ddc85dd80d544e937fc9dfa9d8b04705b0d5daf6?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "世界的ゲーム表彰イベント「The Game Awards 2026」ファン投票部門のノミネート30作品が発表。『GTA6』『ぽこ あ ポケモン』などが選出",
+   "summary": "『ゼルダの伝説 時のオカリナ』『Forza Horizon 6』といった大作から、インディーの『Big Walk』まで勢ぞろい。投票は日本時間12月2日11時まで",
+   "link": "https://news.denfaminicogamer.jp/news/261201i",
+   "pubDate": "2026-12-01T01:02:52.000Z",
+   "firstSeen": "2026-12-01T01:17:53.958Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/AT65e1odLKU-maxresdefault-1-1024x576.jpg",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "general",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "event",
+    "game"
+   ],
+   "works": [
+    "GTA6",
+    "ぽこ あ ポケモン"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/261201i"
+    }
+   ]
+  },
+  {
+   "title": "アニメ「リラックマ」・サンエックスユニバースの新商品が登場♪ - San-xネット",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xalpocWJiTk1sZmJPWFN3V2tTdHB0MGRfemJ0T2RWeXd0SUtnbkVzUEZMWm9fdXlhb0YtbXNzN0V0UTNiQVZsbk1aSkludEpPa2xPMWViWXZyTVJyN3c?oc=5",
+   "pubDate": "2026-12-01T01:02:26.000Z",
+   "firstSeen": "2026-12-01T01:17:53.958Z",
+   "image": null,
+   "source": "Googleニュース「アニメ」",
+   "sourceId": "gnews-anime",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [],
+   "works": [
+    "リラックマ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Googleニュース「アニメ」",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xalpocWJiTk1sZmJPWFN3V2tTdHB0MGRfemJ0T2RWeXd0SUtnbkVzUEZMWm9fdXlhb0YtbXNzN0V0UTNiQVZsbk1aSkludEpPa2xPMWViWXZyTVJyN3c?oc=5"
+    }
+   ]
+  },
+  {
+   "title": "Crunchyroll's Winter 2027 Anime Arrive Early With Exclusive 1-Night-Only Release",
+   "summary": "Crunchyroll is giving fans a rare chance to see the streaming service's Winter 2027 lineup a day early with this fun, exclusive premier.",
+   "link": "https://www.cbr.com/crunchyroll-winter-2027-anime-early-theatrical-release/",
+   "pubDate": "2026-12-01T01:00:12.000Z",
+   "firstSeen": "2026-12-01T01:17:53.958Z",
+   "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/02/mashle.jpeg",
+   "source": "CBR Anime News",
+   "sourceId": "cbr-anime",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 16,
+   "categories": [
+    "broadcast"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "CBR Anime News",
+     "sourceId": "cbr-anime",
+     "link": "https://www.cbr.com/crunchyroll-winter-2027-anime-early-theatrical-release/"
+    }
+   ]
+  },
+  {
+   "title": "【岡山】N高生が倉敷のアニメ制作スタジオでアニメーターの仕事を学ぶ、5日間の職業体験を実施",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9TT0pQU0R3SGVaOXBLYzEtN3RBV0YteEVseDYzVTNvYTcyWHlZY3EzdVdnTTlXNkxmUUhSTGVtR1o5Vk9GQlh4WnI1Zw?oc=5",
+   "pubDate": "2026-12-01T01:00:08.000Z",
+   "firstSeen": "2026-12-01T01:17:53.958Z",
+   "image": null,
+   "source": "N高等学校",
+   "sourceId": "gnews-anime",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 12,
+   "categories": [
+    "business"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "N高等学校",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9TT0pQU0R3SGVaOXBLYzEtN3RBV0YteEVseDYzVTNvYTcyWHlZY3EzdVdnTTlXNkxmUUhSTGVtR1o5Vk9GQlh4WnI1Zw?oc=5",
+     "via": "Googleニュース「アニメ」"
+    }
+   ]
+  },
+  {
+   "title": "『ヴァイスシュヴァルツオンライン』のSteam体験版が、期間限定で12月14日23時59分まで配信開始。『五等分の花嫁』『東方Project』など8タイトル12種類のデッキでファイトできる",
+   "summary": "『五等分の花嫁』『東方Project』など8タイトル12種類のデッキでファイトできる。製品版は2027年3月25日にNintendo Switch、Nintendo Switch 2、Steamで発売を予定",
+   "link": "https://news.denfaminicogamer.jp/news/261201c",
+   "pubDate": "2026-12-01T01:00:03.000Z",
+   "firstSeen": "2026-12-01T01:17:53.958Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/11/01-3-1024x576.jpg",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "general",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "game",
+    "broadcast"
+   ],
+   "works": [
+    "ヴァイスシュヴァルツ オンライン",
+    "五等分の花嫁",
+    "東方Project"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/261201c"
+    },
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/01/191857.html"
+    },
+    {
+     "name": "インサイド（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/474ac3ba2f9d3111cb13440935ad15cc7ee0007c?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "イベント終了まで残り2週間！ TVアニメ『進撃の巨人』×ニジゲンノモリ コラボイベント アトラクションの全てを楽しむポイントをまとめてご紹介",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwN1RhLVpEQ0o5Szh4RVFuMkd0dWRDalRZdUJvejRGQ3BSdTRXQ1VjZHJ0RmFhNWJrU0VabTR6WlVTT3NxVjFSRFB4OXdFNkE?oc=5",
+   "pubDate": "2026-12-01T01:00:00.000Z",
+   "firstSeen": "2026-12-01T01:17:53.958Z",
+   "image": null,
+   "source": "Newscast.jp",
+   "sourceId": "gnews-anime",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 16,
+   "categories": [
+    "event",
+    "goods"
+   ],
+   "works": [
+    "進撃の巨人"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Newscast.jp",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwN1RhLVpEQ0o5Szh4RVFuMkd0dWRDalRZdUJvejRGQ3BSdTRXQ1VjZHJ0RmFhNWJrU0VabTR6WlVTT3NxVjFSRFB4OXdFNkE?oc=5",
+     "via": "Googleニュース「アニメ」"
+    }
+   ]
+  },
+  {
+   "title": "声優で元NGT48の長谷川玲奈さん、母校の胎内市黒川中学校で初講演「つらい経験を糧にして」",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9teF9fQ1pVS2tIdTBFbWwzMkJtbzVoMnFraHg0Q0ZyY3BZRTl6clBRZVhHbnpWVnF2TVRMWTA3WEhaRkxrdmZiX0RHNkZudm5WV3V1dHBzTWVOUjY3ZkE?oc=5",
+   "pubDate": "2026-12-01T01:00:00.000Z",
+   "firstSeen": "2026-12-01T01:17:53.958Z",
+   "image": null,
+   "source": "新潟日報",
+   "sourceId": "gnews-seiyu",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "cast"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "新潟日報",
+     "sourceId": "gnews-seiyu",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9teF9fQ1pVS2tIdTBFbWwzMkJtbzVoMnFraHg0Q0ZyY3BZRTl6clBRZVhHbnpWVnF2TVRMWTA3WEhaRkxrdmZiX0RHNkZudm5WV3V1dHBzTWVOUjY3ZkE?oc=5",
+     "via": "Googleニュース「声優」"
+    }
+   ]
+  },
+  {
+   "title": "毎年恒例「スタジオジブリ ウィンター・キャンペーン」が今年も開催！ ジブリ関連作品の購入でオリジナル卓上カレンダーがもらえる(GAME Watch)",
+   "summary": "ウォルト・ディズニー・ジャパンは、スタジオジブリ関連のブルーレイやDVD、4K UHDを対象とした「スタジオジブリ ウィンター・キャンペーン」を12月2日より実施する。【画像】ジブリがいっぱいCOLL",
+   "link": "https://news.yahoo.co.jp/articles/bd6f215e33807e18942ba1dce1a9fca0d26c3283?source=rss",
+   "pubDate": "2026-12-01T01:00:00.000Z",
+   "firstSeen": "2026-12-01T01:17:53.958Z",
+   "image": null,
+   "source": "GAME Watch（Yahoo!ニュース エンタメ）",
+   "sourceId": "yahoo-ent",
+   "syndicated": true,
+   "kind": "general",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "media"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GAME Watch（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/bd6f215e33807e18942ba1dce1a9fca0d26c3283?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "絶体絶命なビリーの元へ母・アリス登場…本編映像公開 ディズニーヒロイン大集結の入場者特典も＜ビリーと魔法のはじまり＞(WEBザテレビジョン)",
+   "summary": "畑芽育、生田斗真らが日本版声優を務めるディズニー・アニメーション劇場版「ビリーと魔法のはじまり」が12月4日(金)に公開。このたび、すでに全米公開され反響を呼んでいる、主人公・ビリーと母・アリスの絆を",
+   "link": "https://news.yahoo.co.jp/articles/d6ed237dfe35492ff66c3f82e4a47e1142f34d96?source=rss",
+   "pubDate": "2026-12-01T01:00:00.000Z",
+   "firstSeen": "2026-12-01T01:17:53.958Z",
+   "image": null,
+   "source": "WEBザテレビジョン（Yahoo!ニュース エンタメ）",
+   "sourceId": "yahoo-ent",
+   "syndicated": true,
+   "kind": "general",
+   "lang": "ja",
+   "score": 9,
+   "categories": [
+    "cast",
+    "movie"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "WEBザテレビジョン（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/d6ed237dfe35492ff66c3f82e4a47e1142f34d96?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "Netflix、アニメ専用ページ新設－日本発の人気作品でファン拡大へ",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNlNySVE1NTVqQjFCLU1waGJySm1hU0Y1YWtkMUdDR1B0VjZzRlNlR1RIYUc5YTJYOEFkSVJ4VUNmUE52SkZjaGVqYzhnRHU3Z214clEyY1JjRFFvTUNsd2Q4ZngtWDdNQ21XeUZ5VzhaQ2ptWjNzQjlXNjI5QWxNa2t4cWlLMURvaFBsMlVn?oc=5",
+   "pubDate": "2026-12-01T00:43:00.000Z",
+   "firstSeen": "2026-12-01T01:17:53.958Z",
+   "image": null,
+   "source": "Bloomberg.com",
+   "sourceId": "gnews-anime",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "broadcast"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Bloomberg.com",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNlNySVE1NTVqQjFCLU1waGJySm1hU0Y1YWtkMUdDR1B0VjZzRlNlR1RIYUc5YTJYOEFkSVJ4VUNmUE52SkZjaGVqYzhnRHU3Z214clEyY1JjRFFvTUNsd2Q4ZngtWDdNQ21XeUZ5VzhaQ2ptWjNzQjlXNjI5QWxNa2t4cWlLMURvaFBsMlVn?oc=5",
+     "via": "Googleニュース「アニメ」"
+    }
+   ]
+  },
+  {
+   "title": "まるで本物の飴玉！ガシャポン「サンリオキャラクターズ」パッケージに入ったキャンディチャーム全6種、カラフルなボールチェーン付き",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/01/191855.html",
+   "pubDate": "2026-12-01T00:40:02.000Z",
+   "firstSeen": "2026-12-01T01:17:53.958Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "general",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/01/191855.html"
+    }
+   ]
+  },
   {
    "title": "『幻想水滸伝 STAR LEAP』初コラボはアニメ「幻想水滸伝」！リリュウたちの前日譚を描くイベントRPG「在りし日の誓い」配信",
    "summary": "『幻想水滸伝 STAR LEAP』初のコラボ！アニメ「幻想水滸伝」のイベントRPG「在りし日の誓い」 『幻想水滸伝 STAR LEAP』（以下、『幻水SP』）のイベントRPGでは、ゲーム本編やシリーズ過去作では語られなかった物語を体験できま…",
@@ -9582,6 +9954,57 @@
      "name": "にじめん",
      "sourceId": "nijimen",
      "link": "https://nijimen.kusuguru.co.jp/topics/672891"
+    }
+   ]
+  },
+  {
+   "title": "ガシャポン「たまごっち」ブリスターパッケージコレクション第2弾！裏面まで可愛いデザインのまめっち、くちぱっちなど全5種",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/01/191853.html",
+   "pubDate": "2026-12-01T00:15:02.000Z",
+   "firstSeen": "2026-12-01T01:17:53.958Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "general",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/01/191853.html"
+    }
+   ]
+  },
+  {
+   "title": "中恵光城インタビュー！ 声優・歌手の中恵光城、10ヶ所20公演、すべて異なる内容の全国ツアーを開催！",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1LTWhiWVdPVTVETWJlcTFtaTFyNUhEZzVpaVNCdDNvZmhlMHJQRnY3T1M5MVlDaVBNN0JsWjN5MXJMYS1PclZOQzRvSE9sU3ZUTmZPdUtReVk?oc=5",
+   "pubDate": "2026-12-01T00:03:46.000Z",
+   "firstSeen": "2026-12-01T01:17:53.958Z",
+   "image": null,
+   "source": "ガルポ！",
+   "sourceId": "gnews-seiyu",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "cast"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ガルポ！",
+     "sourceId": "gnews-seiyu",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1LTWhiWVdPVTVETWJlcTFtaTFyNUhEZzVpaVNCdDNvZmhlMHJQRnY3T1M5MVlDaVBNN0JsWjN5MXJMYS1PclZOQzRvSE9sU3ZUTmZPdUtReVk?oc=5",
+     "via": "Googleニュース「声優」"
     }
    ]
   },
@@ -9725,6 +10148,13 @@
      "sourceId": "gnews-seiyu",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE84NjNiRHoyUlU0d3dza1JWeWo1UmFXX2NSRmZKejBEenh0NUk0N0FwQ1J4WUtwMVJRVVM4RlVaZG9GbFgwZnNzaS1KUDVxTWdvZnR6aHNWdw?oc=5",
      "via": "Googleニュース「声優」"
+    },
+    {
+     "name": "TBS NEWS DIG Powered by JNN（Yahoo!ニュース）",
+     "sourceId": "gnews-seiyu",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xd0lmUllrNkphSTZVOURhUU9pZTdjZ0hlVEdhckFsU0VZUUdMMHFPOVB4VzM2ejJEYThzZEpQOHZWTW9yUkZJdnJZejJPaE5tRklnTXBpZlVEbkljM3JxUkZZdFZrNmFJMnZSSFRQWkdKbTV2SXA4VGU5ZjRFUlU?oc=5",
+     "via": "Googleニュース「声優」",
+     "syndicated": true
     }
    ]
   },
@@ -9751,6 +10181,34 @@
      "name": "インサイド",
      "sourceId": "inside-games",
      "link": "https://www.inside-games.jp/article/2026/12/01/191850.html"
+    }
+   ]
+  },
+  {
+   "title": "エヴァ新劇場版4作、Netflixで12月18日から国内見放題独占 全7作品の見る順番",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JbGd1cHlYc29RZUZCZHM3Rng4bko2T2xhS0NWVzA5c1d2RnFSVm9RdU1vVHFBNi1LdGZ2WlNpQ3AzY1JvcTNIbHZYYktrYlZuU3ZSRkR4SzlxNHFCcVFHUVU0REVtbHg2OTM5d19IV04?oc=5",
+   "pubDate": "2026-11-30T23:08:04.000Z",
+   "firstSeen": "2026-12-01T01:17:53.958Z",
+   "image": null,
+   "source": "https://mediadogs.jp/",
+   "sourceId": "gnews-movie",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "broadcast",
+    "movie"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "https://mediadogs.jp/",
+     "sourceId": "gnews-movie",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JbGd1cHlYc29RZUZCZHM3Rng4bko2T2xhS0NWVzA5c1d2RnFSVm9RdU1vVHFBNi1LdGZ2WlNpQ3AzY1JvcTNIbHZYYktrYlZuU3ZSRkR4SzlxNHFCcVFHUVU0REVtbHg2OTM5d19IV04?oc=5",
+     "via": "Googleニュース「劇場版 アニメ」"
     }
    ]
   },
@@ -10912,6 +11370,35 @@
    ]
   },
   {
+   "title": "「異次元にヤバくて」柴田理恵の“暗殺の母”役にアニメファン大絶賛のワケ 本人出演実写版も大バズリ（ピンズバNEWS）",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45azh4MGg5RUpFUFhqTEpOR1NmZDlDZV9KZ3NlYVFETmtUMGNHS1RhVHlndjVjQ3RVZnZFZmctYkZ5bnQzZWVXeHhoQjlqbldMWW5pWGN3NWVORGxHRzNPcGxWUG5LTThnbThGT0tXdFpZWHg0NFprV3MyVEJLQWM?oc=5",
+   "pubDate": "2026-11-30T20:51:17.000Z",
+   "firstSeen": "2026-12-01T01:17:53.958Z",
+   "image": null,
+   "source": "ピンズバNEWS（Yahoo!ニュース）",
+   "sourceId": "gnews-anime",
+   "syndicated": true,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "cast",
+    "stage"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ピンズバNEWS（Yahoo!ニュース）",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45azh4MGg5RUpFUFhqTEpOR1NmZDlDZV9KZ3NlYVFETmtUMGNHS1RhVHlndjVjQ3RVZnZFZmctYkZ5bnQzZWVXeHhoQjlqbldMWW5pWGN3NWVORGxHRzNPcGxWUG5LTThnbThGT0tXdFpZWHg0NFprV3MyVEJLQWM?oc=5",
+     "via": "Googleニュース「アニメ」",
+     "syndicated": true
+    }
+   ]
+  },
+  {
    "title": "Ranma ½ Season 3 ‒ Episode 9",
    "summary": "Any normal girl would likely be killed by Ryoga’s rough-housing.",
    "link": "https://www.animenewsnetwork.com/review/ranma-season-3/episode-9/.244308",
@@ -10961,6 +11448,35 @@
      "name": "映画ナタリー",
      "sourceId": "natalie-eiga",
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5nQ1l2eTBWQU5uN054OWNreldNOUlUcVpTR0ROS21EMG8wdXdQeGtfVEJBMHVET0FGTmtDMkVjQjlLYXkySG5WZmhjQQ?oc=5"
+    }
+   ]
+  },
+  {
+   "title": "実写「マッシュル」宮世琉弥、JO1河野、トラジャ松田、宮野真守ら16人のキャスト発表（動画あり / コメントあり）",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1oZXppb01lS2xJWDg0STdUNEwzeWI5Y1dNdVdNS2lXVWNhd0k1VHZBb3p4THl2ZjF5cDZGS2VIMlpXRzh1U0tFNzFfRmg?oc=5",
+   "pubDate": "2026-11-30T20:30:00.000Z",
+   "firstSeen": "2026-12-01T01:17:53.958Z",
+   "image": null,
+   "source": "コミックナタリー",
+   "sourceId": "natalie-comic",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "cast",
+    "stage"
+   ],
+   "works": [
+    "マッシュル"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "コミックナタリー",
+     "sourceId": "natalie-comic",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1oZXppb01lS2xJWDg0STdUNEwzeWI5Y1dNdVdNS2lXVWNhd0k1VHZBb3p4THl2ZjF5cDZGS2VIMlpXRzh1U0tFNzFfRmg?oc=5"
     }
    ]
   },
@@ -11296,6 +11812,12 @@
      "name": "山陽新聞",
      "sourceId": "gnews-seiyu",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1COUR6RGdUWWo0UHhEVkxUWmJCOXJNN1FxRERBSFBIeWJMTTNtclBhMmFYdTZlaF9leGpuV216LW0ycU9zS0ZKR0VfWVpwSU5zalE?oc=5",
+     "via": "Googleニュース「声優」"
+    },
+    {
+     "name": "佐賀新聞",
+     "sourceId": "gnews-seiyu",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GSU9BYzdCZFVqZ21zRGc5RzltSTNPUkdzbDJkN3o2SHppQ3NCbjQyVkhEazNoaVFNRGdlWjdQa3FicEtCYzF3MDlQU1JqM1VXZVFxLU9R?oc=5",
      "via": "Googleニュース「声優」"
     },
     {
@@ -11858,6 +12380,35 @@
      "name": "PR TIMES",
      "sourceId": "prtimes",
      "link": "https://prtimes.jp/main/html/rd/p/000000346.000122205.html"
+    }
+   ]
+  },
+  {
+   "title": "『このライトノベルがすごい! 2027』（宝島社刊）総合第4位にランクイン！『不死探偵・冷堂紅葉』コミカライズ連載開始記念Xフォロー＆RPキャンペーン開催中！楠元とうか先生直筆サイン色紙プレゼント！",
+   "summary": "キルタイムコミュニケーションは、『不死探偵・冷堂紅葉( [画像1...",
+   "link": "https://prtimes.jp/main/html/rd/p/000001069.000049835.html",
+   "pubDate": "2026-11-30T15:10:00.000Z",
+   "firstSeen": "2026-12-01T01:17:53.958Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "media"
+   ],
+   "works": [
+    "このライトノベルがすごい! 2027",
+    "不死探偵・冷堂紅葉"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000001069.000049835.html"
     }
    ]
   },
@@ -12426,6 +12977,32 @@
      "name": "Anime News Network",
      "sourceId": "ann",
      "link": "https://www.animenewsnetwork.com/this-week-in-mobile-games/2026-11-30/.244112"
+    }
+   ]
+  },
+  {
+   "title": "株式会社 BLUE RIGHTSがポケモン30周年記念Pokemon Special Music Video「エバーグリーン」をプロデュース",
+   "summary": "URL : 【Pokemon Special Music Video「エバーグリーン」について】 アニメーションは山田尚子が監督し、圡屋陽平が演出、柳澤彼方がキャラクターデザイン・作画監...",
+   "link": "https://prtimes.jp/main/html/rd/p/000000015.000141283.html",
+   "pubDate": "2026-11-30T14:00:00.000Z",
+   "firstSeen": "2026-12-01T01:17:53.958Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "cast"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000000015.000141283.html"
     }
    ]
   },
@@ -14345,9 +14922,9 @@
     },
     {
      "name": "マイナビニュース",
-     "sourceId": "gnews-anime",
+     "sourceId": "gnews-movie",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Eb3ZXQzNmRTJ2S195MnRMb0p4elB6TjNBeDRJZURyZWhiRDRleWwxOEk1Q1h2VUN1b0lBQVp6UUFxbWFVS21DamlPUWxWQXFVMWZHZV9NamEtcG8w?oc=5",
-     "via": "Googleニュース「アニメ」"
+     "via": "Googleニュース「劇場版 アニメ」"
     },
     {
      "name": "映画ナタリー（Yahoo!ニュース エンタメ）",
@@ -14697,6 +15274,12 @@
      "name": "PR TIMES",
      "sourceId": "gnews-seiyu",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vRU5IZFF2ZW5qemZ6UVZTbFFUZTFEYUhqYmNHZmlCMlR5WXZZazIwekdMVm9XT3ZYU1BPTlc2TWVWbnVjRXdsazIyNUpHSjh5T2ttYnpPUVppZzFkWUdyR2h5TDU3d1F0bGc?oc=5",
+     "via": "Googleニュース「声優」"
+    },
+    {
+     "name": "オリコンニュース",
+     "sourceId": "gnews-seiyu",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5WVHFmM1VXOWx0Ymh4dWFELWZPTUZRLXRXZTlVUXRSV2JlQUFnNXNfVUFGOTdhRlRhSWZxZTFPbTl0LUw0dlBjanMxRmVpZ1R2T2xXQUNmaTg?oc=5",
      "via": "Googleニュース「声優」"
     }
    ]
@@ -18232,9 +18815,9 @@
     },
     {
      "name": "Yahoo!ニュース",
-     "sourceId": "gnews-anime",
+     "sourceId": "gnews-movie",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YQ3ZiSWx6NlV5MFNTTXZMWV93VXljdEJjVHc0aFo4VlpEdkYxdTNCRlpxVzlZT3F3WjQzSFpuWk9FbDZNZEpuRDktbTB4YUJxdFJvQW5lbEFZRk10X0lXcHRVMGg4S19ISkNYNUM1ekhZazhkUUJIQ2w2MFJZalU?oc=5",
-     "via": "Googleニュース「アニメ」",
+     "via": "Googleニュース「劇場版 アニメ」",
      "syndicated": true
     },
     {
@@ -26719,7 +27302,7 @@
    "firstSeen": "2026-11-30T04:17:52.978Z",
    "image": null,
    "source": "激ロック",
-   "sourceId": "gnews-seiyu",
+   "sourceId": "gnews-anime",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -26733,9 +27316,9 @@
    "sources": [
     {
      "name": "激ロック",
-     "sourceId": "gnews-seiyu",
+     "sourceId": "gnews-anime",
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYlUtUHRKazNqb0ViTGxOUm1TQWdnNTdhb0xUVWNrckU1WE1vYVpmYkNuUEhldTlGM0ZvRnhrMlVSREFIekdZRkxoZmgxVmVHZ3N0dC02SlhuZlBOaHlHcHRSbmZhRGpyTHJhOFpjWHhuV2k4Y3d3c2llOU43aVZIWURvei00TFJFZE5iYmFnU3BJSUk?oc=5",
-     "via": "Googleニュース「声優」"
+     "via": "Googleニュース「アニメ」"
     }
    ]
   },
@@ -29456,9 +30039,9 @@
     },
     {
      "name": "アニメ！アニメ！（Yahoo!ニュース）",
-     "sourceId": "gnews-anime",
+     "sourceId": "gnews-movie",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kQWdJYnRXeFppWllmWjkyajQ4TFplSmh6TzlWV0h0b2NNQkFTOUhIZkZYeFBEWlN5SFBSOEU5U0NrSEhRTzhKN0FKMjU1R3lhUnlvblp6UHJOLVNVY0NVTl9ha1NjWWxIbzRudWdNY0hsWlJXMlBYTnJQQU1mU2c?oc=5",
-     "via": "Googleニュース「アニメ」",
+     "via": "Googleニュース「劇場版 アニメ」",
      "syndicated": true
     }
    ]
@@ -35013,10 +35596,10 @@
    "pubDate": "2026-11-28T09:30:00.000Z",
    "firstSeen": "2026-11-28T10:17:55.761Z",
    "image": null,
-   "source": "ナタリー",
-   "sourceId": "gnews-tvanime",
+   "source": "コミックナタリー",
+   "sourceId": "natalie-comic",
    "syndicated": false,
-   "kind": "aggregator",
+   "kind": "specialist",
    "lang": "ja",
    "score": 8,
    "categories": [],
@@ -35026,10 +35609,9 @@
    "spoiler": false,
    "sources": [
     {
-     "name": "ナタリー",
-     "sourceId": "gnews-tvanime",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0xRVdIOVB2OEVNSmJ2YWxmcDFqSmZVanQyLXZGTVZZWTRpNjNJYUxSUmhhMll3dWxRY3puZl9EbElVaTlXX1pJNlcyQks?oc=5",
-     "via": "Googleニュース「TVアニメ 放送」"
+     "name": "コミックナタリー",
+     "sourceId": "natalie-comic",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0xRVdIOVB2OEVNSmJ2YWxmcDFqSmZVanQyLXZGTVZZWTRpNjNJYUxSUmhhMll3dWxRY3puZl9EbElVaTlXX1pJNlcyQks?oc=5"
     }
    ]
   },
@@ -192297,576 +192879,6 @@
      "sourceId": "yahoo-ent",
      "link": "https://news.yahoo.co.jp/articles/d85618408d7e38862ad49aa63a63cfc233a13f95?source=rss",
      "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "アフタヌーンティー・ティールームの「福袋」が神内容！人気＆限定茶葉がたっぷり入って紅茶好きは必見♪(ぴあ)",
-   "summary": "アフタヌーンティー・ティールームの福袋「ニューイヤーズバッグ2027」が登場！2026年11月26日（木）正午から、店頭受取サイトで事前Web予約販売がスタートします。【全ての画像】Afternoon",
-   "link": "https://news.yahoo.co.jp/articles/3833165ad6b410f4d751c8933a2246d46a1a7688?source=rss",
-   "pubDate": "2026-11-15T13:00:10.000Z",
-   "firstSeen": "2026-11-15T13:17:57.719Z",
-   "image": null,
-   "source": "ぴあ（Yahoo!ニュース エンタメ）",
-   "sourceId": "yahoo-ent",
-   "syndicated": true,
-   "kind": "general",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ぴあ（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/3833165ad6b410f4d751c8933a2246d46a1a7688?source=rss",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "「ビリーと魔法のはじまり」日本版本予告＆ポスタービジュアル公開 畑芽育＆生田斗真のコメントも : ニュース",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5MbW5KWl9uVjYtNkZEWGpGWDVvU2tTYUw4c1RHZV9kbElGRGpkMk11YlRoTjkzclBYMnI1bkVpamdWMTJYbWFNaGJYSQ?oc=5",
-   "pubDate": "2026-11-15T13:00:00.000Z",
-   "firstSeen": "2026-11-15T13:17:57.719Z",
-   "image": null,
-   "source": "アニメハック",
-   "sourceId": "gnews-seiyu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "visual"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "アニメハック",
-     "sourceId": "gnews-seiyu",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5MbW5KWl9uVjYtNkZEWGpGWDVvU2tTYUw4c1RHZV9kbElGRGpkMk11YlRoTjkzclBYMnI1bkVpamdWMTJYbWFNaGJYSQ?oc=5",
-     "via": "Googleニュース「声優」"
-    }
-   ]
-  },
-  {
-   "title": "「ミュージカル『新テニスの王子様』Revolution Live 2027」2027年10月に開催決定",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1XaEZiZVM5bjQyeW5OdXJjVVNyMEFwa3FZanBqWWpCbW9FaXpsU0VlNTVxZ1dFaTNzTGVGM1poazBxWF94NHZQSzdCOXo?oc=5",
-   "pubDate": "2026-11-15T12:22:00.000Z",
-   "firstSeen": "2026-11-15T13:17:57.719Z",
-   "image": null,
-   "source": "コミックナタリー",
-   "sourceId": "natalie-comic",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "stage"
-   ],
-   "works": [
-    "新テニスの王子様"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "コミックナタリー",
-     "sourceId": "natalie-comic",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1XaEZiZVM5bjQyeW5OdXJjVVNyMEFwa3FZanBqWWpCbW9FaXpsU0VlNTVxZ1dFaTNzTGVGM1poazBxWF94NHZQSzdCOXo?oc=5"
-    }
-   ]
-  },
-  {
-   "title": "【セットリスト掲載】MyGO!!!!! 初となる神戸での単独公演2DAYS！9th LIVE「つなぎ目の向こうに」 - 神戸再景編 -レポート(ABEMA TIMES)",
-   "summary": "2026年11月14日（土）・15日（日）、ワールド記念ホール（神戸ポートアイランドホール）にて、MyGO!!!!! 9th LIVE「つなぎ目の向こうに」 - 神戸再景編 -が開催された。本公演は、",
-   "link": "https://news.yahoo.co.jp/articles/08fe98bb10f36acb2e429e1a3af9004be87aecdc?source=rss",
-   "pubDate": "2026-11-15T12:15:34.000Z",
-   "firstSeen": "2026-11-15T12:18:54.210Z",
-   "image": null,
-   "source": "ABEMA TIMES（Yahoo!ニュース エンタメ）",
-   "sourceId": "yahoo-ent",
-   "syndicated": true,
-   "kind": "general",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ABEMA TIMES（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/08fe98bb10f36acb2e429e1a3af9004be87aecdc?source=rss",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "Stranger Than Heaven Game Streams Story Trailer for 2nd Act 'Kure'",
-   "summary": "Game launches on January 15 for Xbox Series X|S, PlayStation 5, PC via Steam",
-   "link": "https://www.animenewsnetwork.com/news/2026-11-15/stranger-than-heaven-game-streams-story-trailer-for-2nd-act-kure/.243829",
-   "pubDate": "2026-11-15T12:15:00.000Z",
-   "firstSeen": "2026-11-15T13:17:57.719Z",
-   "image": null,
-   "source": "Anime News Network",
-   "sourceId": "ann",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "visual",
-    "game"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Anime News Network",
-     "sourceId": "ann",
-     "link": "https://www.animenewsnetwork.com/news/2026-11-15/stranger-than-heaven-game-streams-story-trailer-for-2nd-act-kure/.243829"
-    }
-   ]
-  },
-  {
-   "title": "『学マス』氷渡香名江（CV：安倍彩野夏）のライブシーンが公開！竹内アンナさんが作詞・作曲を手がけた新曲「メタモルフォーゼ」がお披露目",
-   "summary": "初星学園公式YouTubeにてMVをプレミア公開予定。メインシナリオを担当するのは『ペルソナ5』などのシナリオに携わった牧野圭祐氏",
-   "link": "https://news.denfaminicogamer.jp/news/261115r",
-   "pubDate": "2026-11-15T12:07:47.000Z",
-   "firstSeen": "2026-11-15T12:18:54.210Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/11/WS005890.jpg",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "general",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "works": [
-    "学マス"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/261115r"
-    }
-   ]
-  },
-  {
-   "title": "神様の生贄となった村の娘…誰もが予想しないまさかの展開に「ほっこり…」の声【心温まるファンタジー漫画3選】(WEBザテレビジョン)",
-   "summary": "コミックの映像化や、ドラマのコミカライズなどが多い今、エンタメ好きとしてチェックしておきたいホットなマンガ情報をお届けする「ザテレビジョンマンガ部」。【漫画】『勝手に生贄を捧げられて戸惑う神様の話』を",
-   "link": "https://news.yahoo.co.jp/articles/e663f7c1cfdca3dec8ae1cb9f667add8b722ef78?source=rss",
-   "pubDate": "2026-11-15T12:05:00.000Z",
-   "firstSeen": "2026-11-15T12:18:54.210Z",
-   "image": null,
-   "source": "WEBザテレビジョン（Yahoo!ニュース エンタメ）",
-   "sourceId": "yahoo-ent",
-   "syndicated": true,
-   "kind": "general",
-   "lang": "ja",
-   "score": 5,
-   "categories": [],
-   "works": [],
-   "spoiler": true,
-   "sources": [
-    {
-     "name": "WEBザテレビジョン（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/e663f7c1cfdca3dec8ae1cb9f667add8b722ef78?source=rss",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "「手塚治虫と出﨑統がいないと日本アニメはここまで来ていない」2人を知るプロデューサーが証言 - KAI-YOU",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9KMV94dzE4ajgxLThOVnM5b1pQNDU2SFRDb1gtTUZxd2FUVll0R3VtS3pOdVpOaFRxUmlLc1ZuUnd5UkpFUWpNdg?oc=5",
-   "pubDate": "2026-11-15T12:03:00.000Z",
-   "firstSeen": "2026-11-15T12:18:54.210Z",
-   "image": null,
-   "source": "Googleニュース「劇場版 アニメ」",
-   "sourceId": "gnews-movie",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Googleニュース「劇場版 アニメ」",
-     "sourceId": "gnews-movie",
-     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9KMV94dzE4ajgxLThOVnM5b1pQNDU2SFRDb1gtTUZxd2FUVll0R3VtS3pOdVpOaFRxUmlLc1ZuUnd5UkpFUWpNdg?oc=5"
-    },
-    {
-     "name": "千葉テレビ放送",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aRjNMajZzQVZGX2kxRXVyT3RocmRlU0hiU3N0Q2NTejFtN1p0UF9Ga1g3OC1EdHcyOHVxeElmUTNYQnVpMW8weXYyVkM1NVgzNU16T3V0aW56cFhUZVNv?oc=5",
-     "via": "Googleニュース「アニメ」"
-    }
-   ]
-  },
-  {
-   "title": "アニメ「おでかけ子ザメ」劇場版第2弾「水のまちの思い出」制作決定、特報映像も公開（動画あり / コメントあり）",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4wYlBQSkIxdW1kV3VpcDBKUEdySmQwYVpyT0tWcElhSHRnQ081by1ENEJVUXpYc3AyT3E5bVlVc0hKRy1hb2g4THBpaVQ?oc=5",
-   "pubDate": "2026-11-15T12:03:00.000Z",
-   "firstSeen": "2026-11-15T12:18:54.210Z",
-   "image": null,
-   "source": "コミックナタリー",
-   "sourceId": "natalie-comic",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 19,
-   "categories": [
-    "new",
-    "visual",
-    "movie"
-   ],
-   "works": [
-    "おでかけ子ザメ",
-    "水のまちの思い出"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "コミックナタリー",
-     "sourceId": "natalie-comic",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4wYlBQSkIxdW1kV3VpcDBKUEdySmQwYVpyT0tWcElhSHRnQ081by1ENEJVUXpYc3AyT3E5bVlVc0hKRy1hb2g4THBpaVQ?oc=5"
-    },
-    {
-     "name": "コミックナタリー（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/1f773e7d372728ee3af137bc4a73cc73a48d9a2e?source=rss",
-     "syndicated": true
-    },
-    {
-     "name": "コミックナタリー（Yahoo!ニュース）",
-     "sourceId": "gnews-movie",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tS1p0WklUejZrNk5JOGo5TkFGMUJiMlN1X1FCZFJvWTZJS3l4Y1diX05kdkFyck1KVVJGZlZBQkgzb2phQW51R1IweGk0b0dNSG1obVNBSkFTeVN0ZTlvbnNtdzJSQ25sY3hJZWtVZEhZWUlVZER3QU5pbENSeEE?oc=5",
-     "via": "Googleニュース「劇場版 アニメ」",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "おでかけ子ザメ：劇場版アニメ第2弾 「水のまちの思い出」制作 花澤香菜「わくわくしながら待っています」",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wVHN4LXpUT3N6ckk4enVya1lQWWVlQmo0Y1RCSnJGT2RTMTFUX1lyb1o0Vlh4UXZBaU5jUVRSbUgxT1hiUGh1cnlWVDN1NXlheFp0WlN4R25YaFVjZm03SFlFQVJMVTRMY0Zv?oc=5",
-   "pubDate": "2026-11-15T12:03:00.000Z",
-   "firstSeen": "2026-11-15T13:17:57.719Z",
-   "image": null,
-   "source": "Mantan Web",
-   "sourceId": "gnews-movie",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 28,
-   "categories": [
-    "movie"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Mantan Web",
-     "sourceId": "gnews-movie",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wVHN4LXpUT3N6ckk4enVya1lQWWVlQmo0Y1RCSnJGT2RTMTFUX1lyb1o0Vlh4UXZBaU5jUVRSbUgxT1hiUGh1cnlWVDN1NXlheFp0WlN4R25YaFVjZm03SFlFQVJMVTRMY0Zv?oc=5",
-     "via": "Googleニュース「劇場版 アニメ」"
-    },
-    {
-     "name": "MANTANWEB（Yahoo!ニュース）",
-     "sourceId": "gnews-movie",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Id3hvUHo2N1BtX3NHTzJVWWlzNUdVQUFyQWx6UUZXY1QtMFFXVUhqMHZmSGgyWU4yT0xtX1drcW1TWFhsR2hBR1pyODU5OHhHLWtEbFRFR1F5WFZNby1hLTdiWENiX3NCWFBfUXVMa1NzNVRUX1BZTGx2NXY2MnM?oc=5",
-     "via": "Googleニュース「劇場版 アニメ」",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "『アニレヴ 〜2 Time Zone !!!!!〜』第2弾出演者＆キービジュアル解禁！ さらに同日夜に『アニレヴ ~Chaos !!!!!~』の開催も決定！",
-   "summary": "2027年2月6日(土)、7日(日)にわたり開催されるクラブでアニソンを楽しむ、最新エンターテイン...",
-   "link": "https://www.lisani.jp/0000322275/",
-   "pubDate": "2026-11-15T12:00:52.000Z",
-   "firstSeen": "2026-11-15T12:18:54.210Z",
-   "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/11/2611151800-yh-008.jpg",
-   "source": "リスアニ！",
-   "sourceId": "lisani",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 16,
-   "categories": [
-    "visual",
-    "cast",
-    "music"
-   ],
-   "works": [
-    "アニレヴ 〜2 Time Zone !!!!!〜",
-    "アニレヴ ~Chaos !!!!!~"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "リスアニ！",
-     "sourceId": "lisani",
-     "link": "https://www.lisani.jp/0000322275/"
-    }
-   ]
-  },
-  {
-   "title": "人気ディズニー映画3作品がプチプラ雑貨に！「illusie300」限定ランチグッズがコスパ抜群(ぴあ)",
-   "summary": "アンティークなイラストがおしゃれ！ライフスタイル雑貨ブランド「illusie300（イルーシーサンマルマル）」から、ディズニー映画『ふしぎの国のアリス』『ピーター・パン』『おしゃれキャット』のキャラク",
-   "link": "https://news.yahoo.co.jp/articles/bd055549b7732e85c3abbf7e942a687310575998?source=rss",
-   "pubDate": "2026-11-15T12:00:29.000Z",
-   "firstSeen": "2026-11-15T12:18:54.210Z",
-   "image": null,
-   "source": "ぴあ（Yahoo!ニュース エンタメ）",
-   "sourceId": "yahoo-ent",
-   "syndicated": true,
-   "kind": "general",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "movie",
-    "goods"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ぴあ（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/bd055549b7732e85c3abbf7e942a687310575998?source=rss",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "「ブラッククローバー」ノエルが“聖域・海神戦乙女の羽衣鎧”を発動したバトルビジュアル公開",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFBjSUFtS0J0Z1BWN2ZCZXpLRHRqelVyT1NTWld1elRtRlBCenBycVN6azZ4Qkk5YmxUV3liNw?oc=5",
-   "pubDate": "2026-11-15T12:00:00.000Z",
-   "firstSeen": "2026-11-15T12:18:54.210Z",
-   "image": null,
-   "source": "映画.com",
-   "sourceId": "gnews-anime",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 10,
-   "categories": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "映画.com",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFBjSUFtS0J0Z1BWN2ZCZXpLRHRqelVyT1NTWld1elRtRlBCenBycVN6azZ4Qkk5YmxUV3liNw?oc=5",
-     "via": "Googleニュース「アニメ」"
-    },
-    {
-     "name": "映画.com（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/3a3d8ed6b310dd8c681bb96f5e396dfd472bce14?source=rss",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "「マイマイ新子と千年の魔法」原画展が東京・池袋で27年2月5日まで開催中 入場は無料 : ニュース",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QZlA0RTlOUzhtQVlSQnlPY3lNdEM4LTlURTJCc0xYeXNxbDZyR3VRMm1ya1lMalQ5c3RZTFo2RU01X1dqemliQUFOdw?oc=5",
-   "pubDate": "2026-11-15T12:00:00.000Z",
-   "firstSeen": "2026-11-15T12:18:54.210Z",
-   "image": null,
-   "source": "アニメハック",
-   "sourceId": "gnews-movie",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "event"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "アニメハック",
-     "sourceId": "gnews-movie",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QZlA0RTlOUzhtQVlSQnlPY3lNdEM4LTlURTJCc0xYeXNxbDZyR3VRMm1ya1lMalQ5c3RZTFo2RU01X1dqemliQUFOdw?oc=5",
-     "via": "Googleニュース「劇場版 アニメ」"
-    }
-   ]
-  },
-  {
-   "title": "元スピードスケート選手の高木菜那さんと俳優・声優の猪野学さん、「ツール・ド・naruto」初参加",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDWHNmUElZOEIzbU1ZQkdXYVRQUDlJRWh0NDRCM1o5dTdDcFVVLWduWm5rUWRaYTEzQW1vR19pMm9TdFB4YXhZOUVUVTh1QTlrV0RWWmln?oc=5",
-   "pubDate": "2026-11-15T12:00:00.000Z",
-   "firstSeen": "2026-11-15T12:18:54.210Z",
-   "image": null,
-   "source": "徳島新聞デジタル",
-   "sourceId": "gnews-seiyu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "cast"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "徳島新聞デジタル",
-     "sourceId": "gnews-seiyu",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDWHNmUElZOEIzbU1ZQkdXYVRQUDlJRWh0NDRCM1o5dTdDcFVVLWduWm5rUWRaYTEzQW1vR19pMm9TdFB4YXhZOUVUVTh1QTlrV0RWWmln?oc=5",
-     "via": "Googleニュース「声優」"
-    }
-   ]
-  },
-  {
-   "title": "長濱ねる（28）の“ひもドレス”姿に反響「かわいい」「最強」「デコルテ綺麗すぎ」(マグミクス)",
-   "summary": "長濱ねるさん（28歳）が「YSL HOLIDAY PRIVATE PARTY」に出席し、大人っぽい黒ドレス姿を披露して注目を集めています。【画像】え、「かわいい」こちらが長濱ねるさんの“ひもドレス”姿",
-   "link": "https://news.yahoo.co.jp/articles/b1577b83098bac7b0ee7bd1b435980c9abbf0434?source=rss",
-   "pubDate": "2026-11-15T11:50:00.000Z",
-   "firstSeen": "2026-11-15T12:18:54.210Z",
-   "image": null,
-   "source": "マグミクス（Yahoo!ニュース エンタメ）",
-   "sourceId": "yahoo-ent",
-   "syndicated": true,
-   "kind": "general",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "マグミクス（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/b1577b83098bac7b0ee7bd1b435980c9abbf0434?source=rss",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "『ドラえもん』ネクタイBOXセットが発売！表はビジネス柄、小剣にドラえもんのクレリックタイ＆同柄キューブBOX全9種",
-   "summary": "ドラえもん ネクタイBOXセットの特徴 セットの中身は、ドラえもんデザインのネクタイと、その小剣と同じ柄・同じ色で仕立てた専用BOX。キャラクターネクタイに抵抗があった方にも選びやすいよう、表から見える部分は落ち着いたデザインにまとめ、ドラ…",
-   "link": "https://nijimen.kusuguru.co.jp/topics/658614",
-   "pubDate": "2026-11-15T11:26:18.000Z",
-   "firstSeen": "2026-11-15T12:18:54.210Z",
-   "image": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/11/8b5a0fbcbe494cd396baa5cba6062e25.webp",
-   "source": "にじめん",
-   "sourceId": "nijimen",
-   "syndicated": false,
-   "kind": "general",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "works": [
-    "ドラえもん"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "にじめん",
-     "sourceId": "nijimen",
-     "link": "https://nijimen.kusuguru.co.jp/topics/658614"
-    }
-   ]
-  },
-  {
-   "title": "『ポケモン』BOSSの「宇宙人ジョーンズ」がポケモンを調査中。ピカチュウになりきったジョーンズがシュールすぎる",
-   "summary": "調査結果は明日11月16日より順次公開。X上では「かわいい」「どうしてこうなった」「仕事を選ばなすぎる」など反応集まる",
-   "link": "https://news.denfaminicogamer.jp/news/261115q",
-   "pubDate": "2026-11-15T11:16:38.000Z",
-   "firstSeen": "2026-11-15T12:18:54.210Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/11/HW4jJfcbcAAvGkk-1024x722.png",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "general",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "ranking"
-   ],
-   "works": [
-    "ポケモン"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/261115q"
-    }
-   ]
-  },
-  {
-   "title": "『To LOVEる』一番くじ 矢吹先生100％の「神賞品」に「たまらん」「有休取った」(マグミクス)",
-   "summary": "2026年11月11日（水）、「一番くじ（BANDAI SPIRITS）」X（旧：Twitter）アカウント（@ichibanKUJI）が、「一番くじ To LOVEる-とらぶる-ダークネス」について",
-   "link": "https://news.yahoo.co.jp/articles/8c7e96d92997442f9752dc5f26ef694d61f36de9?source=rss",
-   "pubDate": "2026-11-15T11:10:00.000Z",
-   "firstSeen": "2026-11-15T11:17:58.237Z",
-   "image": null,
-   "source": "マグミクス（Yahoo!ニュース エンタメ）",
-   "sourceId": "yahoo-ent",
-   "syndicated": true,
-   "kind": "general",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "goods"
-   ],
-   "works": [
-    "To LOVEる"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "マグミクス（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/8c7e96d92997442f9752dc5f26ef694d61f36de9?source=rss",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "アニメ「スティール・ボール・ラン」ディエゴ役・石川界人さんにインタビュー！ハイテンションから恐竜化まで振り幅が広すぎる役柄の演じ方",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA0b3ZsT1Z0dE1Tc2FCblA5LUNqNFNsaERrWE5pUFdRSTN6X2xFR1ZJWWdVUWZqNTVfX0pOWXBhbVV4ZTYz?oc=5",
-   "pubDate": "2026-11-15T11:03:33.000Z",
-   "firstSeen": "2026-11-15T11:17:58.237Z",
-   "image": null,
-   "source": "@DIME アットダイム",
-   "sourceId": "gnews-anime",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 8,
-   "categories": [],
-   "works": [
-    "スティール・ボール・ラン"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "@DIME アットダイム",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA0b3ZsT1Z0dE1Tc2FCblA5LUNqNFNsaERrWE5pUFdRSTN6X2xFR1ZJWWdVUWZqNTVfX0pOWXBhbVV4ZTYz?oc=5",
-     "via": "Googleニュース「アニメ」"
     }
    ]
   }
