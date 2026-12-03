@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-03T18:14:32.587Z",
+ "generatedAt": "2026-12-03T18:18:31.159Z",
  "count": 6000,
  "dedupe": {
   "exact": 5538,
   "syndicated": 536,
   "similar": 743,
-  "syndicatedTotal": 6609,
+  "syndicatedTotal": 6608,
   "syndicatedLeft": 1260
  },
  "calendar": [
@@ -9422,8 +9422,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1313,
-   "accepted": 1249
+   "archived": 1314,
+   "accepted": 1250
   },
   {
    "id": "gnews-movie",
@@ -9521,8 +9521,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 29799,
-   "accepted": 3456
+   "archived": 29798,
+   "accepted": 3455
   },
   {
    "id": "prtimes",
@@ -9532,7 +9532,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 30025,
+   "archived": 30029,
    "accepted": 513
   },
   {
@@ -10762,6 +10762,33 @@
      "name": "Anime News Network",
      "sourceId": "ann",
      "link": "https://www.animenewsnetwork.com/review/the-world-strongest-witch/episode-9/.244425"
+    }
+   ]
+  },
+  {
+   "title": "声優と夜あそび 木【浪川大輔×下野紘】#25",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pX1YtOE8yV01mMXl3SW5uWnlyMUdtRi1xTDdMTmdWaHRMdzdwcmdDVWJ5MEdJVC1BRFFyTkJpQm0xTmNOTWZ4NkdzZzdtUERPeXExZkhVald3NWszV0NkbjQ2NVFYT3ll?oc=5",
+   "pubDate": "2026-12-03T13:26:53.000Z",
+   "firstSeen": "2026-12-03T18:17:55.279Z",
+   "image": null,
+   "source": "ABEMA",
+   "sourceId": "gnews-seiyu",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "cast"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ABEMA",
+     "sourceId": "gnews-seiyu",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pX1YtOE8yV01mMXl3SW5uWnlyMUdtRi1xTDdMTmdWaHRMdzdwcmdDVWJ5MEdJVC1BRFFyTkJpQm0xTmNOTWZ4NkdzZzdtUERPeXExZkhVald3NWszV0NkbjQ2NVFYT3ll?oc=5",
+     "via": "Googleニュース「声優」"
     }
    ]
   },
@@ -29318,7 +29345,7 @@
    "firstSeen": "2026-12-02T13:18:26.890Z",
    "image": null,
    "source": "アニメイトタイムズ",
-   "sourceId": "gnews-seiyu",
+   "sourceId": "gnews-tvanime",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -29333,9 +29360,9 @@
    "sources": [
     {
      "name": "アニメイトタイムズ",
-     "sourceId": "gnews-seiyu",
+     "sourceId": "gnews-tvanime",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByQ1RHOGstZ09SV3JSa1g2clBrZExjUWNuVHlKbHk4djNlQmoxS2psa3ZISzFxSXg4MnctMUpVRXlUa0tYSDFXNG10UHJXVWdkZnNCRnJWRk5kV2JhUUhiR016UXlzVVZpbjhz?oc=5",
-     "via": "Googleニュース「声優」"
+     "via": "Googleニュース「TVアニメ 放送」"
     }
    ]
   },
@@ -193937,32 +193964,6 @@
      "sourceId": "yahoo-ent",
      "link": "https://news.yahoo.co.jp/articles/e1bfe43e879ca6d0f70c1b0d77b23c2c5fbb9d2a?source=rss",
      "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "【コスプレ】大胆で華麗な足上げポーズで美脚を披露！『FGO』イシュタルの黒髪なびく美貌に目が釘付け【写真9枚】",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/11/18/191196.html",
-   "pubDate": "2026-11-18T11:00:03.000Z",
-   "firstSeen": "2026-11-18T11:18:03.412Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "general",
-   "lang": "ja",
-   "score": 6,
-   "categories": [],
-   "works": [
-    "FGO"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/18/191196.html"
     }
    ]
   }
