@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T19:08:45.770Z",
+ "generatedAt": "2026-12-04T19:18:27.730Z",
  "count": 6000,
  "dedupe": {
   "exact": 5569,
@@ -9515,8 +9515,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 944,
-   "accepted": 942
+   "archived": 945,
+   "accepted": 943
   },
   {
    "id": "lisani",
@@ -9591,7 +9591,7 @@
    "lang": "ja",
    "ok": true,
    "error": null,
-   "fetched": 98,
+   "fetched": 100,
    "archived": 961,
    "accepted": 884
   },
@@ -9603,8 +9603,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 2608,
-   "accepted": 2308
+   "archived": 2607,
+   "accepted": 2307
   },
   {
    "id": "natalie-eiga",
@@ -9691,7 +9691,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 29887,
+   "archived": 29859,
    "accepted": 523
   },
   {
@@ -24910,7 +24910,7 @@
    "firstSeen": "2026-12-03T15:18:07.174Z",
    "image": null,
    "source": "オリコンニュース",
-   "sourceId": "gnews-seiyu",
+   "sourceId": "gnews-movie",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -24928,9 +24928,9 @@
    "sources": [
     {
      "name": "オリコンニュース",
-     "sourceId": "gnews-seiyu",
+     "sourceId": "gnews-movie",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1idkh5cGYwc2dKT2lDek1jbFJkVzYwOVNqT2kzTmMzNzZ4Q0tRb1o2VTMwMmljTnBxNkp0eHFCM2JzSUhsRkhLM1lGVHNwa1EtYnlsWEtB?oc=5",
-     "via": "Googleニュース「声優」"
+     "via": "Googleニュース「劇場版 アニメ」"
     },
     {
      "name": "宮崎日日新聞DIGITAL",
@@ -25103,7 +25103,7 @@
    "syndicated": false,
    "kind": "general",
    "lang": "ja",
-   "score": 14,
+   "score": 18,
    "categories": [
     "new",
     "movie"
@@ -25241,24 +25241,27 @@
    "pubDate": "2026-12-03T15:00:00.000Z",
    "firstSeen": "2026-12-03T15:18:07.174Z",
    "image": null,
-   "source": "ナタリー",
-   "sourceId": "gnews-movie",
+   "source": "コミックナタリー",
+   "sourceId": "natalie-comic",
    "syndicated": false,
-   "kind": "aggregator",
+   "kind": "specialist",
    "lang": "ja",
-   "score": 16,
+   "score": 20,
    "categories": [
     "movie",
     "new"
    ],
-   "works": [],
+   "works": [
+    "うつろうカノジョたち",
+    "キング",
+    "キスしたい男"
+   ],
    "spoiler": false,
    "sources": [
     {
-     "name": "ナタリー",
-     "sourceId": "gnews-movie",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9vTTE0bUMzZ1BYTE15a1dtNU5Neng0VXp6WjcxeWM3X1l3T2dpWlEyTUVWaEg0Qk12SUttcjZpaVBDc29IbWdjcjdzTWQ?oc=5",
-     "via": "Googleニュース「劇場版 アニメ」"
+     "name": "コミックナタリー",
+     "sourceId": "natalie-comic",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9vTTE0bUMzZ1BYTE15a1dtNU5Neng0VXp6WjcxeWM3X1l3T2dpWlEyTUVWaEg0Qk12SUttcjZpaVBDc29IbWdjcjdzTWQ?oc=5"
     },
     {
      "name": "コミックナタリー（Yahoo!ニュース エンタメ）",
