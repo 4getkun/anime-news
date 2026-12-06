@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-06T17:18:36.169Z",
+ "generatedAt": "2026-12-06T18:18:48.375Z",
  "count": 6000,
  "dedupe": {
-  "exact": 5441,
+  "exact": 5444,
   "syndicated": 530,
   "similar": 720,
-  "syndicatedTotal": 6539,
+  "syndicatedTotal": 6541,
   "syndicatedLeft": 1272
  },
  "calendar": [
@@ -9449,8 +9449,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 5039,
-   "accepted": 4766
+   "archived": 5044,
+   "accepted": 4768
   },
   {
    "id": "gnews-tvanime",
@@ -9460,8 +9460,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1290,
-   "accepted": 1225
+   "archived": 1291,
+   "accepted": 1226
   },
   {
    "id": "gnews-movie",
@@ -9570,7 +9570,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 27487,
+   "archived": 27479,
    "accepted": 492
   },
   {
@@ -9921,6 +9921,13 @@
      "name": "オリコン（Yahoo!ニュース エンタメ）",
      "sourceId": "yahoo-ent",
      "link": "https://news.yahoo.co.jp/articles/e0133c5d17d71126c81c0321fe2ee7ba1f87f918?source=rss",
+     "syndicated": true
+    },
+    {
+     "name": "Infoseek",
+     "sourceId": "gnews-tvanime",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZQ2NxSThEUTZIQl9SaXpGLWYxVEdTRldzZmtDRWotdE9uandQdXBianNzZkJtZElka3hNR1FSWHlnNFdQbnZjcVdGMHFZWjJ5dWN3cHlFMlA2dWN3MUxHeQ?oc=5",
+     "via": "Googleニュース「TVアニメ 放送」",
      "syndicated": true
     }
    ]
@@ -10999,12 +11006,12 @@
    "pubDate": "2026-12-06T11:46:00.000Z",
    "firstSeen": "2026-12-06T12:17:54.749Z",
    "image": null,
-   "source": "ナタリー",
-   "sourceId": "gnews-anime",
+   "source": "コミックナタリー",
+   "sourceId": "natalie-comic",
    "syndicated": false,
-   "kind": "aggregator",
+   "kind": "specialist",
    "lang": "ja",
-   "score": 17,
+   "score": 21,
    "categories": [
     "visual",
     "music"
@@ -11015,10 +11022,9 @@
    "spoiler": false,
    "sources": [
     {
-     "name": "ナタリー",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4wbElSRjV1bzhLX2otX3BmM0Y0bzdYN0cwMEgyOWtyZldQS1FZcHNCMl9rTURRTTd5LTZYcGhxcEluLXhVMldqSFczU2Q?oc=5",
-     "via": "Googleニュース「アニメ」"
+     "name": "コミックナタリー",
+     "sourceId": "natalie-comic",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4wbElSRjV1bzhLX2otX3BmM0Y0bzdYN0cwMEgyOWtyZldQS1FZcHNCMl9rTURRTTd5LTZYcGhxcEluLXhVMldqSFczU2Q?oc=5"
     },
     {
      "name": "アニメイトタイムズ",
@@ -11046,7 +11052,7 @@
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
-   "score": 22,
+   "score": 26,
    "categories": [
     "visual",
     "music"
@@ -11296,7 +11302,7 @@
    "syndicated": false,
    "kind": "general",
    "lang": "ja",
-   "score": 22,
+   "score": 26,
    "categories": [
     "visual",
     "music"
@@ -11343,7 +11349,7 @@
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
-   "score": 6,
+   "score": 10,
    "categories": [
     "music"
    ],
@@ -28160,16 +28166,16 @@
    ]
   },
   {
-   "title": "アニメ「ジョジョ」シリーズのコラボカフェがPARCOに、7作品を2回に分けて展開（写真29枚）",
+   "title": "アニメ「ジョジョ」シリーズのコラボカフェがPARCOに、7作品を2回に分けて展開",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBOVG54SndqemQzSkh3YkdxWGVBOHc4VjR3TUFzUEpMc3FOYkJpakR1bUF4dHhFQU96VGk0MDQ4V1IwVEFkWGZZUFpxOC0?oc=5",
    "pubDate": "2026-12-04T11:31:00.000Z",
    "firstSeen": "2026-12-04T12:17:57.990Z",
    "image": null,
-   "source": "コミックナタリー",
-   "sourceId": "natalie-comic",
+   "source": "ナタリー",
+   "sourceId": "gnews-anime",
    "syndicated": false,
-   "kind": "specialist",
+   "kind": "aggregator",
    "lang": "ja",
    "score": 8,
    "categories": [
@@ -28182,9 +28188,10 @@
    "spoiler": false,
    "sources": [
     {
-     "name": "コミックナタリー",
-     "sourceId": "natalie-comic",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBOVG54SndqemQzSkh3YkdxWGVBOHc4VjR3TUFzUEpMc3FOYkJpakR1bUF4dHhFQU96VGk0MDQ4V1IwVEFkWGZZUFpxOC0?oc=5"
+     "name": "ナタリー",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBOVG54SndqemQzSkh3YkdxWGVBOHc4VjR3TUFzUEpMc3FOYkJpakR1bUF4dHhFQU96VGk0MDQ4V1IwVEFkWGZZUFpxOC0?oc=5",
+     "via": "Googleニュース「アニメ」"
     },
     {
      "name": "コミックナタリー（Yahoo!ニュース）",
@@ -36914,9 +36921,9 @@
     },
     {
      "name": "ファミ通",
-     "sourceId": "gnews-tvanime",
+     "sourceId": "gnews-anime",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBrZlRDSUtCOUVnMlh1MjBrOFNvNHpidWV1Y290aVo0elJ5Y2xHS1ZueExBdk1sSXd3N2x3RVVXM0h2dm8yZW9PMVZ4MGRuZzdSM21KcHM2OA?oc=5",
-     "via": "Googleニュース「TVアニメ 放送」"
+     "via": "Googleニュース「アニメ」"
     },
     {
      "name": "ナタリー",
@@ -172933,7 +172940,7 @@
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
-   "score": 12,
+   "score": 16,
    "categories": [
     "cast"
    ],
