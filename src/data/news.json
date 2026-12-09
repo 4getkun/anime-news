@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-09T19:18:50.360Z",
+ "generatedAt": "2026-12-09T20:18:51.768Z",
  "count": 6000,
  "dedupe": {
-  "exact": 5531,
+  "exact": 5537,
   "syndicated": 564,
   "similar": 768,
-  "syndicatedTotal": 6602,
+  "syndicatedTotal": 6604,
   "syndicatedLeft": 1226
  },
  "calendar": [
@@ -9787,8 +9787,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 5073,
-   "accepted": 4802
+   "archived": 5079,
+   "accepted": 4808
   },
   {
    "id": "gnews-tvanime",
@@ -9809,8 +9809,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1050,
-   "accepted": 962
+   "archived": 1051,
+   "accepted": 961
   },
   {
    "id": "gnews-seiyu",
@@ -9853,7 +9853,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1239,
+   "archived": 1240,
    "accepted": 103
   },
   {
@@ -9897,7 +9897,7 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 29911,
+   "archived": 29906,
    "accepted": 3364
   },
   {
@@ -9919,8 +9919,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 685,
-   "accepted": 685
+   "archived": 683,
+   "accepted": 683
   },
   {
    "id": "mal",
@@ -9941,8 +9941,8 @@
    "ok": true,
    "error": null,
    "fetched": 10,
-   "archived": 224,
-   "accepted": 224
+   "archived": 223,
+   "accepted": 223
   }
  ],
  "items": [
@@ -10119,6 +10119,13 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FWk1mbklFZnd3eXN3QWl3NUZaVWZ3anY2Y0pFX0NWckxpamRzOExsdnpXdTRCSnp2UFFma2RyQlJHOEpFUUZMbFdyQURzRlBzSnAwdVZDaGZZUkJOeXRaWThVdGhoY0dHREFWUTdFREI2NTdUTnB0cVoxZEplS1k?oc=5",
      "via": "Googleニュース「アニメ」",
      "syndicated": true
+    },
+    {
+     "name": "au Webポータル",
+     "sourceId": "gnews-tvanime",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJODQtMDJUeFZ0Q3ZDYU43RkItWlRtWENQWk96THJManVsaDF3STRBN000OEU5cjUxYzUzc1ZiekU2eHZPV0F3RmZfVEpxaFFDVEFycTRLZE8zQkVibG1Wa2xoaGk0ejZRV2l3d1Fn?oc=5",
+     "via": "Googleニュース「TVアニメ 放送」",
+     "syndicated": true
     }
    ]
   },
@@ -10145,6 +10152,18 @@
      "name": "オリコンニュース",
      "sourceId": "gnews-anime",
      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBycXk1UTlsMV85WkY5M1Y2U0ZzWll4clhpb09wdGpYRFNkTTBnYy1nZU9aVVpkSWt3cVZmSHJnaUtCRURNb2FwdDh0bkpnUDg?oc=5",
+     "via": "Googleニュース「アニメ」"
+    },
+    {
+     "name": "朝日新聞",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15QzByakhTVXRCMlpVdXBDUUl4SmdwcVBtTTJuUWUwNzMyUXNBRjVvaVB1Nk5wTWl6aEExdkhyeTBKSDRCU2UteGdMYWwwYVpQQWVlUS15SWZIT0gz?oc=5",
+     "via": "Googleニュース「アニメ」"
+    },
+    {
+     "name": "佐賀新聞",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tRDdLMTBLUEdIX1cxS203c0JBTERzTEVjVTh2WlFYeE5DbWdoMWlaYkJqbUwweDdyaDI5ZTExNURzQVFKd00xQkpsTC12Zk9BWnZBSjlR?oc=5",
      "via": "Googleニュース「アニメ」"
     },
     {
@@ -10333,6 +10352,12 @@
      "via": "Googleニュース「アニメ」"
     },
     {
+     "name": "47NEWS",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBpbzFyMWR4clE3QmwxQThhVTRLbW1vUDJwbGFZM2pReDVyMXBtUlYxYWRPT3VVWngxSFRPUndFUVhKUlFJWXFSalVOQQ?oc=5",
+     "via": "Googleニュース「アニメ」"
+    },
+    {
      "name": "共同通信（Yahoo!ニュース）",
      "sourceId": "gnews-anime",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LLUlRTVVfOG83M1RDWldQUmJZYjlaMWsxOUYzbjRVaVNVMkgtYXBXLTdqNU1FWEJKdnJVcWNLdFRleW9tdTl2YjVETWJxTE5nYXpONmF4S1JDSllKU1Z6QmxhSnBHTF9CNkxjZVJvNVZtXzRyMFEtRGNUb19ZZmc?oc=5",
@@ -10451,8 +10476,8 @@
    "pubDate": "2026-12-09T16:12:27.000Z",
    "firstSeen": "2026-12-09T18:17:57.886Z",
    "image": null,
-   "source": "Googleニュース「TVアニメ 放送」",
-   "sourceId": "gnews-tvanime",
+   "source": "Googleニュース「アニメ」",
+   "sourceId": "gnews-anime",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -10462,8 +10487,8 @@
    "spoiler": false,
    "sources": [
     {
-     "name": "Googleニュース「TVアニメ 放送」",
-     "sourceId": "gnews-tvanime",
+     "name": "Googleニュース「アニメ」",
+     "sourceId": "gnews-anime",
      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9JWThuOWxYNEhoemtMWWhQa2N2VzlhUWc4VlFoM19SQXA0MU9XWFNjSkczOUc1eHpYUFdGU3ZCY2RlVDZGUW5TQzV2NEc?oc=5"
     }
    ]
@@ -14074,9 +14099,9 @@
     },
     {
      "name": "Yahoo!ニュース",
-     "sourceId": "gnews-movie",
+     "sourceId": "gnews-anime",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05YVRMR0tjNHVzRTQzckh3dzU0NjhNTk91MWZzZE9SYjlWOFNPUXlUMnBhUmVpNXZ5SXlyc1Nka1NNU0JQRnJ5blZFTFhUWEJjSXJVVXNFcVV5amlKWnZsWGo2VGdETy12X1Z3dHZSYUU3a3JocFlZTGZDeVM1NE0?oc=5",
-     "via": "Googleニュース「劇場版 アニメ」",
+     "via": "Googleニュース「アニメ」",
      "syndicated": true
     }
    ]
