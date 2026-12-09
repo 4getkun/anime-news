@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-09T16:18:49.161Z",
+ "generatedAt": "2026-12-09T17:19:02.195Z",
  "count": 6000,
  "dedupe": {
-  "exact": 5518,
+  "exact": 5521,
   "syndicated": 560,
   "similar": 769,
-  "syndicatedTotal": 6582,
-  "syndicatedLeft": 1228
+  "syndicatedTotal": 6585,
+  "syndicatedLeft": 1227
  },
  "calendar": [
   {
@@ -9812,8 +9812,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1404,
-   "accepted": 1344
+   "archived": 1405,
+   "accepted": 1345
   },
   {
    "id": "gnews-movie",
@@ -9834,8 +9834,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 2704,
-   "accepted": 2391
+   "archived": 2706,
+   "accepted": 2392
   },
   {
    "id": "natalie-eiga",
@@ -9845,7 +9845,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1075,
+   "archived": 1076,
    "accepted": 136
   },
   {
@@ -9911,8 +9911,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 29905,
-   "accepted": 3352
+   "archived": 29908,
+   "accepted": 3353
   },
   {
    "id": "prtimes",
@@ -9922,7 +9922,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 29362,
+   "archived": 29369,
    "accepted": 494
   },
   {
@@ -9933,8 +9933,8 @@
    "ok": false,
    "error": "Status code 403",
    "fetched": 0,
-   "archived": 682,
-   "accepted": 682
+   "archived": 680,
+   "accepted": 680
   },
   {
    "id": "mal",
@@ -9960,6 +9960,30 @@
   }
  ],
  "items": [
+  {
+   "title": "Pokémon Officially Welcomes Gen 10 Starters With New 30th Anniversary Collection",
+   "summary": "Pokemon celebrates 30 years of history with brand-new merchandise featuring 31 starters, including Gen 10 newcomers Pombon, Gecqua and Browt…",
+   "link": "https://www.cbr.com/pokemon-gen-10-starters-30th-anniversary-collection/",
+   "pubDate": "2026-12-09T17:00:12.000Z",
+   "firstSeen": "2026-12-09T17:18:01.477Z",
+   "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/02/pokemon-winds-and-waves-starters.jpg",
+   "source": "CBR Anime News",
+   "sourceId": "cbr-anime",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "CBR Anime News",
+     "sourceId": "cbr-anime",
+     "link": "https://www.cbr.com/pokemon-gen-10-starters-30th-anniversary-collection/"
+    }
+   ]
+  },
   {
    "title": "魔法騎士レイアース＞29年ぶり新作アニメ 第2クールが2027年1月6日スタート 「もう一度、救いたい世界がある。」 “始動”ビジュアル公開（MANTANWEB）",
    "summary": "",
@@ -10090,6 +10114,13 @@
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Cb3ZOa2tuWUVocWhZZGNCMUlHZnExSmFhOUZaRTE4ZTdUVzhVTEhCelFIeHBUclZVWWtoVnMzV2t3V05GdGViXzZoZkNsQ19IcjE0M1BIVk1WRUc1VDhRM2xrT2E?oc=5",
      "via": "Googleニュース「TVアニメ 放送」",
      "syndicated": true
+    },
+    {
+     "name": "au Webポータル",
+     "sourceId": "gnews-tvanime",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1cUV0bWdJR2hsLUpxRmRQTVRRZFdKU18wWDZfX3k4alRsV0JXTVJCNGRNTWZkNzdjd1BRV2czcFpKT2VKOU5JbTdETk16QVlLbTNHczhxcHFtUUd5RVZuRGpMY19vc1loU3EwLVZB?oc=5",
+     "via": "Googleニュース「TVアニメ 放送」",
+     "syndicated": true
     }
    ]
   },
@@ -10165,6 +10196,12 @@
      "name": "オリコン（Yahoo!ニュース エンタメ）",
      "sourceId": "yahoo-ent",
      "link": "https://news.yahoo.co.jp/articles/49dd1d1c02cffd53a94c126ca53649af42203990?source=rss",
+     "syndicated": true
+    },
+    {
+     "name": "アニメージュプラス（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/8f96f92e26acb2dde7c88c9500c0b072bfc3ae1b?source=rss",
      "syndicated": true
     },
     {
@@ -11142,7 +11179,7 @@
    "firstSeen": "2026-12-09T12:18:05.160Z",
    "image": null,
    "source": "ABEMA TIMES",
-   "sourceId": "gnews-tvanime",
+   "sourceId": "gnews-anime",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -11159,15 +11196,15 @@
    "sources": [
     {
      "name": "ABEMA TIMES",
-     "sourceId": "gnews-tvanime",
+     "sourceId": "gnews-anime",
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Lb2M1UFAyaVh3VUt3ZXpTWWRsZ0RnX2JtREl0UDFOZnhZcFd0ek5tamRYM1pqb0F3U3E5aFRIckNMRE5uT2FjY1puaHpsN1hLREd4Yw?oc=5",
-     "via": "Googleニュース「TVアニメ 放送」"
+     "via": "Googleニュース「アニメ」"
     },
     {
      "name": "Infoseek",
-     "sourceId": "gnews-anime",
+     "sourceId": "gnews-tvanime",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0MjV0RGl1OWw0X2JfMlRjX3dERFB6LUtpakg0T2oyNW96YU9hbnR6bFd0MXl2akpmUTB3UzBrZjBqb0dTYm1YdUhELUd0Y2xXTE1vdFBuR3JTUDVOaVNKNHZKcFdJZXPSAWxBVV95cUxQMU5lUXhnN3J4YS1OUjcyMHNwOHRlSEpkSVhSYkJraXk4VlB0VEppak5TZGxLMXdoQnBpSnpIclJOMzhocGljeDZrY0g1XzM4cGpEbFdhZkFJSVBYSEFfZ3NteWZqdjROaTVNeXc?oc=5",
-     "via": "Googleニュース「アニメ」",
+     "via": "Googleニュース「TVアニメ 放送」",
      "syndicated": true
     }
    ]
@@ -79678,7 +79715,7 @@
    ]
   },
   {
-   "title": "ジャンプ＋読切「うつろうカノジョたち」「キング」「キスしたい男」が1つのアニメ映画に（コメントあり / 動画あり）",
+   "title": "ジャンプ＋読切「うつろうカノジョたち」「キング」「キスしたい男」が1つのアニメ映画に",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9vTTE0bUMzZ1BYTE15a1dtNU5Neng0VXp6WjcxeWM3X1l3T2dpWlEyTUVWaEg0Qk12SUttcjZpaVBDc29IbWdjcjdzTWQ?oc=5",
    "pubDate": "2026-12-03T15:00:00.000Z",
@@ -195794,34 +195831,6 @@
      "name": "Googleニュース「アニメ」",
      "sourceId": "gnews-anime",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81WktBczJoMkNTSUdNcThSRHhDLVp0SkEyUXcxbXFtdXB6Y2FwNU1XbmUwYU5xVE5uOTl1TXdldU1yOS0talZkazJGZ1M3c3dVUENNMWFR?oc=5"
-    }
-   ]
-  },
-  {
-   "title": "東京ホテイソン・ショーゴ「僕の熱量も伝わったと思う」 『デジモンアドベンチャー』の魅力を熱弁＜アニメダマ＞",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlbmxKdHhCUHNFT1F5S2plNVdkXzZoT2V2dW1wWGxWcGJUM2JjMWZEWmZTTFF0RTdWSmhvc3ZYbldaY29senh2cWNpc0ZjY0xHamJjeEdueTVYcTJXWnJHcm4xV2FlcklwdFFPMFJ1WlgzWDluN01STHdYRW9FMjQ?oc=5",
-   "pubDate": "2026-11-24T10:37:39.000Z",
-   "firstSeen": "2026-11-24T11:17:54.378Z",
-   "image": null,
-   "source": "Yahoo!ニュース",
-   "sourceId": "gnews-anime",
-   "syndicated": true,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "works": [
-    "デジモンアドベンチャー"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Yahoo!ニュース",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlbmxKdHhCUHNFT1F5S2plNVdkXzZoT2V2dW1wWGxWcGJUM2JjMWZEWmZTTFF0RTdWSmhvc3ZYbldaY29senh2cWNpc0ZjY0xHamJjeEdueTVYcTJXWnJHcm4xV2FlcklwdFFPMFJ1WlgzWDluN01STHdYRW9FMjQ?oc=5",
-     "via": "Googleニュース「アニメ」",
-     "syndicated": true
     }
    ]
   }
