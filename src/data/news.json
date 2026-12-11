@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-11T18:19:00.377Z",
+ "generatedAt": "2026-12-11T19:18:36.830Z",
  "count": 6000,
  "dedupe": {
-  "exact": 5598,
+  "exact": 5599,
   "syndicated": 589,
   "similar": 799,
   "syndicatedTotal": 6673,
@@ -9968,8 +9968,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 875,
-   "accepted": 874
+   "archived": 876,
+   "accepted": 875
   },
   {
    "id": "lisani",
@@ -10045,8 +10045,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1131,
-   "accepted": 1039
+   "archived": 1130,
+   "accepted": 1038
   },
   {
    "id": "gnews-seiyu",
@@ -10133,7 +10133,7 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 29982,
+   "archived": 29976,
    "accepted": 3402
   },
   {
@@ -10144,7 +10144,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 29351,
+   "archived": 29359,
    "accepted": 501
   },
   {
@@ -10155,8 +10155,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 685,
-   "accepted": 685
+   "archived": 684,
+   "accepted": 684
   },
   {
    "id": "mal",
@@ -10177,8 +10177,8 @@
    "ok": true,
    "error": null,
    "fetched": 10,
-   "archived": 224,
-   "accepted": 224
+   "archived": 223,
+   "accepted": 223
   }
  ],
  "items": [
@@ -11389,6 +11389,33 @@
      "sourceId": "yahoo-ent",
      "link": "https://news.yahoo.co.jp/articles/5cbe12ecf40af93df26527d6fb786829287daa1e?source=rss",
      "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "TVアニメ\"アルカナディア\"OPテーマにSou「ディアユー」、EDテーマにSILENT SIREN「アイムチ」決定",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jMHdPbENFRDZWQWJYd1p2amozR3BzN2theUZZM0xkMXJPSHV4b3AtU0JfWHgxTWd3amE5Q2ZfVjdDRnc2elNFMmRoUVBqdms3NzdTTHVFcFVDajF5X2I0d3JFU2hPZnF6LU5UeUV3?oc=5",
+   "pubDate": "2026-12-11T13:00:00.000Z",
+   "firstSeen": "2026-12-11T19:17:56.357Z",
+   "image": null,
+   "source": "Skream!",
+   "sourceId": "gnews-anime",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 28,
+   "categories": [
+    "music"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Skream!",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jMHdPbENFRDZWQWJYd1p2amozR3BzN2theUZZM0xkMXJPSHV4b3AtU0JfWHgxTWd3amE5Q2ZfVjdDRnc2elNFMmRoUVBqdms3NzdTTHVFcFVDajF5X2I0d3JFU2hPZnF6LU5UeUV3?oc=5",
+     "via": "Googleニュース「アニメ」"
     }
    ]
   },
@@ -22424,24 +22451,25 @@
    "pubDate": "2026-12-11T01:11:00.000Z",
    "firstSeen": "2026-12-11T01:17:55.326Z",
    "image": null,
-   "source": "ナタリー",
-   "sourceId": "gnews-tvanime",
+   "source": "コミックナタリー",
+   "sourceId": "natalie-comic",
    "syndicated": false,
-   "kind": "aggregator",
+   "kind": "specialist",
    "lang": "ja",
-   "score": 24,
+   "score": 28,
    "categories": [
     "new",
     "visual"
    ],
-   "works": [],
+   "works": [
+    "すみだペンギン相関図"
+   ],
    "spoiler": false,
    "sources": [
     {
-     "name": "ナタリー",
-     "sourceId": "gnews-tvanime",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE90Rm9ZNEpBb2hSRU0xcGFUOTRzeXFnaDJabXJhZ2ZwdzlzTjl1czBDUFJVaHZKdmJ4LWhwQldiUmx4akE3cUtaYTBJUzg?oc=5",
-     "via": "Googleニュース「TVアニメ 放送」"
+     "name": "コミックナタリー",
+     "sourceId": "natalie-comic",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE90Rm9ZNEpBb2hSRU0xcGFUOTRzeXFnaDJabXJhZ2ZwdzlzTjl1czBDUFJVaHZKdmJ4LWhwQldiUmx4akE3cUtaYTBJUzg?oc=5"
     },
     {
      "name": "コミックナタリー（Yahoo!ニュース エンタメ）",
@@ -24324,9 +24352,9 @@
     },
     {
      "name": "Yahoo!ニュース",
-     "sourceId": "gnews-movie",
+     "sourceId": "gnews-tvanime",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44eFZlTWlZM0RLMnZnclpmN1RIOGxteERzNFJHbTI0Nm13TmwxNUoyWjZaQnlfMV9nS2w0TWV1MW9nbjJvVDQ4Y1dLa2RkaHZxVnBGMzBaRHU5Q0tzRHA3UGRMaXVrYnVqaHliMzZHTFo5MTVCVC1teU50NHVrbDQ?oc=5",
-     "via": "Googleニュース「劇場版 アニメ」",
+     "via": "Googleニュース「TVアニメ 放送」",
      "syndicated": true
     }
    ]
@@ -196401,39 +196429,6 @@
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RTFI2blF6Q3hMMmhlbzZLa01JX2IwaUdPbktWSHYxVGJ3UDY3emo5QUt3NnY2NVBTY08wbm9uNnpBc3c3VXRPQzF0Qzk5Q1h3ZDBVMFlmN1FCWmNUeWNseEsyc19neENJQmFscUNtMUVOZw?oc=5",
      "via": "Googleニュース「声優」",
      "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "ABEMA「日本アニメトレンド大賞2026」ゲスト＆ナレーション決定！鈴代紗弓さん・関智一さんらが出演",
-   "summary": "ABEMA『日本アニメトレンド大賞2026』の追加出演者とナレーションが決定 今回発表されたのは、ゲスト4名とナレーション3名です。話題作でメインキャストを多数務める声優の鈴代紗弓さん、圧倒的な歌唱力と幅広い演技力で今年さらなる飛躍を遂げた…",
-   "link": "https://nijimen.kusuguru.co.jp/topics/669246",
-   "pubDate": "2026-11-27T00:50:00.000Z",
-   "firstSeen": "2026-11-27T01:17:57.283Z",
-   "image": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/11/486ee7ba9d894f3581e207bf746918b5.jpg",
-   "source": "にじめん",
-   "sourceId": "nijimen",
-   "syndicated": false,
-   "kind": "general",
-   "lang": "ja",
-   "score": 12,
-   "categories": [
-    "broadcast",
-    "cast"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "にじめん",
-     "sourceId": "nijimen",
-     "link": "https://nijimen.kusuguru.co.jp/topics/669246"
-    },
-    {
-     "name": "Excite エキサイト",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5SM1hGYnF4N3pDd3ZOSHFjN1BuTlZRMGhyX1ZSdXMxOTh1TG1WMEU4NV9DcDZPR2FCOWdzVVFSaTF5MHp6ZTdHeFBvT3VtanA5VlJ0YnVUTmdHd3hrMTE0a01IbmhoWTJYY1lMXzJ6RQ?oc=5",
-     "via": "Googleニュース「アニメ」"
     }
    ]
   }
