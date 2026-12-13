@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-13T13:18:24.363Z",
+ "generatedAt": "2026-12-13T14:18:49.817Z",
  "count": 6000,
  "dedupe": {
   "exact": 5565,
   "syndicated": 600,
   "similar": 781,
-  "syndicatedTotal": 6627,
+  "syndicatedTotal": 6626,
   "syndicatedLeft": 1185
  },
  "calendar": [
@@ -6900,6 +6900,23 @@
    "precision": "day",
    "verb": "broadcast",
    "label": "放送",
+   "work": null,
+   "title": "TOKYO MX／MBSの新アニメ枠、第1弾作品は「デモンズ・クレスト」 27年1月8日から放送開始",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1wYUVFRHIxdERxSXphX1NBYjFOaUxLR2JsR3BUTno1T2thSmtNQk1qMTNSQWIwZXphZ0txaHFZS2RsQ3RrM1BlLUJB?oc=5",
+   "source": "映画.com",
+   "sources": 3,
+   "categories": [
+    "broadcast",
+    "media"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2027-01-08",
+   "precision": "day",
+   "verb": "broadcast",
+   "label": "放送",
    "work": "ブレス",
    "title": "冬ノイタミナ「ブレス」OPはtuki.「ぶんしゃからか」♪最新カット使用したPV第2弾公開【1月8日放送開始】",
    "link": "https://animeanime.jp/article/2026/12/08/105443.html",
@@ -6925,23 +6942,6 @@
    "categories": [
     "new",
     "broadcast"
-   ],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
-   "date": "2027-01-08",
-   "precision": "day",
-   "verb": "broadcast",
-   "label": "放送",
-   "work": null,
-   "title": "TOKYO MX／MBSの新アニメ枠、第1弾作品は「デモンズ・クレスト」 27年1月8日から放送開始",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1wYUVFRHIxdERxSXphX1NBYjFOaUxLR2JsR3BUTno1T2thSmtNQk1qMTNSQWIwZXphZ0txaHFZS2RsQ3RrM1BlLUJB?oc=5",
-   "source": "映画.com",
-   "sources": 2,
-   "categories": [
-    "broadcast",
-    "media"
    ],
    "platforms": [],
    "spoiler": false
@@ -10087,8 +10087,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 2032,
-   "accepted": 747
+   "archived": 2028,
+   "accepted": 745
   },
   {
    "id": "gnews-anime",
@@ -10098,8 +10098,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 4913,
-   "accepted": 4663
+   "archived": 4914,
+   "accepted": 4664
   },
   {
    "id": "gnews-tvanime",
@@ -10120,7 +10120,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1128,
+   "archived": 1127,
    "accepted": 1037
   },
   {
@@ -10131,7 +10131,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 2591,
+   "archived": 2592,
    "accepted": 2304
   },
   {
@@ -10153,7 +10153,7 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1695,
+   "archived": 1694,
    "accepted": 802
   },
   {
@@ -10164,7 +10164,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1226,
+   "archived": 1225,
    "accepted": 102
   },
   {
@@ -10175,7 +10175,7 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1189,
+   "archived": 1185,
    "accepted": 250
   },
   {
@@ -10186,8 +10186,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1236,
-   "accepted": 89
+   "archived": 1234,
+   "accepted": 88
   },
   {
    "id": "otakuma",
@@ -10208,8 +10208,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 29858,
-   "accepted": 3376
+   "archived": 29844,
+   "accepted": 3374
   },
   {
    "id": "prtimes",
@@ -10219,7 +10219,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 27319,
+   "archived": 27279,
    "accepted": 469
   },
   {
@@ -10230,8 +10230,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 664,
-   "accepted": 664
+   "archived": 659,
+   "accepted": 659
   },
   {
    "id": "mal",
@@ -10796,6 +10796,13 @@
      "name": "映画.com（Yahoo!ニュース エンタメ）",
      "sourceId": "yahoo-ent",
      "link": "https://news.yahoo.co.jp/articles/29d02503d012ffad19bedf5a79903c2aa28c78d0?source=rss",
+     "syndicated": true
+    },
+    {
+     "name": "Infoseek",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RYlBMODdtZllQdlpfNERCbDh5ZTQyZUc3b2FVMXpkbzNmQzdyZFktTUNJclV4THNqTFUyOUVRd3k4N3FtVDUwbmVXU19QbjNEVlF3QUhUR1h4bjk0VzdXWmdkczdUOEHSAWxBVV95cUxPNFpvYTJyLTVNRHlVaGVmRzc5ZWZncE9DRDBvMVlFU2s1dXFaX19mUGtLWjhob0pQRVZOS21GZnE5djA2NVE0UEYzZF9UQ3U3TkRIellBQmF3X285a0JSYk91R3NNVFFwdnE1WmU?oc=5",
+     "via": "Googleニュース「アニメ」",
      "syndicated": true
     }
    ]
