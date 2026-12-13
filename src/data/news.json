@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-13T17:18:41.970Z",
+ "generatedAt": "2026-12-13T18:21:42.558Z",
  "count": 6000,
  "dedupe": {
   "exact": 5568,
   "syndicated": 600,
   "similar": 781,
-  "syndicatedTotal": 6630,
+  "syndicatedTotal": 6631,
   "syndicatedLeft": 1182
  },
  "calendar": [
@@ -10024,9 +10024,9 @@
    "name": "コミックナタリー",
    "kind": "specialist",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
    "archived": 818,
    "accepted": 818
   },
@@ -10079,9 +10079,9 @@
    "name": "Googleニュース「アニメ」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
    "archived": 4926,
    "accepted": 4678
   },
@@ -10090,9 +10090,9 @@
    "name": "Googleニュース「TVアニメ 放送」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
    "archived": 1540,
    "accepted": 1471
   },
@@ -10101,9 +10101,9 @@
    "name": "Googleニュース「劇場版 アニメ」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
    "archived": 1125,
    "accepted": 1037
   },
@@ -10112,10 +10112,10 @@
    "name": "Googleニュース「声優」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
-   "archived": 2596,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
+   "archived": 2595,
    "accepted": 2307
   },
   {
@@ -10123,9 +10123,9 @@
    "name": "映画ナタリー",
    "kind": "general",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
    "archived": 1014,
    "accepted": 142
   },
@@ -10193,7 +10193,7 @@
    "error": null,
    "fetched": 50,
    "archived": 29830,
-   "accepted": 3374
+   "accepted": 3375
   },
   {
    "id": "prtimes",
@@ -10203,7 +10203,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 27198,
+   "archived": 27176,
    "accepted": 468
   },
   {
@@ -10241,6 +10241,34 @@
   }
  ],
  "items": [
+  {
+   "title": "斉藤壮馬、上田麗奈からの称賛に大感激「初めてほめてもらいました…！」 周囲からツッコミ「師弟関係？」(オリコン)",
+   "summary": "声優の斉藤壮馬が13日、都内で行われたテレビアニメ『マッシュル-MASHLE- 三魔対争神覚者最終試験編』（シリーズ第3期、2027年1月9日スタート／TOKYO MXほか、毎週土曜 深0：00）のジ",
+   "link": "https://news.yahoo.co.jp/articles/2881a134606ae8e8dd29750d643d4fc3d3fd7432?source=rss",
+   "pubDate": "2026-12-13T18:00:00.000Z",
+   "firstSeen": "2026-12-13T18:21:02.187Z",
+   "image": null,
+   "source": "オリコン（Yahoo!ニュース エンタメ）",
+   "sourceId": "yahoo-ent",
+   "syndicated": true,
+   "kind": "general",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "new",
+    "cast"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "オリコン（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/2881a134606ae8e8dd29750d643d4fc3d3fd7432?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
   {
    "title": "アニメ「リラックマ」（Rilakkuma） #36 | Lemino(レミノ) - 映画・ドラマ・アニメや音楽・ライブが見放題",
    "summary": "",
@@ -197081,33 +197109,6 @@
      "sourceId": "gnews-anime",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WSU9PY1RUcEE5REU2WEJJZFRJQ2VjS3Q4OXpjaUFNUHN0TDZ2bmpycjR3MXhldjMtZGVlQ3RmSVVUX0F1dVVIeEJUMzBPTmZxRGlON0NnWnpLTDY4WDFR?oc=5",
      "via": "Googleニュース「アニメ」"
-    }
-   ]
-  },
-  {
-   "title": "「息を呑みました…」上坂すみれ、ベロアワンピの衣装ショットに「エレガントで素敵」「本当に美しいですね！」(スポーツ報知)",
-   "summary": "声優・上坂すみれがオフショットを公開し話題になっている。 ２８日までに自身のインスタグラムを更新。「きんようび〜！皆さま、今週も大変おつかれさまでしたっ！本日は『装甲騎兵ボトムズ 灰色の魔女』公開２週",
-   "link": "https://news.yahoo.co.jp/articles/cb8082b7d31a799b6f83353a7495dd8495e1f7ef?source=rss",
-   "pubDate": "2026-11-28T04:36:44.000Z",
-   "firstSeen": "2026-11-28T05:17:56.586Z",
-   "image": null,
-   "source": "スポーツ報知（Yahoo!ニュース エンタメ）",
-   "sourceId": "yahoo-ent",
-   "syndicated": true,
-   "kind": "general",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "cast"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "スポーツ報知（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/cb8082b7d31a799b6f83353a7495dd8495e1f7ef?source=rss",
-     "syndicated": true
     }
    ]
   }
