@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-15T22:18:47.948Z",
+ "generatedAt": "2026-12-15T23:18:38.434Z",
  "count": 6000,
  "dedupe": {
-  "exact": 5732,
-  "syndicated": 621,
-  "similar": 817,
-  "syndicatedTotal": 6802,
-  "syndicatedLeft": 1192
+  "exact": 5731,
+  "syndicated": 623,
+  "similar": 818,
+  "syndicatedTotal": 6805,
+  "syndicatedLeft": 1190
  },
  "calendar": [
   {
@@ -740,20 +740,6 @@
   {
    "date": "2026-12-04",
    "precision": "day",
-   "verb": "movie",
-   "label": "公開",
-   "work": "ビリーと魔法のはじまり",
-   "title": "『ビリーと魔法のはじまり』美しすぎるサブキャラは何者!? 「ぶっ刺さった」「メロい」SNSで話題 仮装人気が出る予感(クランクイン！)",
-   "link": "https://news.yahoo.co.jp/articles/5c4f6fb975598fcc49a4457264ae88479574cbd4?source=rss",
-   "source": "クランクイン！（Yahoo!ニュース エンタメ）",
-   "sources": 3,
-   "categories": [],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
-   "date": "2026-12-04",
-   "precision": "day",
    "verb": "broadcast",
    "label": "放送",
    "work": "ザ・ファブル",
@@ -764,6 +750,20 @@
    "categories": [
     "trouble"
    ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-04",
+   "precision": "day",
+   "verb": "movie",
+   "label": "公開",
+   "work": "ビリーと魔法のはじまり",
+   "title": "『ビリーと魔法のはじまり』美しすぎるサブキャラは何者!? 「ぶっ刺さった」「メロい」SNSで話題 仮装人気が出る予感(クランクイン！)",
+   "link": "https://news.yahoo.co.jp/articles/5c4f6fb975598fcc49a4457264ae88479574cbd4?source=rss",
+   "source": "クランクイン！（Yahoo!ニュース エンタメ）",
+   "sources": 2,
+   "categories": [],
    "platforms": [],
    "spoiler": false
   },
@@ -6366,22 +6366,6 @@
    "spoiler": false
   },
   {
-   "date": "2027-01",
-   "precision": "month",
-   "verb": "broadcast",
-   "label": "放送",
-   "work": "ノイジールームメイト",
-   "title": "人気BLコミック『ノイジールームメイト』実写ドラマ化決定 描き下ろしイラスト＆コメント到着(オリコン)",
-   "link": "https://news.yahoo.co.jp/articles/01ab5839b2770acd7b0b49639f0ab939771636a8?source=rss",
-   "source": "オリコン（Yahoo!ニュース エンタメ）",
-   "sources": 1,
-   "categories": [
-    "stage"
-   ],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
    "date": "2027-01-01",
    "precision": "day",
    "verb": "stream",
@@ -8966,6 +8950,25 @@
    "precision": "day",
    "verb": "movie",
    "label": "公開",
+   "work": "ゼンブ・オブ・ワールド",
+   "title": "日向坂46四期生出演映画「ゼンブ・オブ・ワールド」風間俊介・八嶋智人ら追加キャスト発表 ポスタービジュアル＆本予告映像も公開(モデルプレス)",
+   "link": "https://news.yahoo.co.jp/articles/c1d2d03f1741be194e6e11454bfd2a5fa404410d?source=rss",
+   "source": "モデルプレス（Yahoo!ニュース エンタメ）",
+   "sources": 3,
+   "categories": [
+    "visual",
+    "cast",
+    "movie",
+    "music"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2027-02-26",
+   "precision": "day",
+   "verb": "movie",
+   "label": "公開",
    "work": "1リットルの涙",
    "title": "『映画 1リットルの涙』追加キャスト5人解禁 ディーン・フジオカ、大島由香里らが出演(ENCOUNT)",
    "link": "https://news.yahoo.co.jp/articles/2b98d68f37663628837e700353c32b4d53c28786?source=rss",
@@ -9480,7 +9483,7 @@
    "title": "「すみだ水族館」の名物企画「すみだペンギン相関図」TVアニメ化、27年4月放送開始 ペンギンたちの恋模様を描く",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9adUFVWVpsOWdlSk1EV2FMMndOVG5KSFNxYnFyYWxoN0JsTHg4Qm5kamlFWTVvb2staUVhZHptLXl1dG9yUVI3NXFoVQ?oc=5",
    "source": "アニメハック",
-   "sources": 4,
+   "sources": 5,
    "categories": [
     "new",
     "broadcast"
@@ -10558,8 +10561,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 859,
-   "accepted": 852
+   "archived": 858,
+   "accepted": 851
   },
   {
    "id": "natalie-comic",
@@ -10613,7 +10616,7 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 2014,
+   "archived": 2015,
    "accepted": 749
   },
   {
@@ -10624,8 +10627,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 4950,
-   "accepted": 4704
+   "archived": 4947,
+   "accepted": 4701
   },
   {
    "id": "gnews-tvanime",
@@ -10635,8 +10638,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1649,
-   "accepted": 1583
+   "archived": 1652,
+   "accepted": 1586
   },
   {
    "id": "gnews-movie",
@@ -10657,7 +10660,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 2721,
+   "archived": 2722,
    "accepted": 2439
   },
   {
@@ -10679,7 +10682,7 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1760,
+   "archived": 1761,
    "accepted": 830
   },
   {
@@ -10690,7 +10693,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1291,
+   "archived": 1292,
    "accepted": 106
   },
   {
@@ -10701,8 +10704,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1235,
-   "accepted": 253
+   "archived": 1238,
+   "accepted": 254
   },
   {
    "id": "gamespark",
@@ -10712,7 +10715,7 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1275,
+   "archived": 1277,
    "accepted": 82
   },
   {
@@ -10734,8 +10737,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 29998,
-   "accepted": 3422
+   "archived": 30002,
+   "accepted": 3426
   },
   {
    "id": "prtimes",
@@ -10745,7 +10748,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 29171,
+   "archived": 29135,
    "accepted": 514
   },
   {
@@ -10756,8 +10759,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 678,
-   "accepted": 678
+   "archived": 680,
+   "accepted": 680
   },
   {
    "id": "mal",
@@ -10783,6 +10786,409 @@
   }
  ],
  "items": [
+  {
+   "title": "日向坂46四期生 総出演! 日本中を駆け巡るドタバタ青春ロードムービー 『ゼンブ・オブ・ワールド』 予告映像公開(otocoto)",
+   "summary": "『ゼンブ・オブ・トーキョー』(2024年公開)に続き、人気アイドルグループ・日向坂46の四期生全員が出演する映画『ゼンブ・オブ・ワールド』。このたび本作の追加キャストと主題歌アーティストが発表され、あ",
+   "link": "https://news.yahoo.co.jp/articles/0ae44654152c39c6186f97af3dd528eae396562b?source=rss",
+   "pubDate": "2026-12-15T23:08:09.000Z",
+   "firstSeen": "2026-12-15T23:17:57.278Z",
+   "image": null,
+   "source": "otocoto（Yahoo!ニュース エンタメ）",
+   "sourceId": "yahoo-ent",
+   "syndicated": true,
+   "kind": "general",
+   "lang": "ja",
+   "score": 5,
+   "categories": [
+    "visual",
+    "cast",
+    "movie",
+    "music"
+   ],
+   "works": [
+    "ゼンブ・オブ・ワールド"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "otocoto（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/0ae44654152c39c6186f97af3dd528eae396562b?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "日向坂46四期生が“行けなかった卒業旅行”で全国へ！映画『ゼンブ・オブ・ワールド』本予告解禁(Bezzy)",
+   "summary": "日向坂46の四期生がメインキャストを務める映画で、2027年2月26日(金)に全国公開される『ゼンブ・オブ・ワールド』の本予告映像とポスタービジュアル、追加キャストが一挙解禁された。【動画】渡辺莉奈演",
+   "link": "https://news.yahoo.co.jp/articles/af2034af4c42e848aac90e4d16b6e04f59848317?source=rss",
+   "pubDate": "2026-12-15T23:01:00.000Z",
+   "firstSeen": "2026-12-15T23:17:57.278Z",
+   "image": null,
+   "source": "Bezzy（Yahoo!ニュース エンタメ）",
+   "sourceId": "yahoo-ent",
+   "syndicated": true,
+   "kind": "general",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "visual",
+    "cast",
+    "movie"
+   ],
+   "works": [
+    "ゼンブ・オブ・ワールド"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Bezzy（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/af2034af4c42e848aac90e4d16b6e04f59848317?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "日向坂46四期生出演「ゼンブ・オブ・ワールド」本予告映像公開、ミーマイナーが主題歌担当(音楽ナタリー)",
+   "summary": "2月26日に全国公開される、日向坂46の四期生全員が出演する映画「ゼンブ・オブ・ワールド」のポスタービジュアルと本予告映像が公開された。あわせて追加キャストと主題歌情報も発表された。【動画】映画「ゼン",
+   "link": "https://news.yahoo.co.jp/articles/5dae24350cd3f99591557eb023c2849b13ac53da?source=rss",
+   "pubDate": "2026-12-15T23:00:23.000Z",
+   "firstSeen": "2026-12-15T23:17:57.278Z",
+   "image": null,
+   "source": "音楽ナタリー（Yahoo!ニュース エンタメ）",
+   "sourceId": "yahoo-ent",
+   "syndicated": true,
+   "kind": "general",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "visual",
+    "cast",
+    "movie",
+    "music"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "音楽ナタリー（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/5dae24350cd3f99591557eb023c2849b13ac53da?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "The Walking Dead Officially Gets New Anime Series With 2-Season Order",
+   "summary": "Fans of The Walking dead can officially look forward to a brand-new anime series set in the world of their favorite post-apocalypse.",
+   "link": "https://www.cbr.com/the-walking-dead-anime-series-announcement/",
+   "pubDate": "2026-12-15T23:00:12.000Z",
+   "firstSeen": "2026-12-15T23:17:57.278Z",
+   "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/07/darryl-dixon-walks-through-a-tattered-sheet-with-his-crossbow-in-the-walking-dead.jpg",
+   "source": "CBR Anime News",
+   "sourceId": "cbr-anime",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 8,
+   "categories": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "CBR Anime News",
+     "sourceId": "cbr-anime",
+     "link": "https://www.cbr.com/the-walking-dead-anime-series-announcement/"
+    }
+   ]
+  },
+  {
+   "title": "日向坂46四期生が全員出演「ゼンブ・オブ・ワールド」予告、風間俊介ら追加キャスト発表(映画ナタリー)",
+   "summary": "アイドルグループ・日向坂46の四期生が全員出演する映画「ゼンブ・オブ・ワールド」の本予告がYouTubeで解禁された。【動画】「ゼンブ・オブ・ワールド」本予告本作は、2024年10月に公開された映画「",
+   "link": "https://news.yahoo.co.jp/articles/094378dfa0868f8c45d7d31db32980ca28ed2263?source=rss",
+   "pubDate": "2026-12-15T23:00:11.000Z",
+   "firstSeen": "2026-12-15T23:17:57.278Z",
+   "image": null,
+   "source": "映画ナタリー（Yahoo!ニュース エンタメ）",
+   "sourceId": "yahoo-ent",
+   "syndicated": true,
+   "kind": "general",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "visual",
+    "cast",
+    "movie"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "映画ナタリー（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/094378dfa0868f8c45d7d31db32980ca28ed2263?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "日向坂46四期生映画『ゼンブ・オブ・ワールド』に風間俊介＆八嶋智人ら出演 卒業旅行描く本予告＆ポスター公開(シネマトゥデイ)",
+   "summary": "人気アイドルグループ・日向坂46の四期生11名全員が出演する青春映画『ゼンブ・オブ・ワールド』（2027年2月26日全国公開）の本予告映像とポスタービジュアルが16日、公開された。あわせて追加キャスト",
+   "link": "https://news.yahoo.co.jp/articles/f9b8fbaba8240ac2b5bb019ae74e614a3fccc0e7?source=rss",
+   "pubDate": "2026-12-15T23:00:01.000Z",
+   "firstSeen": "2026-12-15T23:17:57.278Z",
+   "image": null,
+   "source": "シネマトゥデイ（Yahoo!ニュース エンタメ）",
+   "sourceId": "yahoo-ent",
+   "syndicated": true,
+   "kind": "general",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "visual",
+    "cast",
+    "movie"
+   ],
+   "works": [
+    "ゼンブ・オブ・ワールド"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "シネマトゥデイ（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/f9b8fbaba8240ac2b5bb019ae74e614a3fccc0e7?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "日向坂46四期生出演映画「ゼンブ・オブ・ワールド」風間俊介・八嶋智人ら追加キャスト発表 ポスタービジュアル＆本予告映像も公開(モデルプレス)",
+   "summary": "【モデルプレス＝2026/12/16】日向坂46の四期生全員が出演する映画『ゼンブ・オブ・ワールド』（2027年2月26日公開）より、4人の追加キャストと主題歌が発表。あわせて、ポスタービジュアルと本",
+   "link": "https://news.yahoo.co.jp/articles/c1d2d03f1741be194e6e11454bfd2a5fa404410d?source=rss",
+   "pubDate": "2026-12-15T23:00:00.000Z",
+   "firstSeen": "2026-12-15T23:17:57.278Z",
+   "image": null,
+   "source": "モデルプレス（Yahoo!ニュース エンタメ）",
+   "sourceId": "yahoo-ent",
+   "syndicated": true,
+   "kind": "general",
+   "lang": "ja",
+   "score": 9,
+   "categories": [
+    "visual",
+    "cast",
+    "movie",
+    "music"
+   ],
+   "works": [
+    "ゼンブ・オブ・ワールド"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "モデルプレス（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/c1d2d03f1741be194e6e11454bfd2a5fa404410d?source=rss",
+     "syndicated": true
+    },
+    {
+     "name": "MOVIE WALKER PRESS（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/ff4ab5b21f00119fccd5284e4cba96ae3ac0c419?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "1話目で誰も倒されないのすごくねぇか？…『グラップラー刃牙』を読み直して好き勝手に話す“女子高生2人”が話題に【漫画】(WEBザテレビジョン)",
+   "summary": "コミックの映像化や、ドラマのコミカライズなどが多い今、エンタメ好きとしてチェックしておきたいホットなマンガ情報をお届けする「ザテレビジョン マンガ部」。今回紹介するのは、チャンピオンBUZZにて連載さ",
+   "link": "https://news.yahoo.co.jp/articles/1bb75bcf9828acdc353f29ce86c328c79644cc3e?source=rss",
+   "pubDate": "2026-12-15T23:00:00.000Z",
+   "firstSeen": "2026-12-15T23:17:57.278Z",
+   "image": null,
+   "source": "WEBザテレビジョン（Yahoo!ニュース エンタメ）",
+   "sourceId": "yahoo-ent",
+   "syndicated": true,
+   "kind": "general",
+   "lang": "ja",
+   "score": 5,
+   "categories": [
+    "media"
+   ],
+   "works": [
+    "グラップラー刃牙"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "WEBザテレビジョン（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/1bb75bcf9828acdc353f29ce86c328c79644cc3e?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "OceanVeil Streams English Dub for My Girlfriend's Friend Anime",
+   "summary": "Adam Curley, Alexandria Loverro, Sneha Kumar star in dub on December 18",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-15/oceanveil-streams-english-dub-for-my-girlfriend-friend-anime/.244789",
+   "pubDate": "2026-12-15T23:00:00.000Z",
+   "firstSeen": "2026-12-15T23:17:57.278Z",
+   "image": null,
+   "source": "Anime News Network",
+   "sourceId": "ann",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 8,
+   "categories": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Anime News Network",
+     "sourceId": "ann",
+     "link": "https://www.animenewsnetwork.com/news/2026-12-15/oceanveil-streams-english-dub-for-my-girlfriend-friend-anime/.244789"
+    }
+   ]
+  },
+  {
+   "title": "『ジュマンジ／オープンワールド』なかやまきんに君が吹替声優に決定｜ドウェインらと対面の特別映像",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBfeWRvTzFZZVhnb0tfdkoxOEZxWTdoSXdpUjE0UnlLb2oyaTJrZzhOWU9Dek1VX1hiQU5YLTRUc2stMGdIOWc?oc=5",
+   "pubDate": "2026-12-15T22:52:50.000Z",
+   "firstSeen": "2026-12-15T23:17:57.278Z",
+   "image": null,
+   "source": "Dtimes",
+   "sourceId": "gnews-seiyu",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "cast",
+    "movie"
+   ],
+   "works": [
+    "ジュマンジ/オープンワールド"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Dtimes",
+     "sourceId": "gnews-seiyu",
+     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBfeWRvTzFZZVhnb0tfdkoxOEZxWTdoSXdpUjE0UnlLb2oyaTJrZzhOWU9Dek1VX1hiQU5YLTRUc2stMGdIOWc?oc=5",
+     "via": "Googleニュース「声優」"
+    }
+   ]
+  },
+  {
+   "title": "【50％ポイント還元】マンガ『「ガンダム」を創った男たち。』のKindle版がセール中。原案は富野由悠季氏、『機動戦士ガンダムさん』の大和田秀樹氏が描くガンダム誕生の物語",
+   "summary": "1978年、ひとつのアニメの企画書から始まる。原案は富野由悠季氏、作者は『機動戦士ガンダムさん』の大和田秀樹氏。本日23時59分まで",
+   "link": "https://news.denfaminicogamer.jp/news/261216c",
+   "pubDate": "2026-12-15T22:30:27.000Z",
+   "firstSeen": "2026-12-15T23:17:57.278Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/71jCLO-mLOL.jpg",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "general",
+   "lang": "ja",
+   "score": 8,
+   "categories": [],
+   "works": [
+    "「ガンダム」を創った男たち。",
+    "機動戦士ガンダムさん"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/261216c"
+    }
+   ]
+  },
+  {
+   "title": "Devils' Crest ‒ Episode 7",
+   "summary": "Shimizu has never had the chance to make major choices in her life before. Now, she's left with a big one.",
+   "link": "https://www.animenewsnetwork.com/review/devils-crest/episode-7/.244797",
+   "pubDate": "2026-12-15T22:30:00.000Z",
+   "firstSeen": "2026-12-15T23:17:57.278Z",
+   "image": null,
+   "source": "Anime News Network",
+   "sourceId": "ann",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Anime News Network",
+     "sourceId": "ann",
+     "link": "https://www.animenewsnetwork.com/review/devils-crest/episode-7/.244797"
+    }
+   ]
+  },
+  {
+   "title": "映画『ゴジラ-0.0』がアカデミー賞「視覚効果賞」のノミネート候補に選出！『オデュッセイア』などハリウッドの大作と名を連ねる",
+   "summary": "前作『ゴジラ-1.0』は2024年、アジア映画として初めて同賞を受賞。ノミネート5作品は2027年1月21日（現地時間）に発表予定",
+   "link": "https://news.denfaminicogamer.jp/news/261216b",
+   "pubDate": "2026-12-15T22:19:48.000Z",
+   "firstSeen": "2026-12-15T23:17:57.278Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/HS4lbisacAA0sU3.jpg",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "general",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "movie"
+   ],
+   "works": [
+    "ゴジラ-0.0",
+    "オデュッセイア"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/261216b"
+    }
+   ]
+  },
+  {
+   "title": "淡路島アニメパーク「ニジゲンノモリ」“思い出作りフェア”｜キャラクター色塗り体験のチケット",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1keG5IcDNQT3l5Zy03YWxkVWNwaF9ERDNuZkNBdmUyYzVDMUI4VS1Mb0FlS05mZzZzV2UxdGN6QmRCZTF5RkE?oc=5",
+   "pubDate": "2026-12-15T22:17:31.000Z",
+   "firstSeen": "2026-12-15T23:17:57.278Z",
+   "image": null,
+   "source": "Dtimes",
+   "sourceId": "gnews-anime",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Dtimes",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1keG5IcDNQT3l5Zy03YWxkVWNwaF9ERDNuZkNBdmUyYzVDMUI4VS1Mb0FlS05mZzZzV2UxdGN6QmRCZTF5RkE?oc=5",
+     "via": "Googleニュース「アニメ」"
+    }
+   ]
+  },
   {
    "title": "『春の嵐とモンスター』が「花とゆめ＋」で5巻無料！アニメ化決定の凸凹義姉弟ストーリーを12月28日まで",
    "summary": "『春の嵐とモンスター』はどんな作品？「花とゆめ＋」の5巻無料で出会える凸凹義姉弟ストーリー 物語の中心にいるのは、人付き合いを避けて目立たずに過ごしたい高校1年生・春野嵐子。母の再婚をきっかけに、彼女には年下の義弟・天峰栢ができます。ところ…",
@@ -10815,7 +11221,7 @@
    "title": "次期冬アニメ、年明け前に「1〜7話を初回一挙放送」異例の編成『スピリットサークル』年始から通常放送(オタク総研)",
    "summary": "TVアニメ『スピリットサークル』が12月27日18時よりTOKYO MXほかで放送開始となることが決定した。同日は第1話から第7話までを一挙放送する異例の「3時間スペシャル」となり、年明け2027年1",
    "link": "https://news.yahoo.co.jp/articles/34faf2712bfcbff1ba701ea2d57a225e511f5713?source=rss",
-   "pubDate": "2026-12-15T22:12:00.000Z",
+   "pubDate": "2026-12-15T22:11:48.000Z",
    "firstSeen": "2026-12-15T22:17:56.739Z",
    "image": null,
    "source": "オタク総研（Yahoo!ニュース エンタメ）",
@@ -10843,6 +11249,13 @@
      "sourceId": "gnews-anime",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41WE1ybVdhRUtGdkZmVi1IY1A4V2h2MVVGdzk1YWdkVkM5UTczekhPYTZBU2FSaThrelcxa1RhbVVwRUlQY1JWaHRfQXdMV1lTN29abnZNdjMyMDlZSnBWUFRoWDRTdEhfQnU5Y09aZHV1Q2hBandmR3J3ZlNRcW8?oc=5",
      "via": "Googleニュース「アニメ」",
+     "syndicated": true
+    },
+    {
+     "name": "Infoseek",
+     "sourceId": "gnews-tvanime",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE43Ulc0eEhVclZGbmVaTlNoMUdmRWg0NHcxMHRtMGRVNGZNaGEySndlTE0wYl9aRVBOUzY4VWltSExsS3NnVlFWWVhJYm1OYmUwZmNETHExNTBvd2ozNWFpTllR0gFnQVVfeXFMTzhQT3ZLWWNIQlp2cTREbmkxcnJwQlZyT0NaajJ1dGxTbXczOVpsZWFxQnpXVm9faVg3WlgzTzkzZ3hRZjRNMVdEY2l4aFY0SmF6OHA4NXhXeERpTkJRbzhvN2stUHNtUQ?oc=5",
+     "via": "Googleニュース「TVアニメ 放送」",
      "syndicated": true
     }
    ]
@@ -10927,6 +11340,32 @@
      "sourceId": "yahoo-ent",
      "link": "https://news.yahoo.co.jp/articles/e4e0f36fbc0665d09f2c288d5b9334536f952b47?source=rss",
      "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "Jump Super Battle Manga Award Launches with Sakamoto Days, Bleach, My Hero Academia, Black Clover, Jujutsu Kaisen Creators",
+   "summary": "Yūto Suzuki, Tite Kubo, Kohei Horikoshi, Yūki Tabata, Gege Akutami judge contest with publication/money as prizes",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-15/jump-super-battle-manga-award-launches-with-sakamoto-days-bleach-my-hero-academia-black-clover-/.244825",
+   "pubDate": "2026-12-15T22:00:00.000Z",
+   "firstSeen": "2026-12-15T23:17:57.278Z",
+   "image": null,
+   "source": "Anime News Network",
+   "sourceId": "ann",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 4,
+   "categories": [
+    "media"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Anime News Network",
+     "sourceId": "ann",
+     "link": "https://www.animenewsnetwork.com/news/2026-12-15/jump-super-battle-manga-award-launches-with-sakamoto-days-bleach-my-hero-academia-black-clover-/.244825"
     }
    ]
   },
@@ -12459,7 +12898,7 @@
    "firstSeen": "2026-12-15T17:18:00.292Z",
    "image": null,
    "source": "TRILL",
-   "sourceId": "gnews-movie",
+   "sourceId": "gnews-anime",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -12470,9 +12909,9 @@
    "sources": [
     {
      "name": "TRILL",
-     "sourceId": "gnews-movie",
+     "sourceId": "gnews-anime",
      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4wa0g1VUJDekFabHp6SEtieWJCdFI4WkRSdWtuR3RMU1lJTXdOcWFBa0IweDRXMlgzSXV4NFRUY2pyQWk3dGJfV0lWSVpVTU0?oc=5",
-     "via": "Googleニュース「劇場版 アニメ」"
+     "via": "Googleニュース「アニメ」"
     }
    ]
   },
@@ -13235,6 +13674,12 @@
      "name": "佐賀新聞",
      "sourceId": "gnews-movie",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NRjNJN0Y3QzJiOU1TTzNvandSYkJJOTJnWWJOZ2VTS0dfWjhHc2N5SjBOT2tLOWZDUkxpRGp5Zy1VdjZiS2JJQVd3TUlSbHN4YUJWcEJR?oc=5",
+     "via": "Googleニュース「劇場版 アニメ」"
+    },
+    {
+     "name": "Howl.Link",
+     "sourceId": "gnews-movie",
+     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0tYTJfcUlITjZJMkx3MDRLSEswa0txejg0RXZZYXlLU1Axd3BYV1A0T1czMTNYZjVYZlEw?oc=5",
      "via": "Googleニュース「劇場版 アニメ」"
     },
     {
@@ -20226,6 +20671,13 @@
      "sourceId": "gnews-anime",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oQkxzR1I3VFJMbHZLTDIwX0JyVG9VU2FDUWdlRERSUzhtbWdCZ282bjA3SGczZXVZWDFNTngwU0JPT01ObzdFTV96NG93MHljRWxUVnVrVU0xWTlpTGliS0dJUllEa2M?oc=5",
      "via": "Googleニュース「アニメ」"
+    },
+    {
+     "name": "ケータイ Watch（Yahoo!ニュース）",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qNXQ5ZWpndmZPdnp3Y2tTd3AxVVNHTlpDbVZmRWxlRGlDQnFaZkNVR0NLZTN5WEY2MFNFNFBGS09lMTlBTTRmU1hfZW5OcWthMFQxQTJ2aW9XUklXR1B2eWtVRVFmZVdRQ0J1VmVlTDRfYl96WUdqSmVzTTlzUHc?oc=5",
+     "via": "Googleニュース「アニメ」",
+     "syndicated": true
     }
    ]
   },
@@ -20627,7 +21079,7 @@
    ]
   },
   {
-   "title": "『スター・ウォーズ：アソーカ』シーズン2日本版声優続投決定！SW50周年の幕開けを飾る本作の吹替版ティザー予告解禁！",
+   "title": "『スター・ウォーズ：アソーカ』シーズン2日本版声優続投決定！ SW50周年の幕開けを飾る本作の吹替版ティザー予告も解禁！",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SOEd0R1Ezc1N3SkZPa2hGalRIN19VZEVySW1DVHFxb2RNcFYzSGF3N0NCejVjQm5RRWU2cnA3ZTZnNTJyTW13SzdWQmpPN1VQQ25QYlRpSXpsZw?oc=5",
    "pubDate": "2026-12-15T03:08:04.000Z",
@@ -21094,6 +21546,12 @@
      "name": "ENCOUNT",
      "sourceId": "gnews-seiyu",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE90dllyQjBXcVJ3RjdtTDVkVS1oVkpjU1pMTW5oWTRTMndsb1V0R01RNUFsaUxSYjZubW5OMm9Wek5oSXkzd2F1ZUFRMEtzZjlB?oc=5",
+     "via": "Googleニュース「声優」"
+    },
+    {
+     "name": "スクリーンオンライン",
+     "sourceId": "gnews-seiyu",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcE0yY013TU5fTkR4eG9aaFBNSG5sSG5rOV9ZeVY2WXc1bFhCQml4c3pfTmd0TFJqSDJnSV9GSE8ydjVmdks1RnJjM1lZeHc3S0QxWHVtd2ZDcXl5dGtodXJBWVN6MkNVdUhpamZ3NmF3dzFoaGZHMURnbFFMWm9XTFBzb3FYYTQ?oc=5",
      "via": "Googleニュース「声優」"
     },
     {
@@ -22882,6 +23340,12 @@
      "name": "tvgroove",
      "sourceId": "gnews-anime",
      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBZbTF4Y25oOURlWnd3WVZOV1NxbnhyM2JhVjA3NG9zT2hBOEV0SjR0NlJKMDMxek9nZk96SDJRbUFUZmVwcWZwclpR?oc=5",
+     "via": "Googleニュース「アニメ」"
+    },
+    {
+     "name": "TRILL",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzQ1RuTVcyUURYZUo0Y2dhb0VUZ29lMHQ5Vnk0cGRuajFtNlhaSEZCS1doMDBZTTV6QW1ILU4yMTdaM1NEYldhMEFmZ1pMd3c?oc=5",
      "via": "Googleニュース「アニメ」"
     }
    ]
@@ -28640,9 +29104,9 @@
     },
     {
      "name": "アニメ！アニメ！（Yahoo!ニュース）",
-     "sourceId": "gnews-anime",
+     "sourceId": "gnews-tvanime",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YU2x1b212dlZTZnlucy1uWjMzaW1vb0R4Z2F4Rl94aWlHWEdFYlhqc3IyVkx4Z01FbnJ0d29xa19GYWM2dzY5TWItWlZZYnpZRUl4YV8zR2l0SUQtLVhWTDNraGRZM2lwOFhoQlJVcFFveHFOWFROU1BPUmJBM0k?oc=5",
-     "via": "Googleニュース「アニメ」",
+     "via": "Googleニュース「TVアニメ 放送」",
      "syndicated": true
     }
    ]
@@ -39526,16 +39990,16 @@
    ]
   },
   {
-   "title": "TVアニメ『税金で買った本』2027年4月よりテレ東系列・BS日テレにて放送決定！さらにNetflixほかにて配信決定！ティザービジュアル、ティザーPV公開！",
-   "summary": "株式会社ブシロード（本社：東京都中野区、代表取締役社長：根本雄貴）のグループ会社にあたる株式会社ブシロードムーブ（本社：東京都中野区、代表取締役社長：大貫佑介）は、TVアニメ『税金で買った本』の最新...",
-   "link": "https://prtimes.jp/main/html/rd/p/000009932.000014827.html",
+   "title": "TVアニメ『税金で買った本』、2027年4月よりテレ東系列・BS日テレにて放送決定！さらにNetflixほかにて配信決定！ティザービジュアル、ティザーPV公開！",
+   "summary": "ビジュアルでは、主人公のヤンキー高校生・石平紀一が本を手に取り、険しい表情をしながらも読...",
+   "link": "https://www.lisani.jp/0000324405/",
    "pubDate": "2026-12-13T15:00:02.000Z",
    "firstSeen": "2026-12-13T15:18:00.495Z",
-   "image": null,
-   "source": "PR TIMES",
-   "sourceId": "prtimes",
+   "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612151800-yh-009.png",
+   "source": "リスアニ！",
+   "sourceId": "lisani",
    "syndicated": false,
-   "kind": "press",
+   "kind": "specialist",
    "lang": "ja",
    "score": 28,
    "categories": [
@@ -39547,6 +40011,11 @@
    ],
    "spoiler": false,
    "sources": [
+    {
+     "name": "リスアニ！",
+     "sourceId": "lisani",
+     "link": "https://www.lisani.jp/0000324405/"
+    },
     {
      "name": "PR TIMES",
      "sourceId": "prtimes",
@@ -50385,6 +50854,13 @@
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mOVJ0THp1eDVHX01ZWEhSQWpZVi1hQXpWM2l2NkVEUV9WYXR3V3Zqc3JpZWpVMzJpZ2w4YWUyY0dhVXRNQkJGb0JZcjQyS0QtVjlkZURza1lVcmRkaVZiMUNOZzB3ZlXSAWxBVV95cUxPMlZ6TVVsLVBkOUh1RlJyTnF3cU9fWnFfVVJfZnJ1M0NFN0pwVDJUaGxOOFYyMll6RmhQRUgzUExrVmdvcFF0dnRZUHNZQ3FOOXlCeHpVQl84UkpXbEpudmFPY2NfWkhndGs2QWw?oc=5",
      "via": "Googleニュース「TVアニメ 放送」",
      "syndicated": true
+    },
+    {
+     "name": "映画.com（Yahoo!ニュース）",
+     "sourceId": "gnews-tvanime",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCZERhWkpmT3dhZEdtcmhuTUVjWXUwMFRPN3BZUTNzZlRRUWRncTBxd3YxaE1sWjBUTmV1RVY0dnA5QnJlT1VVbERwS0hJZEc5dThCbklJdDM3ZU9QWVZnWVZPM19qeWlGQVAxY2RBZzN0bWIweWt6SG5wbHoyd2c?oc=5",
+     "via": "Googleニュース「TVアニメ 放送」",
+     "syndicated": true
     }
    ]
   },
@@ -51282,7 +51758,7 @@
    ]
   },
   {
-   "title": "「映画クレヨンしんちゃん」新作は魔法の世界“アホーニューワールド”で特訓！監督は佐々木忍",
+   "title": "「映画クレヨンしんちゃん」新作は魔法の世界“アホーニューワールド”で特訓！監督は佐々木忍（動画あり / コメントあり）",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA4U3E1c2xFS1JPNHpqMjc2c21CUHFHTW5td08wQTAta19OUEhSUEcxbnZpdGJDczV0ZTdUTmUtUTllZ3pHSWtzV3FSLUI?oc=5",
    "pubDate": "2026-12-12T08:00:00.000Z",
@@ -197222,437 +197698,6 @@
      "sourceId": "yahoo-ent",
      "link": "https://news.yahoo.co.jp/articles/1a53e32f1da4072da51883f9986b9015737eb7aa?source=rss",
      "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "人気BLコミック「ノイジールームメイト」が実写ドラマ化！ 相反する2人が織り成すホラーラブコメ(TVガイドWeb)",
-   "summary": "ABCテレビでは、2027年1月より新ドラマ「ノイジールームメイト」（日曜深夜0：10、関西ローカル、開始日未定）を放送する。 本作は、発行部数30万部を突破した緒崎カホ氏による人気BLコミックが原作",
-   "link": "https://news.yahoo.co.jp/articles/7efb7864e656e0d213f1b59fafde70499caf8846?source=rss",
-   "pubDate": "2026-11-30T23:00:00.000Z",
-   "firstSeen": "2026-11-30T23:17:56.985Z",
-   "image": null,
-   "source": "TVガイドWeb（Yahoo!ニュース エンタメ）",
-   "sourceId": "yahoo-ent",
-   "syndicated": true,
-   "kind": "general",
-   "lang": "ja",
-   "score": 5,
-   "categories": [
-    "stage"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "TVガイドWeb（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/7efb7864e656e0d213f1b59fafde70499caf8846?source=rss",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "風間俊介＆庄司浩平「40までにしたい10のこと」SPドラマが放送！ 劇場版メイキングも公開(TVガイドWeb)",
-   "summary": "風間俊介が主演を務め、庄司浩平が共演する「劇場版 40までにしたい10のこと」の上映に先駆け、テレ東ほかで12月25日に「『40までにしたい10のこと』映画化記念！新作ドラマ＆ 見どころ大公開SP」（",
-   "link": "https://news.yahoo.co.jp/articles/8c2f391cbdea74c81551b8484b800e06f8190d93?source=rss",
-   "pubDate": "2026-11-30T23:00:00.000Z",
-   "firstSeen": "2026-11-30T23:17:56.985Z",
-   "image": null,
-   "source": "TVガイドWeb（Yahoo!ニュース エンタメ）",
-   "sourceId": "yahoo-ent",
-   "syndicated": true,
-   "kind": "general",
-   "lang": "ja",
-   "score": 6,
-   "categories": [
-    "movie"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "TVガイドWeb（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/8c2f391cbdea74c81551b8484b800e06f8190d93?source=rss",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "本田響矢主演「君がいちばんしたいこと」のトリンドル玲奈ら追加キャストが決定(TVガイドWeb)",
-   "summary": "FODでは、12月28日午後8：00から本田響矢主演のFODオリジナルドラマ「君がいちばんしたいこと」を独占配信する。このたび、本作を彩る追加キャストとして異儀田夏葉、竹内櫻、仲野元子、石井仁菜、鈴木",
-   "link": "https://news.yahoo.co.jp/articles/5f5d2a4630d7ca0f7ecf0d6aece40c83d9ed80ac?source=rss",
-   "pubDate": "2026-11-30T23:00:00.000Z",
-   "firstSeen": "2026-11-30T23:17:56.985Z",
-   "image": null,
-   "source": "TVガイドWeb（Yahoo!ニュース エンタメ）",
-   "sourceId": "yahoo-ent",
-   "syndicated": true,
-   "kind": "general",
-   "lang": "ja",
-   "score": 6,
-   "categories": [
-    "cast"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "TVガイドWeb（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/5f5d2a4630d7ca0f7ecf0d6aece40c83d9ed80ac?source=rss",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "『愛のハチュピン』吹替初挑戦の神尾楓珠がクールで謎多きプリンスに！絆の物語が凝縮された本予告が解禁(MOVIE WALKER PRESS)",
-   "summary": "韓国の人気アニメシリーズ「キャッチ！ティニピン」初の劇場版『愛のハチュピン』が、2027年3月19日(金)に公開される。このたび、日本語吹替版キャストとして神尾楓珠、田中ちえ美、引坂理絵、ルミーナの参",
-   "link": "https://news.yahoo.co.jp/articles/7fd3ea0e491e32afd1ba31ee62d649f85d58189b?source=rss",
-   "pubDate": "2026-11-30T23:00:00.000Z",
-   "firstSeen": "2026-11-30T23:17:56.985Z",
-   "image": null,
-   "source": "MOVIE WALKER PRESS（Yahoo!ニュース エンタメ）",
-   "sourceId": "yahoo-ent",
-   "syndicated": true,
-   "kind": "general",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "visual",
-    "cast",
-    "movie"
-   ],
-   "works": [
-    "愛のハチュピン"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "MOVIE WALKER PRESS（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/7fd3ea0e491e32afd1ba31ee62d649f85d58189b?source=rss",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "いくら祈っても神仏は願いを叶えてくれない…病気の少女を救おうと行動した幼い僧侶に「胸が熱くなった」の声【漫画】(WEBザテレビジョン)",
-   "summary": "コミックの映像化や、ドラマのコミカライズなどが多い今、エンタメ好きとしてチェックしておきたいホットなマンガ情報をお届けする「ザテレビジョン マンガ部」。今回は、漫画家・MASANAGA.さんがAmaz",
-   "link": "https://news.yahoo.co.jp/articles/8d4be32b7ea5d6f374844d589b1d3fbb6a2aeb71?source=rss",
-   "pubDate": "2026-11-30T23:00:00.000Z",
-   "firstSeen": "2026-11-30T23:17:56.985Z",
-   "image": null,
-   "source": "WEBザテレビジョン（Yahoo!ニュース エンタメ）",
-   "sourceId": "yahoo-ent",
-   "syndicated": true,
-   "kind": "general",
-   "lang": "ja",
-   "score": 5,
-   "categories": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "WEBザテレビジョン（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/8d4be32b7ea5d6f374844d589b1d3fbb6a2aeb71?source=rss",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "『40までにしたい10のこと』完全新作ドラマ放送へ 映画化記念特番 劇場版メイキングも公開【あらすじ＆出演者一覧】(オリコン)",
-   "summary": "テレビ東京は12月25日深夜0時42分から、「『40までにしたい10のこと』映画化記念！新作ドラマ＆見どころ大公開SP」と題した特別番組を放送する。番組では、完全新作のスペシャルドラマと、劇場版のメイ",
-   "link": "https://news.yahoo.co.jp/articles/4b3111e9ce6053f834ba3ceb48f1683b39b1c1f7?source=rss",
-   "pubDate": "2026-11-30T23:00:00.000Z",
-   "firstSeen": "2026-11-30T23:17:56.985Z",
-   "image": null,
-   "source": "オリコン（Yahoo!ニュース エンタメ）",
-   "sourceId": "yahoo-ent",
-   "syndicated": true,
-   "kind": "general",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "cast",
-    "movie"
-   ],
-   "works": [
-    "40までにしたい10のこと"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "オリコン（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/4b3111e9ce6053f834ba3ceb48f1683b39b1c1f7?source=rss",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "「ビリーと魔法のはじまり」、100周年後初のオリジナル作品に称賛の声！ 本編映像披露＆歴代ディズニーヒロインの入場者プレゼントも決定(映画.com)",
-   "summary": "ディズニー・アニメーション・スタジオ最新作「ビリーと魔法のはじまり」から、母と娘の絆を感じさせる本編映像（",
-   "link": "https://news.yahoo.co.jp/articles/4d83b8ec6367acb7d598d4aafd7c5c4f8d691463?source=rss",
-   "pubDate": "2026-11-30T23:00:00.000Z",
-   "firstSeen": "2026-11-30T23:17:56.985Z",
-   "image": null,
-   "source": "映画.com（Yahoo!ニュース エンタメ）",
-   "sourceId": "yahoo-ent",
-   "syndicated": true,
-   "kind": "general",
-   "lang": "ja",
-   "score": 7,
-   "categories": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "映画.com（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/4d83b8ec6367acb7d598d4aafd7c5c4f8d691463?source=rss",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "エルサ、ラプンツェル、モアナ…歴代ディズニーヒロインが集結 『ビリーと魔法のはじまり』入場者プレゼント決定(オリコン)",
-   "summary": "ディズニー・アニメーション・スタジオの完全新作映画『ビリーと魔法のはじまり』（12月4日公開）の入場者プレゼントとして、「ディズニーヒロインカード」の配布が決定した。あわせて、主人公ビリーと母アリスの",
-   "link": "https://news.yahoo.co.jp/articles/74a88e089df25242baa94f7e603c9541e97ebc31?source=rss",
-   "pubDate": "2026-11-30T23:00:00.000Z",
-   "firstSeen": "2026-11-30T23:17:56.985Z",
-   "image": null,
-   "source": "オリコン（Yahoo!ニュース エンタメ）",
-   "sourceId": "yahoo-ent",
-   "syndicated": true,
-   "kind": "general",
-   "lang": "ja",
-   "score": 7,
-   "categories": [
-    "movie"
-   ],
-   "works": [
-    "ビリーと魔法のはじまり"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "オリコン（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/74a88e089df25242baa94f7e603c9541e97ebc31?source=rss",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "人気BLコミック『ノイジールームメイト』実写ドラマ化決定 描き下ろしイラスト＆コメント到着(オリコン)",
-   "summary": "ABCテレビは12月1日、人気コミックを実写化する新BLドラマ『ノイジールームメイト～家ナシになったのでイケメンと怪異つき物件で同居始めました～』を、来年1月から放送すると発表した。【写真】複雑な思春",
-   "link": "https://news.yahoo.co.jp/articles/01ab5839b2770acd7b0b49639f0ab939771636a8?source=rss",
-   "pubDate": "2026-11-30T23:00:00.000Z",
-   "firstSeen": "2026-11-30T23:17:56.985Z",
-   "image": null,
-   "source": "オリコン（Yahoo!ニュース エンタメ）",
-   "sourceId": "yahoo-ent",
-   "syndicated": true,
-   "kind": "general",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "stage"
-   ],
-   "works": [
-    "ノイジールームメイト"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "オリコン（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/01ab5839b2770acd7b0b49639f0ab939771636a8?source=rss",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "『ドラクエ モンスターズ4』新情報／『ドラゴンボール』最新話に衝撃【11／30よく読まれたアニメ＆ゲームニュース】",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ueEtxVU5OcUxjdE9ndFVldndVN0FGZTV1Y0tlLTBQSVZoemE5OWRmTUZRcGZGMWV0Z2FFTlpNNW90RHl5TEJQdjgzbXpIUEZO?oc=5",
-   "pubDate": "2026-11-30T22:50:00.000Z",
-   "firstSeen": "2026-12-01T00:17:54.136Z",
-   "image": null,
-   "source": "オリコンニュース",
-   "sourceId": "gnews-anime",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "game"
-   ],
-   "works": [
-    "ドラクエ モンスターズ4",
-    "ドラゴンボール"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "オリコンニュース",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ueEtxVU5OcUxjdE9ndFVldndVN0FGZTV1Y0tlLTBQSVZoemE5OWRmTUZRcGZGMWV0Z2FFTlpNNW90RHl5TEJQdjgzbXpIUEZO?oc=5",
-     "via": "Googleニュース「アニメ」"
-    }
-   ]
-  },
-  {
-   "title": "TVアニメ『SAKAMOTO DAYS』和装で振り向く坂本たちの描き下ろし！AMNIBUSでグッズ全13アイテムの受注開始",
-   "summary": "TVアニメ『SAKAMOTO DAYS』×AMNIBUS 和装グッズの見どころ 今回のラインナップは、テイストの異なる2つのシリーズで構成されています。 メインとなる「和装×振り向きver.」は、坂本 太郎、朝倉 シン、南雲、神々廻、大佛の…",
-   "link": "https://nijimen.kusuguru.co.jp/topics/672633",
-   "pubDate": "2026-11-30T22:33:34.000Z",
-   "firstSeen": "2026-11-30T23:17:56.985Z",
-   "image": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/12/a9e0ed9e92c5426da3900ccc0a60435f.jpg",
-   "source": "にじめん",
-   "sourceId": "nijimen",
-   "syndicated": false,
-   "kind": "general",
-   "lang": "ja",
-   "score": 16,
-   "categories": [
-    "goods"
-   ],
-   "works": [
-    "SAKAMOTO DAYS"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "にじめん",
-     "sourceId": "nijimen",
-     "link": "https://nijimen.kusuguru.co.jp/topics/672633"
-    }
-   ]
-  },
-  {
-   "title": "「きみが死ぬまで恋をしたい」穏やかに寄り添うふたりが1/8スケールでフィギュアに！ シーナがミミへ贈った花冠は好きな位置に飾れる♪",
-   "summary": "",
-   "link": "https://animeanime.jp/article/2026/12/01/105235.html",
-   "pubDate": "2026-11-30T22:30:03.000Z",
-   "firstSeen": "2026-11-30T23:17:56.985Z",
-   "image": null,
-   "source": "アニメ！アニメ！",
-   "sourceId": "animeanime",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "goods"
-   ],
-   "works": [
-    "きみが死ぬまで恋をしたい"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "アニメ！アニメ！",
-     "sourceId": "animeanime",
-     "link": "https://animeanime.jp/article/2026/12/01/105235.html"
-    },
-    {
-     "name": "アニメ！アニメ！（Yahoo!ニュース）",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yVTB6VXF5TFlmZGFsTVMySTdCNFZJZ2wwZVVnbWR5dE5sOXhhY24wenJLRnRIYm5wRVpnZ3hlWExaZ0Uta1pMaDVUcWtDeXVmc2dieGdNckZuTlBGTGRJdlVhcmoyekFHZnNoUXRiVkNrOVprTER1WUtZQlNBc0k?oc=5",
-     "via": "Googleニュース「アニメ」",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "まんが・アニメは投資案件ではない 大塚英志氏が語るクールジャパン",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDWHJ1ZjM5aFhpWS1tWnlaVUhTdHAwdkF3S3NVZXRiLU84MkZGcWJZcWxkajkzZG9EUmdsSFdhd0ptMXRKMjVlYlk1Tmlzcl9pUXRjeTRGdk10YUQ5c1NzREQ5V1pOcWM?oc=5",
-   "pubDate": "2026-11-30T22:30:00.000Z",
-   "firstSeen": "2026-11-30T23:17:56.985Z",
-   "image": null,
-   "source": "朝日新聞",
-   "sourceId": "gnews-anime",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "朝日新聞",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDWHJ1ZjM5aFhpWS1tWnlaVUhTdHAwdkF3S3NVZXRiLU84MkZGcWJZcWxkajkzZG9EUmdsSFdhd0ptMXRKMjVlYlk1Tmlzcl9pUXRjeTRGdk10YUQ5c1NzREQ5V1pOcWM?oc=5",
-     "via": "Googleニュース「アニメ」"
-    }
-   ]
-  },
-  {
-   "title": "アニメ「鬼滅の刃」×JR東海リテイリング・プラス初コラボ！ 「東海道、無限のときめき旅」が12/1スタート。限定駅弁や描きおろしグッズが登場",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yYXZzaEhHb3NoU0RKeDdobEI0Y2V6ZUFjT04wbE9NLW1MSjBvVWlVVTJzaHU4M3BhRWF1amVzcjU4Z1EwYUpRUnpEeDc1WXZCWVdkRndqUHJzZHJWM3c?oc=5",
-   "pubDate": "2026-11-30T22:30:00.000Z",
-   "firstSeen": "2026-11-30T23:17:56.985Z",
-   "image": null,
-   "source": "朝日新聞",
-   "sourceId": "gnews-anime",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "goods"
-   ],
-   "works": [
-    "鬼滅の刃"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "朝日新聞",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yYXZzaEhHb3NoU0RKeDdobEI0Y2V6ZUFjT04wbE9NLW1MSjBvVWlVVTJzaHU4M3BhRWF1amVzcjU4Z1EwYUpRUnpEeDc1WXZCWVdkRndqUHJzZHJWM3c?oc=5",
-     "via": "Googleニュース「アニメ」"
-    },
-    {
-     "name": "朝日新聞デジタルマガジン＆［and］（Yahoo!ニュース）",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FSldSd0JpVnZjUGNmWHQwNnIyeGlCWExOR3JNQnVuX0xnREZrakNVSTVpT1F5NXhTRGZjTXFkdnNvb0tLM3dTSFdjQ1loZk9tSDR1WVlGRDJPcy1SRXc3SWtKY2JEeGJpMkxVNE5EOThZdTNyVHRlNGdoYkc2Nlk?oc=5",
-     "via": "Googleニュース「アニメ」",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "「恩恵届かなかった」 アニメーターが語る現実とクールジャパン機構",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YZ2NqYmpvS01UT2tPekJUaUdXYlVVX25iNDh2VkFUYlROWXNHOXZ5OVd4S0Z1QURMMkl5RW41VkRaOERoN2lkbTcxWEJTeG4zczF3SUNfZHZiVEpGTncxbXM0OVUxNlk?oc=5",
-   "pubDate": "2026-11-30T22:30:00.000Z",
-   "firstSeen": "2026-11-30T23:17:56.985Z",
-   "image": null,
-   "source": "朝日新聞",
-   "sourceId": "gnews-anime",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 12,
-   "categories": [
-    "business"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "朝日新聞",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YZ2NqYmpvS01UT2tPekJUaUdXYlVVX25iNDh2VkFUYlROWXNHOXZ5OVd4S0Z1QURMMkl5RW41VkRaOERoN2lkbTcxWEJTeG4zczF3SUNfZHZiVEpGTncxbXM0OVUxNlk?oc=5",
-     "via": "Googleニュース「アニメ」"
     }
    ]
   }
