@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-17T13:18:33.259Z",
+ "generatedAt": "2026-12-17T14:18:51.759Z",
  "count": 6000,
  "dedupe": {
-  "exact": 5781,
+  "exact": 5785,
   "syndicated": 648,
-  "similar": 825,
-  "syndicatedTotal": 6879,
-  "syndicatedLeft": 1204
+  "similar": 828,
+  "syndicatedTotal": 6882,
+  "syndicatedLeft": 1203
  },
  "calendar": [
   {
@@ -723,24 +723,6 @@
   {
    "date": "2026-12-07",
    "precision": "day",
-   "verb": "release",
-   "label": "発売",
-   "work": "シンデレラ",
-   "title": "『シンデレラ』がTHREEPPYに登場 ブルー＆ネイビーの上品な新作グッズ全64種が12月7日から発売(cinemacafe.net)",
-   "link": "https://news.yahoo.co.jp/articles/b73d8bc2f5271c41683bb69d518c4c9284f770c2?source=rss",
-   "source": "cinemacafe.net（Yahoo!ニュース エンタメ）",
-   "sources": 2,
-   "categories": [
-    "new",
-    "movie",
-    "goods"
-   ],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
-   "date": "2026-12-07",
-   "precision": "day",
    "verb": "broadcast",
    "label": "放送",
    "work": "あさイチ",
@@ -763,6 +745,24 @@
    "source": "千葉テレビ放送",
    "sources": 1,
    "categories": [],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-07",
+   "precision": "day",
+   "verb": "release",
+   "label": "発売",
+   "work": "シンデレラ",
+   "title": "『シンデレラ』がTHREEPPYに登場 ブルー＆ネイビーの上品な新作グッズ全64種が12月7日から発売(cinemacafe.net)",
+   "link": "https://news.yahoo.co.jp/articles/b73d8bc2f5271c41683bb69d518c4c9284f770c2?source=rss",
+   "source": "cinemacafe.net（Yahoo!ニュース エンタメ）",
+   "sources": 1,
+   "categories": [
+    "new",
+    "movie",
+    "goods"
+   ],
    "platforms": [],
    "spoiler": false
   },
@@ -5499,6 +5499,23 @@
   {
    "date": "2027-01",
    "precision": "month",
+   "verb": "stream",
+   "label": "配信",
+   "work": "ヒストリエ",
+   "title": "レトロリロン、TVアニメ『ヒストリエ』エンディングテーマ「アンフィリア」を2027年1月配信開始",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5LbGdjRWFCZmJVOU0zMWU0NVhKclZUaWMxTnFmRFNLenhJWno2eFNMbVZsOUNfVHFoanMtQWJwN0hNNVV1VWluSmVidUx1eFc5TDV5b1BrZ2dPd3hjeXJz?oc=5",
+   "source": "ライブドアニュース",
+   "sources": 1,
+   "categories": [
+    "broadcast",
+    "music"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2027-01",
+   "precision": "month",
    "verb": "broadcast",
    "label": "放送",
    "work": null,
@@ -9779,22 +9796,6 @@
    "spoiler": false
   },
   {
-   "date": "2027-04-16",
-   "precision": "day",
-   "verb": "movie",
-   "label": "公開",
-   "work": "名探偵コナン",
-   "title": "金曜ロードショーで見たい劇場版『名探偵コナン』を投票で募集！全28作から選ばれた上位3作品を放送",
-   "link": "https://nijimen.kusuguru.co.jp/topics/674734",
-   "source": "にじめん",
-   "sources": 2,
-   "categories": [
-    "movie"
-   ],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
    "date": "2027-04-17",
    "precision": "day",
    "verb": "release",
@@ -10260,8 +10261,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 798,
-   "accepted": 798
+   "archived": 799,
+   "accepted": 799
   },
   {
    "id": "lisani",
@@ -10304,8 +10305,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 2015,
-   "accepted": 756
+   "archived": 2016,
+   "accepted": 755
   },
   {
    "id": "gnews-anime",
@@ -10315,8 +10316,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 4942,
-   "accepted": 4696
+   "archived": 4940,
+   "accepted": 4694
   },
   {
    "id": "gnews-tvanime",
@@ -10326,8 +10327,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1721,
-   "accepted": 1655
+   "archived": 1723,
+   "accepted": 1657
   },
   {
    "id": "gnews-movie",
@@ -10337,8 +10338,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1246,
-   "accepted": 1156
+   "archived": 1248,
+   "accepted": 1158
   },
   {
    "id": "gnews-seiyu",
@@ -10348,8 +10349,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 2751,
-   "accepted": 2473
+   "archived": 2754,
+   "accepted": 2476
   },
   {
    "id": "natalie-eiga",
@@ -10381,7 +10382,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1309,
+   "archived": 1310,
    "accepted": 119
   },
   {
@@ -10404,7 +10405,7 @@
    "error": null,
    "fetched": 50,
    "archived": 1267,
-   "accepted": 94
+   "accepted": 93
   },
   {
    "id": "otakuma",
@@ -10425,8 +10426,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 30076,
-   "accepted": 3440
+   "archived": 30090,
+   "accepted": 3439
   },
   {
    "id": "prtimes",
@@ -10436,8 +10437,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 29293,
-   "accepted": 531
+   "archived": 29297,
+   "accepted": 533
   },
   {
    "id": "ann",
@@ -10447,8 +10448,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 681,
-   "accepted": 681
+   "archived": 682,
+   "accepted": 682
   },
   {
    "id": "mal",
@@ -10474,6 +10475,160 @@
   }
  ],
  "items": [
+  {
+   "title": "「ワンピース」麦わらの一味の海賊旗が光るインテリアに！おなじみのドクロマークを立体化した新作プライズ(インサイド)",
+   "summary": "バンプレストは、プライズ「ワンピース スカルライト-麦わらの一味-」を12月17日より順次展開します。【画像】部屋に飾りたい！ルフィたちの海賊旗を立体化したスカルライト◆麦わらの一味のシンボルがインテ",
+   "link": "https://news.yahoo.co.jp/articles/27c5eeb13e0fc5dcdef12ca391f1ec6b1ca96caf?source=rss",
+   "pubDate": "2026-12-17T14:15:03.000Z",
+   "firstSeen": "2026-12-17T14:17:56.325Z",
+   "image": null,
+   "source": "インサイド（Yahoo!ニュース エンタメ）",
+   "sourceId": "yahoo-ent",
+   "syndicated": true,
+   "kind": "general",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "goods"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/27c5eeb13e0fc5dcdef12ca391f1ec6b1ca96caf?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "物価高に対応！恵方巻・海鮮恵方巻など4品をお求めやすい価格で展開 ファミマの恵方巻 12月18日（金）予約開始 具材充実の「銀座おのでら」「焼肉トラジ」監修にアニメ「鬼滅の刃」恵方巻など豪華集結",
+   "summary": "株式会社ファミリーマート（本社：東京都港区、代表取締役社長：小谷建夫）は、2026年9月に創立45周年を迎えました。継続して取り組んできた5つのキーワードを土台とし、「いちばんチャレンジ」を合言葉に活動...",
+   "link": "https://prtimes.jp/main/html/rd/p/000002699.000046210.html",
+   "pubDate": "2026-12-17T14:10:02.000Z",
+   "firstSeen": "2026-12-17T14:17:56.325Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 8,
+   "categories": [],
+   "works": [
+    "鬼滅の刃"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000002699.000046210.html"
+    }
+   ]
+  },
+  {
+   "title": "Molotov Announces Dragon Ball Daima in French, Live and on Replay Through Gulli",
+   "summary": "FOR IMMEDIATE RELEASEMolotov Announces Dragon Ball Daima in French, Live and on Replay Through GulliThe first French dub of the 20-episode T…",
+   "link": "https://www.animenewsnetwork.com/press-release/2026-12-17/molotov-announces-dragon-ball-daima-in-french-live-and-on-replay-through-gulli/.244448",
+   "pubDate": "2026-12-17T14:05:00.000Z",
+   "firstSeen": "2026-12-17T14:17:56.325Z",
+   "image": null,
+   "source": "Anime News Network",
+   "sourceId": "ann",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Anime News Network",
+     "sourceId": "ann",
+     "link": "https://www.animenewsnetwork.com/press-release/2026-12-17/molotov-announces-dragon-ball-daima-in-french-live-and-on-replay-through-gulli/.244448"
+    }
+   ]
+  },
+  {
+   "title": "Getting The Dub Cast Back Together For Gundam Seed FREEDOM ZERO",
+   "summary": "The newest Gundam installment, Gundam Seed FREEDOM ZERO, will bring back Matt Hill, Samuel Vincent, and Matthew Erickson. At NYCC, Anime New…",
+   "link": "https://www.animenewsnetwork.com/convention/2026/all-the-news-and-reviews-from-new-york-comic-con/getting-the-dub-cast-back-together-for-gundam-seed-freedom-zero/.243537",
+   "pubDate": "2026-12-17T14:00:00.000Z",
+   "firstSeen": "2026-12-17T14:17:56.325Z",
+   "image": null,
+   "source": "Anime News Network",
+   "sourceId": "ann",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 4,
+   "categories": [
+    "cast"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Anime News Network",
+     "sourceId": "ann",
+     "link": "https://www.animenewsnetwork.com/convention/2026/all-the-news-and-reviews-from-new-york-comic-con/getting-the-dub-cast-back-together-for-gundam-seed-freedom-zero/.243537"
+    }
+   ]
+  },
+  {
+   "title": "「Free Fire: Daybreak」メインキャストに市ノ瀬加那、山下誠一郎、七蒼花梨 YouTube配信も決定(映画.com)",
+   "summary": "2027年4月から放送を開始するテレビアニメ「Free Fire: Daybreak」のメインキャストが発表され、主人公のケリーを市ノ瀬加那が演じ、冷静沈着な青年・ハヤト役で山下誠一郎、謎多きハッカー",
+   "link": "https://news.yahoo.co.jp/articles/bf623efc9b95910ae3c93e905e0a5a7c05e0a464?source=rss",
+   "pubDate": "2026-12-17T13:40:00.000Z",
+   "firstSeen": "2026-12-17T14:17:56.325Z",
+   "image": null,
+   "source": "映画.com（Yahoo!ニュース エンタメ）",
+   "sourceId": "yahoo-ent",
+   "syndicated": true,
+   "kind": "general",
+   "lang": "ja",
+   "score": 10,
+   "categories": [
+    "cast"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "映画.com（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/bf623efc9b95910ae3c93e905e0a5a7c05e0a464?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "The World's Strongest Witch ‒ Episode 11",
+   "summary": "The last thing I expected from a LitRPG anime in 2026 is an actually funny bikini armor joke that doesn’t just play into the sexism it’s cla…",
+   "link": "https://www.animenewsnetwork.com/review/the-world-strongest-witch/episode-11/.244912",
+   "pubDate": "2026-12-17T13:30:00.000Z",
+   "firstSeen": "2026-12-17T14:17:56.325Z",
+   "image": null,
+   "source": "Anime News Network",
+   "sourceId": "ann",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 4,
+   "categories": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Anime News Network",
+     "sourceId": "ann",
+     "link": "https://www.animenewsnetwork.com/review/the-world-strongest-witch/episode-11/.244912"
+    }
+   ]
+  },
   {
    "title": "「虎鶫」27年1月7日放送開始 メインPV公開、古賀葵ら追加キャスト発表(映画.com)",
    "summary": "テレビアニメ「虎鶫 －TSUGUMI PROJECT－」が2027年1月7日から放送されることが決まり、メインスタッフ、メインPV（",
@@ -10615,6 +10770,34 @@
      "name": "日刊スポーツ（Yahoo!ニュース エンタメ）",
      "sourceId": "yahoo-ent",
      "link": "https://news.yahoo.co.jp/articles/557ca998490f563b7b9c17d1aef75df53f180aff?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "河合郁人の声優出演回 NHKがEテレ番組を差し替え (2026年12月17日掲載)",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGcFRkWGFqVXRHdU0tX0lLdnhHV0RGaTZkWThsU1BaOU9LdFlmZVlRU1lyUm9ydk1RQ0xlNGpjWUkwVHJVSUxtNkNhNEJaRVl4MWV5ZGRzRHZRVjc4RWc?oc=5",
+   "pubDate": "2026-12-17T12:44:06.000Z",
+   "firstSeen": "2026-12-17T14:17:56.325Z",
+   "image": null,
+   "source": "2026年12月17日掲載（ライブドアニュース）",
+   "sourceId": "gnews-seiyu",
+   "syndicated": true,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "cast"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "2026年12月17日掲載（ライブドアニュース）",
+     "sourceId": "gnews-seiyu",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGcFRkWGFqVXRHdU0tX0lLdnhHV0RGaTZkWThsU1BaOU9LdFlmZVlRU1lyUm9ydk1RQ0xlNGpjWUkwVHJVSUxtNkNhNEJaRVl4MWV5ZGRzRHZRVjc4RWc?oc=5",
+     "via": "Googleニュース「声優」",
      "syndicated": true
     }
    ]
@@ -11056,6 +11239,37 @@
    ]
   },
   {
+   "title": "レトロリロン、TVアニメ『ヒストリエ』エンディングテーマ「アンフィリア」を2027年1月配信開始",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5LbGdjRWFCZmJVOU0zMWU0NVhKclZUaWMxTnFmRFNLenhJWno2eFNMbVZsOUNfVHFoanMtQWJwN0hNNVV1VWluSmVidUx1eFc5TDV5b1BrZ2dPd3hjeXJz?oc=5",
+   "pubDate": "2026-12-17T12:00:00.000Z",
+   "firstSeen": "2026-12-17T14:17:56.325Z",
+   "image": null,
+   "source": "ライブドアニュース",
+   "sourceId": "gnews-anime",
+   "syndicated": true,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 22,
+   "categories": [
+    "broadcast",
+    "music"
+   ],
+   "works": [
+    "ヒストリエ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ライブドアニュース",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5LbGdjRWFCZmJVOU0zMWU0NVhKclZUaWMxTnFmRFNLenhJWno2eFNMbVZsOUNfVHFoanMtQWJwN0hNNVV1VWluSmVidUx1eFc5TDV5b1BrZ2dPd3hjeXJz?oc=5",
+     "via": "Googleニュース「アニメ」",
+     "syndicated": true
+    }
+   ]
+  },
+  {
    "title": "新海誠監督の新作アニメ『窓』の制作発表会見が公開。「これまでの新海作品の中でもっとも壮大なストーリーになる」とコメント。また、自身と近い年齢であるヒロインの父は甘やかしがちだとして、「ひどいめにあう」と予告",
    "summary": "また、自分と近い年齢であるヒロインの父はどうしても甘やかしがちだとして、「ひどいめにあう」と予告。2027年に公開予定",
    "link": "https://news.denfaminicogamer.jp/news/2612172n",
@@ -11424,35 +11638,6 @@
    ]
   },
   {
-   "title": "「治癒魔法の間違った使い方」第2期は来年7月、ローズ役は田中敦子から井上喜久子へ(コミックナタリー)",
-   "summary": "TVアニメ「治癒魔法の間違った使い方 Season2」が、2027年7月に放送決定。同作のティザービジュアルとティザーPVが公開された。また第1期で田中敦子が演じていたローズ役は、井上喜久子が引き継ぐ",
-   "link": "https://news.yahoo.co.jp/articles/395ca5a9f76cc69dbc518f1b2bcccc490c38238b?source=rss",
-   "pubDate": "2026-12-17T11:00:15.000Z",
-   "firstSeen": "2026-12-17T11:17:54.795Z",
-   "image": null,
-   "source": "コミックナタリー（Yahoo!ニュース エンタメ）",
-   "sourceId": "yahoo-ent",
-   "syndicated": true,
-   "kind": "general",
-   "lang": "ja",
-   "score": 15,
-   "categories": [
-    "new",
-    "broadcast",
-    "visual"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "コミックナタリー（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/395ca5a9f76cc69dbc518f1b2bcccc490c38238b?source=rss",
-     "syndicated": true
-    }
-   ]
-  },
-  {
    "title": "『劇場版ハイキュー!! VS 小さな巨人』、『ゴミ捨て場の決戦』のその先へ――。春高 準々決勝！烏野 vs 鴎台、激突の瞬間を描くティザービジュアルが解禁！",
    "summary": "集英社「週刊少年ジャンプ」に2012年2月から8年半に渡って連載され、コミックスの累計発行部数...",
    "link": "https://www.lisani.jp/0000324577/",
@@ -11578,6 +11763,42 @@
      "name": "4Gamer.net",
      "sourceId": "4gamer",
      "link": "https://www.4gamer.net/games/991/G999103/20261217017/"
+    }
+   ]
+  },
+  {
+   "title": "「治癒魔法の間違った使い方」第2期は来年7月、ローズ役は田中敦子から井上喜久子へ（コメントあり / 動画あり）",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9WZG9BSUs1STd0ajZaNFdtWVZleDVZbVdiS3JMbjFWS0FlcU43ZWE2M0hzaWFpSFBnQUF2V0JRd2JqUkNSbmRHZUVHcnc?oc=5",
+   "pubDate": "2026-12-17T11:00:00.000Z",
+   "firstSeen": "2026-12-17T11:17:54.795Z",
+   "image": null,
+   "source": "コミックナタリー",
+   "sourceId": "natalie-comic",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 19,
+   "categories": [
+    "new",
+    "broadcast",
+    "visual"
+   ],
+   "works": [
+    "治癒魔法の間違った使い方"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "コミックナタリー",
+     "sourceId": "natalie-comic",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9WZG9BSUs1STd0ajZaNFdtWVZleDVZbVdiS3JMbjFWS0FlcU43ZWE2M0hzaWFpSFBnQUF2V0JRd2JqUkNSbmRHZUVHcnc?oc=5"
+    },
+    {
+     "name": "コミックナタリー（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/395ca5a9f76cc69dbc518f1b2bcccc490c38238b?source=rss",
+     "syndicated": true
     }
    ]
   },
@@ -12689,6 +12910,13 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtNmtqQmFyUzVVd3h3UVIyM1BPaHhMbmhETHQxSmlfTFBiTGl1WXluZTF1RldEd0tVQmt6YUh6RW5mbGU1c05OcWM0YWI4UTB5ZDk4c0gwajVIQW1VUmhLNWhDUzFOSWw5LXZOMFFNUE5RYV9jd1lwN0lfQmpUcm8?oc=5",
      "via": "Googleニュース「アニメ」",
      "syndicated": true
+    },
+    {
+     "name": "Infoseek",
+     "sourceId": "gnews-movie",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vQWZrbENpSy16Uzl3WG5jOEJfTUs2alpGaWhDQnFRc0lIR2R6RE1ZMTdvNlNEVzQyT1RKckp6UHlrVmxmN1B1amJaZnE4ZlpmZUh2aURRWklfeVFnVzl2UWFxWQ?oc=5",
+     "via": "Googleニュース「劇場版 アニメ」",
+     "syndicated": true
     }
    ]
   },
@@ -13566,9 +13794,9 @@
     },
     {
      "name": "Yahoo!ニュース",
-     "sourceId": "gnews-tvanime",
+     "sourceId": "gnews-anime",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0OW5sLVJTdFZSRVlaUVFVQkRFLUlsVV9KdllCMG54bUpRaHZmdmRZNmlCT093ZTBpNExnRkdYWHU1MjNPT2VsMklNM1J0cDhyN3k5UG90UmZOclVOWTZZT2dwVHhMa2dmMWpsMk4tT0hrX3RTWGVaT2N0aVFVTUk?oc=5",
-     "via": "Googleニュース「TVアニメ 放送」",
+     "via": "Googleニュース「アニメ」",
      "syndicated": true
     }
    ]
@@ -13660,6 +13888,12 @@
      "sourceId": "gnews-anime",
      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ENXhpbEJ1UGl5clNfOVNkUzFRTWZBMkF2bUFfdkh2T3h3YjdnZUw0YkFIQU1kYXJUdTNpMGt3enExLWRYeXkxRGlBdkhhMm8?oc=5",
      "via": "Googleニュース「アニメ」"
+    },
+    {
+     "name": "マイナビニュース",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0YzNZSmN6Vmp3OUV6SGs5ZGZiLUpFYWpZZGhDeGJBaktOZHVvQU9KdmlVaFF0bW1TRndPUmkyOVJoSzVZUy1NazB1ME9nU3EzdUpwNGxvSE1kdVZs?oc=5",
+     "via": "Googleニュース「アニメ」"
     }
    ]
   },
@@ -13724,6 +13958,13 @@
      "sourceId": "yahoo-ent",
      "link": "https://news.yahoo.co.jp/articles/24025be88d363896e80a449911bda5f265ec54e3?source=rss",
      "syndicated": true
+    },
+    {
+     "name": "コミックナタリー（Yahoo!ニュース）",
+     "sourceId": "gnews-tvanime",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE85b0FWQzR1SC14U254b1NlbUgzRmo1Z3c4Q3JLc204aFc1UVo0M0hjQVk1OS1CMUhMbmhjU3hSSm14Sy0yMHdRRmtZSVlZS0UtR2tyUFpLTXJ3LW9UbmdldmdjeEZxWHNnQkhmM05aLVhnVlpYZk1xQWFvTzdCSE0?oc=5",
+     "via": "Googleニュース「TVアニメ 放送」",
+     "syndicated": true
     }
    ]
   },
@@ -13774,6 +14015,13 @@
      "name": "Billboard JAPAN（Yahoo!ニュース エンタメ）",
      "sourceId": "yahoo-ent",
      "link": "https://news.yahoo.co.jp/articles/72030cc963971a99770b86965fa0e1d04e76a0c5?source=rss",
+     "syndicated": true
+    },
+    {
+     "name": "Yahoo!ニュース",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14U0g5ejc5WU5SbGh0eDlZbHFULTFEUFFnY19XZUdXU0h0cmlfY2o5RFBYNFhma2ZNQ0JqRkJVM3lrT0NQRkg1OGNicXcxSW1jQm1xS1g3OUxnNjJhUTlGUVVXcFBaU0VuTThacGJWQzdzNlpaQUdUTEpzNDBsY1E?oc=5",
+     "via": "Googleニュース「アニメ」",
      "syndicated": true
     }
    ]
@@ -14562,6 +14810,13 @@
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBscThtYUNyWFVMUnFyQzJTcUFqVmV0d0RCdEdUV0JjTENBbEtZRUlTVVc2eGNDaWVzb3M5TDRJN3lyaEtuWW03eUNTdjBta2xDOUpENjJGM3NQbWxfcExEdHo1aGE?oc=5",
      "via": "Googleニュース「声優」",
      "syndicated": true
+    },
+    {
+     "name": "アニメ！アニメ！（Yahoo!ニュース）",
+     "sourceId": "gnews-seiyu",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WQmZuRXFyaXFWZi03bFVFaTBhUXdnSTFSMy02cGFwYVkzWUNTd180MFl2Z1dRMXZmaDFPVGVKQnBwa1o5OTdwLXdlR1R5dGd3QnA4a0pWNDdUTkY0aGtBT3VUWF8xQVdIWUF6a1Yybjk3eldDQ1QwNGhyMWQ0SXM?oc=5",
+     "via": "Googleニュース「声優」",
+     "syndicated": true
     }
    ]
   },
@@ -15342,7 +15597,7 @@
    ]
   },
   {
-   "title": "アニメ『デザート キャッチ！ティニピン』第25話のあらすじ公開！ マジックシュガーボールに会えなくなってしまうことを悲しく思うプクピンは…",
+   "title": "アニメ『デザート キャッチ！ティニピン』第25話のあらすじ公開！ マジックシュガーボールに会えなくなってしまうことを悲しく思うプクピンは… - eeo Media（イーオメディア）",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9zLWJtZ0owZUhiWkhYOE9FcUNJNEVxaVladnZuVU5jRkpPVXg5MVY3SUVCX0k4N1gwNVFCY0k2cDMwU2FNYnJ3NUNEdmlQRFRMU3hxMA?oc=5",
    "pubDate": "2026-12-17T07:53:53.000Z",
@@ -15737,37 +15992,6 @@
    ]
   },
   {
-   "title": "『アベンジャーズ／ドゥームズデイ』ジャパンプレミア開催、森川智之・溝端淳平ら日本版声優が登壇し山田裕貴＆千鳥・ノブも登場",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5UdDZvRDhZSVN2V1ZSVXpnNDg1YUtEMXFPWVJ5VDh2NGI5ajJKLXBUa2w3MkRUakhKU2NZWlNadVpIWHJLdlh2cEpiZ0tyRTQwcU9yT3NsRlVrY2RvTVBwSFdBbldNYlk1bEx2ZkVB?oc=5",
-   "pubDate": "2026-12-17T07:17:27.000Z",
-   "firstSeen": "2026-12-17T08:18:03.085Z",
-   "image": null,
-   "source": "au Webポータル",
-   "sourceId": "gnews-seiyu",
-   "syndicated": true,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 12,
-   "categories": [
-    "cast",
-    "movie"
-   ],
-   "works": [
-    "アベンジャーズ/ドゥームズデイ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "au Webポータル",
-     "sourceId": "gnews-seiyu",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5UdDZvRDhZSVN2V1ZSVXpnNDg1YUtEMXFPWVJ5VDh2NGI5ajJKLXBUa2w3MkRUakhKU2NZWlNadVpIWHJLdlh2cEpiZ0tyRTQwcU9yT3NsRlVrY2RvTVBwSFdBbldNYlk1bEx2ZkVB?oc=5",
-     "via": "Googleニュース「声優」",
-     "syndicated": true
-    }
-   ]
-  },
-  {
    "title": "高橋文哉、映画『ブルーロック』で“エル メン賞”を受賞 飛躍の2026年は役に恵まれ「成長させていただいた1年」(WEBザテレビジョン)",
    "summary": "俳優の高橋文哉が12月16日、都内で行われた「ELLE CINEMA AWARDS 2026」に登壇した。【写真】「エル ベストアクトレス賞」を受賞した岡本多緒■映画『ブルーロック』は「かけがえのない",
    "link": "https://news.yahoo.co.jp/articles/2eb7fea66f25fae618513516d1e7de83f95f8d7f?source=rss",
@@ -15826,6 +16050,43 @@
      "name": "WEBザテレビジョン（Yahoo!ニュース エンタメ）",
      "sourceId": "yahoo-ent",
      "link": "https://news.yahoo.co.jp/articles/dbac0520daa4f783b2f6d9381b5186a36b8d6015?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "『アベンジャーズ／ドゥームズデイ』ジャパンプレミア開催、森川智之・溝端淳平ら日本版声優が登壇し山田裕貴＆千鳥・ノブも登場",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pajVGVVZ3eTdMU2lUeVNuY0ZqbkdocVFHUlJZT0F1eEtMNmk3YzFram1xVDQ1VVlpZzExbHlSMFQ0OTd2ai1USzJMTWpwWnAydmxsR012aGZnYW5B?oc=5",
+   "pubDate": "2026-12-17T07:13:51.000Z",
+   "firstSeen": "2026-12-17T08:18:03.085Z",
+   "image": null,
+   "source": "SASARU movie",
+   "sourceId": "gnews-seiyu",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 12,
+   "categories": [
+    "cast",
+    "movie"
+   ],
+   "works": [
+    "アベンジャーズ/ドゥームズデイ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "SASARU movie",
+     "sourceId": "gnews-seiyu",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pajVGVVZ3eTdMU2lUeVNuY0ZqbkdocVFHUlJZT0F1eEtMNmk3YzFram1xVDQ1VVlpZzExbHlSMFQ0OTd2ai1USzJMTWpwWnAydmxsR012aGZnYW5B?oc=5",
+     "via": "Googleニュース「声優」"
+    },
+    {
+     "name": "au Webポータル",
+     "sourceId": "gnews-seiyu",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5UdDZvRDhZSVN2V1ZSVXpnNDg1YUtEMXFPWVJ5VDh2NGI5ajJKLXBUa2w3MkRUakhKU2NZWlNadVpIWHJLdlh2cEpiZ0tyRTQwcU9yT3NsRlVrY2RvTVBwSFdBbldNYlk1bEx2ZkVB?oc=5",
+     "via": "Googleニュース「声優」",
      "syndicated": true
     }
    ]
@@ -19997,7 +20258,8 @@
     "ヘタリア World★Stars",
     "ドラゴンボールZ",
     "呪術廻戦",
-    "忘却バッテリー"
+    "忘却バッテリー",
+    "ボボボーボ・ボーボボ"
    ],
    "spoiler": false,
    "sources": [
@@ -51881,9 +52143,9 @@
     },
     {
      "name": "Yahoo!ニュース",
-     "sourceId": "gnews-anime",
+     "sourceId": "gnews-movie",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2bDNiMGVUTlNjMGs5b19wTVg1enlUamEtX1VoeVVIZEhPOGpDT3M5WEJyRFJBNkc5cXNhOWczaGdscFFWY2t4U2JzQlYtdkRLcnkydGVKZ29kNlNIVlhPS2NkQjBucHc4NURybFIwZk83VW56cDhwZVlub2hQS3c?oc=5",
-     "via": "Googleニュース「アニメ」",
+     "via": "Googleニュース「劇場版 アニメ」",
      "syndicated": true
     }
    ]
@@ -196545,246 +196807,6 @@
      "name": "映画ナタリー",
      "sourceId": "natalie-eiga",
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5hdnBfc3FBQ0VWUTZNdHc5RW1sU0lOUldTaDh6NEtRcVRka3dWYUJZYkRVcDc1T3VnUzFrZG1JRDhvV3RyN0JZN3FROA?oc=5"
-    }
-   ]
-  },
-  {
-   "title": "金曜ロードショーで見たい劇場版『名探偵コナン』を投票で募集！全28作から選ばれた上位3作品を放送",
-   "summary": "劇場版『名探偵コナン』30作目記念の金曜ロードショー放送リクエスト企画 劇場版『名探偵コナン』は、2027年4月16日公開の最新作『名探偵コナン ふたりの名探偵（シャーロック）』で30作目を迎えます。その節目を記念して、金曜ロードショーで見…",
-   "link": "https://nijimen.kusuguru.co.jp/topics/674734",
-   "pubDate": "2026-12-02T21:57:56.000Z",
-   "firstSeen": "2026-12-02T22:18:51.402Z",
-   "image": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/12/2dfbb99a164d4c4d8528d2e64b0f8ac8.jpg",
-   "source": "にじめん",
-   "sourceId": "nijimen",
-   "syndicated": false,
-   "kind": "general",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "movie"
-   ],
-   "works": [
-    "名探偵コナン"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "にじめん",
-     "sourceId": "nijimen",
-     "link": "https://nijimen.kusuguru.co.jp/topics/674734"
-    }
-   ]
-  },
-  {
-   "title": "『シンデレラ』デザインのTHREEPPY新シリーズ全64種が12月7日より順次発売！ブルー×ネイビーのきらめく日用品",
-   "summary": "THREEPPY「シンデレラ」デザインシリーズの特徴 シリーズのテーマは「シンデレラデザイングッズと一緒に、魔法にかかったようなときめく毎日を。」。物語の幻想的な世界観をイメージした上品なブルーと、深みのあるネイビーを基調にしたデザインでま…",
-   "link": "https://nijimen.kusuguru.co.jp/topics/674727",
-   "pubDate": "2026-12-02T21:39:20.000Z",
-   "firstSeen": "2026-12-02T22:18:51.402Z",
-   "image": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/12/73aca705249244b69b75d04d373cf810.jpg",
-   "source": "にじめん",
-   "sourceId": "nijimen",
-   "syndicated": false,
-   "kind": "general",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "new",
-    "goods"
-   ],
-   "works": [
-    "シンデレラ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "にじめん",
-     "sourceId": "nijimen",
-     "link": "https://nijimen.kusuguru.co.jp/topics/674727"
-    }
-   ]
-  },
-  {
-   "title": "『ぽこ あ ポケモン』のゲーム音楽が『Nintendo Music』に追加！スローライフ気分を音楽で味わおう",
-   "summary": "『ぽこ あ ポケモン』のゲーム音楽が『Nintendo Music』に追加 『ぽこ あ ポケモン』で過ごしたのんびりとしたスローライフの雰囲気を、今度は音楽で楽しめるようになりました。 ゲームを遊んだ時間を思い出しながら、音楽でもスローライ…",
-   "link": "https://nijimen.kusuguru.co.jp/topics/674723",
-   "pubDate": "2026-12-02T21:25:46.000Z",
-   "firstSeen": "2026-12-02T22:18:51.402Z",
-   "image": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/12/9d6971e67df64029adcc926949ae5fe0.webp",
-   "source": "にじめん",
-   "sourceId": "nijimen",
-   "syndicated": false,
-   "kind": "general",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "game"
-   ],
-   "works": [
-    "ぽこ あ ポケモン",
-    "Nintendo Music"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "にじめん",
-     "sourceId": "nijimen",
-     "link": "https://nijimen.kusuguru.co.jp/topics/674723"
-    }
-   ]
-  },
-  {
-   "title": "劇場版『名探偵コナン』30周年記念企画 『金曜ロードショー』で放送してほしい過去作募集(リアルサウンド)",
-   "summary": "劇場版『名探偵コナン』シリーズ第30弾の公開を記念して、『金曜ロードショー』（日本テレビ系）で放送してほしい過去作を募集するリクエスト企画がスタートする。【写真】伝説の『時計仕掛けの摩天楼』ポスター",
-   "link": "https://news.yahoo.co.jp/articles/2b28b2226537d8719bd791f28af358f13feff0f9?source=rss",
-   "pubDate": "2026-12-02T21:02:12.000Z",
-   "firstSeen": "2026-12-02T21:17:58.006Z",
-   "image": null,
-   "source": "リアルサウンド（Yahoo!ニュース エンタメ）",
-   "sourceId": "yahoo-ent",
-   "syndicated": true,
-   "kind": "general",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "movie"
-   ],
-   "works": [
-    "名探偵コナン",
-    "金曜ロードショー"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "リアルサウンド（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/2b28b2226537d8719bd791f28af358f13feff0f9?source=rss",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "長野県にゆかり｢ちびまる子ちゃん｣と｢ウマ娘｣声優､AI時代に危機感 「声は努力の結晶」",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBab3hkV2xuY2FnVDJaUnFiazFfUHlFaEY0OUQtUnNPZi1Xc1VaQVVWVmF0eldZd3BVVTJEbS1tU0xBNmUxMXlrUll0NTluMGl2NlZFTmlfSmpvV1BrbVkyaUNmLUZXWWNTSTdadF85UVM?oc=5",
-   "pubDate": "2026-12-02T21:01:00.000Z",
-   "firstSeen": "2026-12-02T21:17:58.006Z",
-   "image": null,
-   "source": "信濃毎日新聞デジタル",
-   "sourceId": "gnews-seiyu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "cast"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "信濃毎日新聞デジタル",
-     "sourceId": "gnews-seiyu",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBab3hkV2xuY2FnVDJaUnFiazFfUHlFaEY0OUQtUnNPZi1Xc1VaQVVWVmF0eldZd3BVVTJEbS1tU0xBNmUxMXlrUll0NTluMGl2NlZFTmlfSmpvV1BrbVkyaUNmLUZXWWNTSTdadF85UVM?oc=5",
-     "via": "Googleニュース「声優」"
-    }
-   ]
-  },
-  {
-   "title": "ゲンジブ杢代和人が新ドラマ「この世は戦う価値がある」に出演、無気力な若手社員役(音楽ナタリー)",
-   "summary": "杢代和人（原因は自分にある。）が、1月7日よりフジテレビ系で放送される新ドラマ「この世は戦う価値がある」に出演する。【写真】「第68回 輝く！日本レコード大賞」の表彰式に登壇した原因は自分にある。杢代",
-   "link": "https://news.yahoo.co.jp/articles/51ff6696791e50aee3686d062e10d374c5096ee1?source=rss",
-   "pubDate": "2026-12-02T21:00:49.000Z",
-   "firstSeen": "2026-12-02T21:17:58.006Z",
-   "image": null,
-   "source": "音楽ナタリー（Yahoo!ニュース エンタメ）",
-   "sourceId": "yahoo-ent",
-   "syndicated": true,
-   "kind": "general",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "cast"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "音楽ナタリー（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/51ff6696791e50aee3686d062e10d374c5096ee1?source=rss",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "「名探偵コナン」あなたが見たい“劇場版コナン”は？ 金曜ロードショーでリクエスト募集開始♪ 投票上位3作品が2027年春放送へ",
-   "summary": "",
-   "link": "https://animeanime.jp/article/2026/12/03/105303.html",
-   "pubDate": "2026-12-02T21:00:03.000Z",
-   "firstSeen": "2026-12-02T21:17:58.006Z",
-   "image": null,
-   "source": "アニメ！アニメ！",
-   "sourceId": "animeanime",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "movie"
-   ],
-   "works": [
-    "名探偵コナン"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "アニメ！アニメ！",
-     "sourceId": "animeanime",
-     "link": "https://animeanime.jp/article/2026/12/03/105303.html"
-    },
-    {
-     "name": "アニメ！アニメ！（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/7b4f660eacaf54643c6163376b7ce407ec3e163d?source=rss",
-     "syndicated": true
-    },
-    {
-     "name": "Yahoo!ニュース",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pN3Rwa09CblZOc3M4RWlWUnk3NUc3dXVuejVEUnVVSGR3ZU9lWFpxdlRQb1BsTDU3UjhiQXpraGZoYWNjeU5paDNHVXdpeGlCNk9ld190dkVZaEhDS05XazZzMW90X0p6bGg4S1dDMGQzZ1NJVWtkMm9iQWd6WGs?oc=5",
-     "via": "Googleニュース「アニメ」",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "金曜ロードショーで『名探偵コナン』投票企画がスタート！上位3作品を来春放送(シネマトゥデイ)",
-   "summary": "日本テレビ系の映画枠「金曜ロードショー」にて、劇場版『名探偵コナン』第30弾『名探偵コナン ふたりの名探偵（シャーロック）』（2027年4月16日公開）の公開を記念した視聴者リクエスト企画がスタートし",
-   "link": "https://news.yahoo.co.jp/articles/fb5fd5afc0e44b2e9eddf888a8c49f2ba01ff159?source=rss",
-   "pubDate": "2026-12-02T21:00:02.000Z",
-   "firstSeen": "2026-12-02T21:17:58.006Z",
-   "image": null,
-   "source": "シネマトゥデイ（Yahoo!ニュース エンタメ）",
-   "sourceId": "yahoo-ent",
-   "syndicated": true,
-   "kind": "general",
-   "lang": "ja",
-   "score": 6,
-   "categories": [
-    "movie"
-   ],
-   "works": [
-    "名探偵コナン"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "シネマトゥデイ（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/fb5fd5afc0e44b2e9eddf888a8c49f2ba01ff159?source=rss",
-     "syndicated": true
     }
    ]
   }
