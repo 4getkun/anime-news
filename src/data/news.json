@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T21:16:55.580Z",
+ "generatedAt": "2026-12-17T21:18:50.279Z",
  "count": 6000,
  "dedupe": {
   "exact": 5816,
@@ -10346,8 +10346,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 800,
-   "accepted": 800
+   "archived": 799,
+   "accepted": 799
   },
   {
    "id": "lisani",
@@ -10401,8 +10401,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 4948,
-   "accepted": 4702
+   "archived": 4949,
+   "accepted": 4703
   },
   {
    "id": "gnews-tvanime",
@@ -10511,7 +10511,7 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 30078,
+   "archived": 30081,
    "accepted": 3447
   },
   {
@@ -19433,10 +19433,10 @@
    "pubDate": "2026-12-17T04:51:00.000Z",
    "firstSeen": "2026-12-17T05:17:56.656Z",
    "image": null,
-   "source": "コミックナタリー",
-   "sourceId": "natalie-comic",
+   "source": "ナタリー",
+   "sourceId": "gnews-anime",
    "syndicated": false,
-   "kind": "specialist",
+   "kind": "aggregator",
    "lang": "ja",
    "score": 20,
    "categories": [
@@ -19447,9 +19447,10 @@
    "spoiler": false,
    "sources": [
     {
-     "name": "コミックナタリー",
-     "sourceId": "natalie-comic",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBibzY5bmJGWURkNzRIZ0JMY2ZhLWpMZzVrMU1SaDZWNjFxdi1ZRFpYQmYxZzdTclRYZkU1SGtVOWhEbTFXcGVkTHptZnY?oc=5"
+     "name": "ナタリー",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBibzY5bmJGWURkNzRIZ0JMY2ZhLWpMZzVrMU1SaDZWNjFxdi1ZRFpYQmYxZzdTclRYZkU1SGtVOWhEbTFXcGVkTHptZnY?oc=5",
+     "via": "Googleニュース「アニメ」"
     },
     {
      "name": "コミックナタリー（Yahoo!ニュース）",
