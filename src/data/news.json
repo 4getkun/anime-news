@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-18T16:19:48.534Z",
+ "generatedAt": "2026-12-18T17:18:52.961Z",
  "count": 6000,
  "dedupe": {
-  "exact": 5815,
-  "syndicated": 655,
+  "exact": 5823,
+  "syndicated": 657,
   "similar": 842,
-  "syndicatedTotal": 6915,
-  "syndicatedLeft": 1185
+  "syndicatedTotal": 6919,
+  "syndicatedLeft": 1183
  },
  "calendar": [
   {
@@ -252,20 +252,6 @@
    "categories": [
     "trouble"
    ],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
-   "date": "2026-12-04",
-   "precision": "day",
-   "verb": "broadcast",
-   "label": "放送",
-   "work": "とある暗部の少女共棲",
-   "title": "秋アニメ『とある暗部の少女共棲』第9話、立ちはだかる“敵対アイテム”どう挑む？「救出」【先行カット】(オタク総研)",
-   "link": "https://news.yahoo.co.jp/articles/75e9beb64fdbfb76ec163671c6635f0320e2b8cd?source=rss",
-   "source": "オタク総研（Yahoo!ニュース エンタメ）",
-   "sources": 2,
-   "categories": [],
    "platforms": [],
    "spoiler": false
   },
@@ -9270,6 +9256,22 @@
    "precision": "month",
    "verb": "broadcast",
    "label": "放送",
+   "work": "桃源暗鬼",
+   "title": "TVアニメ『桃源暗鬼』～日光・華厳の滝編～クライマックスビジュアルを公開！第二クールは2027年4月放送開始！",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9kb2U2djhsZDdqWldRcWxYTmJCd054Q2p3bncwaU5wTWxMbWRuNWN5Y2tOV0RPbzZTZXlpbFIwMXlQV0lZOGlkTVFOZEtvU3dLaFI4N3FuZw?oc=5",
+   "source": "PONY CANYON NEWS",
+   "sources": 6,
+   "categories": [
+    "broadcast"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2027-04",
+   "precision": "month",
+   "verb": "broadcast",
+   "label": "放送",
    "work": "放課後帰宅びより",
    "title": "TVアニメ『放課後帰宅びより』2027年4月放送決定！小原好美＆榎木淳弥がメインキャストに | アニメニュース | アニメフリークス",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5oYTdmajRkVzdwVUFFLW9zMFZjdFNwY2NVMlZ4M0xGUzdvN3NhM29vdEVyLWpWemc2MU9XWm1IWDNIZ3c2MzVjTFNDZGVnVGM3MGk5MA?oc=5",
@@ -9396,22 +9398,6 @@
    "sources": 5,
    "categories": [
     "new",
-    "broadcast"
-   ],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
-   "date": "2027-04",
-   "precision": "month",
-   "verb": "broadcast",
-   "label": "放送",
-   "work": "桃源暗鬼",
-   "title": "TVアニメ『桃源暗鬼』～日光・華厳の滝編～クライマックスビジュアルを公開！第二クールは2027年4月放送開始！",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9kb2U2djhsZDdqWldRcWxYTmJCd054Q2p3bncwaU5wTWxMbWRuNWN5Y2tOV0RPbzZTZXlpbFIwMXlQV0lZOGlkTVFOZEtvU3dLaFI4N3FuZw?oc=5",
-   "source": "PONY CANYON NEWS",
-   "sources": 4,
-   "categories": [
     "broadcast"
    ],
    "platforms": [],
@@ -10544,8 +10530,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 791,
-   "accepted": 791
+   "archived": 792,
+   "accepted": 792
   },
   {
    "id": "lisani",
@@ -10563,9 +10549,9 @@
    "name": "声優グランプリ",
    "kind": "specialist",
    "lang": "ja",
-   "ok": false,
-   "error": "Request timed out after 30000ms",
-   "fetched": 0,
+   "ok": true,
+   "error": null,
+   "fetched": 10,
    "archived": 49,
    "accepted": 48
   },
@@ -10574,9 +10560,9 @@
    "name": "アニメーションビジネス・ジャーナル",
    "kind": "specialist",
    "lang": "ja",
-   "ok": false,
-   "error": "Request timed out after 30000ms",
-   "fetched": 0,
+   "ok": true,
+   "error": null,
+   "fetched": 10,
    "archived": 6,
    "accepted": 6
   },
@@ -10599,8 +10585,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 4889,
-   "accepted": 4648
+   "archived": 4893,
+   "accepted": 4652
   },
   {
    "id": "gnews-tvanime",
@@ -10610,8 +10596,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1795,
-   "accepted": 1727
+   "archived": 1798,
+   "accepted": 1730
   },
   {
    "id": "gnews-movie",
@@ -10621,8 +10607,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1270,
-   "accepted": 1175
+   "archived": 1271,
+   "accepted": 1176
   },
   {
    "id": "gnews-seiyu",
@@ -10632,8 +10618,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 2839,
-   "accepted": 2565
+   "archived": 2841,
+   "accepted": 2567
   },
   {
    "id": "natalie-eiga",
@@ -10643,7 +10629,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1007,
+   "archived": 1009,
    "accepted": 152
   },
   {
@@ -10676,7 +10662,7 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1236,
+   "archived": 1235,
    "accepted": 278
   },
   {
@@ -10687,7 +10673,7 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1257,
+   "archived": 1258,
    "accepted": 86
   },
   {
@@ -10709,7 +10695,7 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 30104,
+   "archived": 30106,
    "accepted": 3443
   },
   {
@@ -10720,7 +10706,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 29315,
+   "archived": 29326,
    "accepted": 555
   },
   {
@@ -10731,8 +10717,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 654,
-   "accepted": 654
+   "archived": 652,
+   "accepted": 652
   },
   {
    "id": "mal",
@@ -10742,8 +10728,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 145,
-   "accepted": 145
+   "archived": 146,
+   "accepted": 146
   },
   {
    "id": "cbr-anime",
@@ -10758,6 +10744,56 @@
   }
  ],
  "items": [
+  {
+   "title": "Sailor Moon Brings Back Its Iconic Holy Grail With Gorgeous $90 Release",
+   "summary": "Hong Kong pays tribute to Sailor Moon's most powerful transformation tool by turning it into a lovely decorative piece fit for any true Sail…",
+   "link": "https://www.cbr.com/sailor-moon-holy-grail-perfume-return/",
+   "pubDate": "2026-12-18T17:00:12.000Z",
+   "firstSeen": "2026-12-18T17:18:01.694Z",
+   "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2024/11/sailor-moon-uses-the-holy-grail-to-increase-her-attack-power-in-sailor-moon-crystal.jpg",
+   "source": "CBR Anime News",
+   "sourceId": "cbr-anime",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "CBR Anime News",
+     "sourceId": "cbr-anime",
+     "link": "https://www.cbr.com/sailor-moon-holy-grail-perfume-return/"
+    }
+   ]
+  },
+  {
+   "title": "Winter 2027 Preview",
+   "summary": "In this thread, you'll find a comprehensive list of Winter 2027 titles with an accompanying promotional video, commercial, teaser, or traile…",
+   "link": "https://myanimelist.net/news/75067521?_location=rss",
+   "pubDate": "2026-12-18T16:24:09.000Z",
+   "firstSeen": "2026-12-18T17:18:01.694Z",
+   "image": null,
+   "source": "MyAnimeList News",
+   "sourceId": "mal",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [
+    "visual"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "MyAnimeList News",
+     "sourceId": "mal",
+     "link": "https://myanimelist.net/news/75067521?_location=rss"
+    }
+   ]
+  },
   {
    "title": "【12/19限定】『ぼっち・ざ・ろっく！』『火の鳥』『頭文字D』がKindleで50%ポイント還元セール中",
    "summary": "『ダンジョン飯』『ロード・エルメロイII世の事件簿』『サンダー3』『ひゃくえむ。』『対ありでした。』『シドニアの騎士』『忍者と極道』『リコリス・リコイル』など",
@@ -11047,6 +11083,18 @@
      "via": "Googleニュース「TVアニメ 放送」"
     },
     {
+     "name": "千葉テレビ放送株式会社",
+     "sourceId": "gnews-tvanime",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Kc2NqNFVfSFhNN2dyNU9QLW1MMFltVG9EMUpHRDctT2ljbmlZZDZHdkhJeXVhSE80UGlENjJZNGpwYnRYc3VrNWtuVUJDT25ULUlsM2pnQUtYN0dfNi1B?oc=5",
+     "via": "Googleニュース「TVアニメ 放送」"
+    },
+    {
+     "name": "Excite エキサイト",
+     "sourceId": "gnews-tvanime",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tQmwxandCOEJYcXkxRVFIQkp2OGg5NUlYOUFFazBWaGloM1NudkE4ZmFwck9fZEtrZlhHLTFsUDB5UV9nY0ZQQlRpZ0dlSTRDWjlDc1l4Z012QjNIcFYwZzVBUDJ4eXpPbDRqMA?oc=5",
+     "via": "Googleニュース「TVアニメ 放送」"
+    },
+    {
      "name": "オリコン（Yahoo!ニュース エンタメ）",
      "sourceId": "yahoo-ent",
      "link": "https://news.yahoo.co.jp/articles/14a044116b5725ad9d89d9799dfc67f3467388d0?source=rss",
@@ -11061,30 +11109,37 @@
    "pubDate": "2026-12-18T15:00:00.000Z",
    "firstSeen": "2026-12-18T15:18:19.037Z",
    "image": null,
-   "source": "ナタリー",
-   "sourceId": "gnews-tvanime",
+   "source": "コミックナタリー",
+   "sourceId": "natalie-comic",
    "syndicated": false,
-   "kind": "aggregator",
+   "kind": "specialist",
    "lang": "ja",
    "score": 21,
    "categories": [
     "visual"
    ],
    "works": [
-    "桃源暗鬼"
+    "桃源暗鬼",
+    "『桃源暗鬼』~日光・華厳の滝編~"
    ],
    "spoiler": false,
    "sources": [
     {
-     "name": "ナタリー",
-     "sourceId": "gnews-tvanime",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5sTmhmYVJKcUM5TjF6RHlxa3drUENIaUluY2daSi1laFAxWFBlNWJoZ0h0bm5HXzhvZnBjQ1hoQXNQbXlKeEhPdlYtei0?oc=5",
-     "via": "Googleニュース「TVアニメ 放送」"
+     "name": "コミックナタリー",
+     "sourceId": "natalie-comic",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5sTmhmYVJKcUM5TjF6RHlxa3drUENIaUluY2daSi1laFAxWFBlNWJoZ0h0bm5HXzhvZnBjQ1hoQXNQbXlKeEhPdlYtei0?oc=5"
     },
     {
      "name": "コミックナタリー（Yahoo!ニュース エンタメ）",
      "sourceId": "yahoo-ent",
      "link": "https://news.yahoo.co.jp/articles/2d36908582c515b065aaff3b5b9e65660154eecd?source=rss",
+     "syndicated": true
+    },
+    {
+     "name": "コミックナタリー（Yahoo!ニュース）",
+     "sourceId": "gnews-tvanime",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzWUhxOXhjTXdSU0Y0OTBPVm1qWnV6OFRQX3pXSnBrak10dWE2WGh0N2pGYjlfSWdSWjZ2cmZuT0JHT3BYb0wwbUhHa3EtRGtCb0czNG04UE5iUGJXNEx0eTYzVzlYMjRRZzV3Z3RoYnhCQnFPNVF5eDBUQ21sRDA?oc=5",
+     "via": "Googleニュース「TVアニメ 放送」",
      "syndicated": true
     }
    ]
@@ -11400,7 +11455,7 @@
    "firstSeen": "2026-12-18T15:18:19.037Z",
    "image": null,
    "source": "ナタリー",
-   "sourceId": "gnews-tvanime",
+   "sourceId": "gnews-anime",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -11417,9 +11472,9 @@
    "sources": [
     {
      "name": "ナタリー",
-     "sourceId": "gnews-tvanime",
+     "sourceId": "gnews-anime",
      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE94VF9ObEJzTFBfQmxGWGRza0ZBTlRISGNJQUhrUnQ1S3VDMFhUV3o5MWpWdGpoTmMwV2VEVFB2NGpTdEJ2Z0g2dUdOOTI?oc=5",
-     "via": "Googleニュース「TVアニメ 放送」"
+     "via": "Googleニュース「アニメ」"
     },
     {
      "name": "CINEMA Life! シネマライフ",
@@ -12826,6 +12881,33 @@
      "sourceId": "yahoo-ent",
      "link": "https://news.yahoo.co.jp/articles/6771109ca354152b5f27eb31fa2c075272f29fa0?source=rss",
      "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "声優と夜あそび 金【関智一×戸谷菊之介】#26",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1obDY2WGxsZHdYNVZvWDBWMEdOYVJwREdUSVQxOFhOQzRhN0l6dDhIeTFFdUprcm5LVFh1NzcyUzVHcWp0U29DYndiaklfLUx0NEM3U2dIcW1wajFmR3paMm1ucWdlblRP?oc=5",
+   "pubDate": "2026-12-18T10:54:18.000Z",
+   "firstSeen": "2026-12-18T17:18:01.694Z",
+   "image": null,
+   "source": "ABEMA",
+   "sourceId": "gnews-seiyu",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "cast"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ABEMA",
+     "sourceId": "gnews-seiyu",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1obDY2WGxsZHdYNVZvWDBWMEdOYVJwREdUSVQxOFhOQzRhN0l6dDhIeTFFdUprcm5LVFh1NzcyUzVHcWp0U29DYndiaklfLUx0NEM3U2dIcW1wajFmR3paMm1ucWdlblRP?oc=5",
+     "via": "Googleニュース「声優」"
     }
    ]
   },
@@ -17273,6 +17355,13 @@
      "name": "PR TIMES",
      "sourceId": "prtimes",
      "link": "https://prtimes.jp/main/html/rd/p/000000080.000096921.html"
+    },
+    {
+     "name": "ニコニコニュース",
+     "sourceId": "gnews-tvanime",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50ZFM1dkhoY0xjcEVaM0hRRnR1MDRsVUNzM2UtNnpzQWJoSEttSzl0R3hYSWhjVDdtSThUdEtWRi0xSjVaMWFzQlR3Q2JnTWNTZk9yUmNVU2JNaDVEZUNfOHdnM05LbW94?oc=5",
+     "via": "Googleニュース「TVアニメ 放送」",
+     "syndicated": true
     }
    ]
   },
@@ -20043,7 +20132,7 @@
    ]
   },
   {
-   "title": "最終回直前！TVアニメ『追放された転生重騎士はゲーム知識で無双する』田邊幸輔（ケルト役）＆桜木つぐみ（メアベル役）にインタビュー!!",
+   "title": "最終回直前！TVアニメ『追放された転生重騎士はゲーム知識で無双する』田邊幸輔（ケルト役）＆桜木つぐみ（メアベル役）にインタビュー!! - eeo Media（イーオメディア）",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWMzRzQk95OHNtV1doVVhScVdFcEVpNmZVaExXR0l4TmlteW9LdlhMWGVleHhoeEx0ZW5mTjFQel9JdW4zQ1pBdVl1R2xpbnFmbmU4Vg?oc=5",
    "pubDate": "2026-12-18T03:08:46.000Z",
@@ -69301,7 +69390,7 @@
    ]
   },
   {
-   "title": "アニメ「雑用付与術師」追加キャストに竹内良太＆中林新夏、夜蜻蛉のメンバー役（コメントあり）",
+   "title": "アニメ「雑用付与術師」追加キャストに竹内良太＆中林新夏、夜蜻蛉のメンバー役",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oc25uNW5zY2tFRER1Nnp2U2ZUR2UtcUZ5Rm52aGQ4aURUbGU2NWZUU3BJb3FoTnRHbjVvM09sckhlQnFoZU9CcmY1anM?oc=5",
    "pubDate": "2026-12-14T09:00:00.000Z",
@@ -70564,6 +70653,34 @@
      "sourceId": "gnews-tvanime",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sWlRwY3Y2VV8zTi01N2I5WFA5NEJkeV85Nkp4VnlpNF92RlZqRHlEQnU0Q0tTVDFLQWVkZGdsTnJWYmZsTEZzVnl6VENrd0xfUnlKVjdwdlAyQQ?oc=5",
      "via": "Googleニュース「TVアニメ 放送」"
+    }
+   ]
+  },
+  {
+   "title": "「劇場版 薬屋のひとりごと 亡妃の秘宝」公開記念舞台挨拶",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRy1NTEc2RVhRYWVnUWF4bUdyM0xUQnVQekpCUkVhV09XWXVZbnh3OXRUV19jN3R3TkVwemFSZTZyWDdiR1BqV2piX1VQbEFROGpLZ3Q1UE15SEhyWTM3N3BaLTVoSFd6QXF2TG4tdk1aNGVUSlZxcFVoazNOek5WRENjSQ?oc=5",
+   "pubDate": "2026-12-14T08:00:00.000Z",
+   "firstSeen": "2026-12-18T17:18:01.694Z",
+   "image": null,
+   "source": "東宝株式会社",
+   "sourceId": "gnews-movie",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "movie",
+    "stage"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "東宝株式会社",
+     "sourceId": "gnews-movie",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRy1NTEc2RVhRYWVnUWF4bUdyM0xUQnVQekpCUkVhV09XWXVZbnh3OXRUV19jN3R3TkVwemFSZTZyWDdiR1BqV2piX1VQbEFROGpLZ3Q1UE15SEhyWTM3N3BaLTVoSFd6QXF2TG4tdk1aNGVUSlZxcFVoazNOek5WRENjSQ?oc=5",
+     "via": "Googleニュース「劇場版 アニメ」"
     }
    ]
   },
@@ -95897,6 +96014,12 @@
      "name": "Howl.Link",
      "sourceId": "gnews-tvanime",
      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1iWjdXTVFsakN0YnZrOWR5bm5QZ2ZXdmZYaE9YQ1NBaGltZUZsZTdtc29WSVZuSnJuZi1V?oc=5",
+     "via": "Googleニュース「TVアニメ 放送」"
+    },
+    {
+     "name": "Howl.link",
+     "sourceId": "gnews-tvanime",
+     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9LYlFVSHI4dE03ZE13VE1iakMyQ0FFRTZUZHFIMy1MUk40a3lqbVUtOExGSDNQYXFhcHhR?oc=5",
      "via": "Googleニュース「TVアニメ 放送」"
     }
    ]
@@ -196931,129 +197054,6 @@
      "name": "インサイド",
      "sourceId": "inside-games",
      "link": "https://www.inside-games.jp/article/2026/12/04/192044.html"
-    }
-   ]
-  },
-  {
-   "title": "コナンがたたずむのは、あの場所!? 劇場版30周年記念作品『名探偵コナン ふたりの名探偵(シャーロック)』 特報映像公開",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85Ri02eFByRlVzZVBCNlNCajhVZ2poN2lBYjUydFI0VS1FOU96anBGMkRKR1R4Z1U0SEc5M1FfTTNNR3FNVjlxb1cybTZtZHJwMTRjaXF2ajNyT00?oc=5",
-   "pubDate": "2026-12-03T22:29:14.000Z",
-   "firstSeen": "2026-12-03T23:17:58.260Z",
-   "image": null,
-   "source": "otocoto",
-   "sourceId": "gnews-movie",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "visual",
-    "movie"
-   ],
-   "works": [
-    "名探偵コナン ふたりの名探偵(シャーロック)"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "otocoto",
-     "sourceId": "gnews-movie",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85Ri02eFByRlVzZVBCNlNCajhVZ2poN2lBYjUydFI0VS1FOU96anBGMkRKR1R4Z1U0SEc5M1FfTTNNR3FNVjlxb1cybTZtZHJwMTRjaXF2ajNyT00?oc=5",
-     "via": "Googleニュース「劇場版 アニメ」"
-    }
-   ]
-  },
-  {
-   "title": "モンスターを捕まえ、育て、“またがる”新作アニメ調オープンワールドRPG『Wild Wild Eden』マルチプレイの様子を紹介する最新映像が公開",
-   "summary": "さまざまなモンスターが暮らす世界を探索し、農業やクラフト、ボスとの戦闘も楽しめる。集英社ゲームズがパブリッシャーを務める話題作",
-   "link": "https://news.denfaminicogamer.jp/news/261204l",
-   "pubDate": "2026-12-03T22:18:33.000Z",
-   "firstSeen": "2026-12-03T23:17:58.260Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Wild-Wild-Eden-multiplayer-trailer-PC-Gaming-Show_-Most-Wanted-2026-0-7-screenshot-1024x576.png",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "general",
-   "lang": "ja",
-   "score": 9,
-   "categories": [
-    "new",
-    "game"
-   ],
-   "works": [
-    "Wild Wild Eden"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/261204l"
-    }
-   ]
-  },
-  {
-   "title": "「これ、毒です」だけじゃない!? 『薬屋のひとりごと』猫猫のあまりにも恐ろしい毒物愛(ふたまん＋)",
-   "summary": "日向夏氏によるライトノベル『薬屋のひとりごと』は、小学館とスクウェア・エニックスの2社によって漫画化され、2023年にはアニメ化もされた人気作品である。2026年10月からアニメ第3期が放送されており",
-   "link": "https://news.yahoo.co.jp/articles/065d9a2df788baeb2f65bf90c331d16989e83509?source=rss",
-   "pubDate": "2026-12-03T22:15:33.000Z",
-   "firstSeen": "2026-12-03T22:17:56.815Z",
-   "image": null,
-   "source": "ふたまん＋（Yahoo!ニュース エンタメ）",
-   "sourceId": "yahoo-ent",
-   "syndicated": true,
-   "kind": "general",
-   "lang": "ja",
-   "score": 19,
-   "categories": [
-    "new",
-    "media"
-   ],
-   "works": [
-    "薬屋のひとりごと"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ふたまん＋（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/065d9a2df788baeb2f65bf90c331d16989e83509?source=rss",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "秋アニメ『とある暗部の少女共棲』第9話、立ちはだかる“敵対アイテム”どう挑む？「救出」【先行カット】(オタク総研)",
-   "summary": "とある魔術の禁書目録（インデックス）のスピンオフ作品『とある暗部の少女共棲（アイテム）』より、同作のTVアニメが2026年10月よりTOKYO MXほかにて放送中。この度、本日12月4日（金）より放送",
-   "link": "https://news.yahoo.co.jp/articles/75e9beb64fdbfb76ec163671c6635f0320e2b8cd?source=rss",
-   "pubDate": "2026-12-03T22:12:00.000Z",
-   "firstSeen": "2026-12-03T22:17:56.815Z",
-   "image": null,
-   "source": "オタク総研（Yahoo!ニュース エンタメ）",
-   "sourceId": "yahoo-ent",
-   "syndicated": true,
-   "kind": "general",
-   "lang": "ja",
-   "score": 12,
-   "categories": [],
-   "works": [
-    "とある暗部の少女共棲"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "オタク総研（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/75e9beb64fdbfb76ec163671c6635f0320e2b8cd?source=rss",
-     "syndicated": true
-    },
-    {
-     "name": "オタク総研（Yahoo!ニュース）",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IOVZVSnZiT0hiaENxSVF0SXFHeFktX3M5OHMzNWNFQm1GYUJDaURQT1JhdU1UNGVrV0FsbXBNVno2Z2J3TEVLNllXSkVQUTBqU0VGSkhTd01zVER6ZWctbGY3cHFLQjNDZGF2X1JZNG1ScjY5VmdKTHZOcFFJdnc?oc=5",
-     "via": "Googleニュース「アニメ」",
-     "syndicated": true
     }
    ]
   }
