@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-18T19:19:07.580Z",
+ "generatedAt": "2026-12-18T20:21:59.043Z",
  "count": 6000,
  "dedupe": {
-  "exact": 5835,
-  "syndicated": 658,
+  "exact": 5831,
+  "syndicated": 657,
   "similar": 842,
-  "syndicatedTotal": 6925,
+  "syndicatedTotal": 6918,
   "syndicatedLeft": 1179
  },
  "calendar": [
@@ -10544,11 +10544,11 @@
    "name": "コミックナタリー",
    "kind": "specialist",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
-   "archived": 793,
-   "accepted": 793
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
+   "archived": 792,
+   "accepted": 792
   },
   {
    "id": "lisani",
@@ -10599,20 +10599,20 @@
    "name": "Googleニュース「アニメ」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
-   "archived": 4898,
-   "accepted": 4656
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
+   "archived": 4897,
+   "accepted": 4655
   },
   {
    "id": "gnews-tvanime",
    "name": "Googleニュース「TVアニメ 放送」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
    "archived": 1804,
    "accepted": 1734
   },
@@ -10621,33 +10621,33 @@
    "name": "Googleニュース「劇場版 アニメ」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
-   "archived": 1272,
-   "accepted": 1177
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
+   "archived": 1270,
+   "accepted": 1175
   },
   {
    "id": "gnews-seiyu",
    "name": "Googleニュース「声優」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
-   "archived": 2845,
-   "accepted": 2571
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
+   "archived": 2843,
+   "accepted": 2569
   },
   {
    "id": "natalie-eiga",
    "name": "映画ナタリー",
    "kind": "general",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
-   "archived": 1010,
-   "accepted": 152
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
+   "archived": 1009,
+   "accepted": 151
   },
   {
    "id": "inside-games",
@@ -10679,7 +10679,7 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1233,
+   "archived": 1232,
    "accepted": 278
   },
   {
@@ -10712,8 +10712,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 30101,
-   "accepted": 3445
+   "archived": 30081,
+   "accepted": 3439
   },
   {
    "id": "prtimes",
@@ -10723,7 +10723,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 29339,
+   "archived": 29358,
    "accepted": 555
   },
   {
@@ -10734,8 +10734,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 650,
-   "accepted": 650
+   "archived": 649,
+   "accepted": 649
   },
   {
    "id": "mal",
@@ -10787,7 +10787,7 @@
   },
   {
    "title": "福地桃子「言語を超えてつながれる作品」 舞台「千と千尋の神隠し」台湾公演初日(スポニチアネックス)",
-   "summary": "スタジオジブリの名作アニメ映画を舞台化した「千と千尋の神隠し」のワールドツアーの幕開けとなる台北・国家戯劇院公演がこのほど、開幕した。 女優の森莉那（まりな、29）とともに主人公の千尋を演じる福地桃子",
+   "summary": "スタジオジブリの名作アニメ映画を舞台化した「千と千尋の神隠し」のワールドツアーの幕開けとなる台北・国家戯劇院公演がこのほど、開幕した。【写真】舞台「千と千尋の神隠し」台北公演に千尋役で出演する福地桃子",
    "link": "https://news.yahoo.co.jp/articles/2cbb4dfdf03f5fddf84818ebe0aaa557086e51a1?source=rss",
    "pubDate": "2026-12-18T19:00:00.000Z",
    "firstSeen": "2026-12-18T19:18:24.360Z",
@@ -10799,6 +10799,7 @@
    "lang": "ja",
    "score": 10,
    "categories": [
+    "cast",
     "movie",
     "stage"
    ],
