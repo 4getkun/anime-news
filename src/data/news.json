@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-19T14:18:57.792Z",
+ "generatedAt": "2026-12-19T15:18:57.856Z",
  "count": 6000,
  "dedupe": {
-  "exact": 5921,
-  "syndicated": 681,
-  "similar": 876,
-  "syndicatedTotal": 7013,
-  "syndicatedLeft": 1211
+  "exact": 5917,
+  "syndicated": 679,
+  "similar": 878,
+  "syndicatedTotal": 7008,
+  "syndicatedLeft": 1213
  },
  "calendar": [
   {
@@ -9094,13 +9094,15 @@
    "precision": "month",
    "verb": "broadcast",
    "label": "放送",
-   "work": "桃源暗鬼",
-   "title": "TVアニメ『桃源暗鬼』～日光・華厳の滝編～クライマックスビジュアル公開！第二クールは2027年4月放送開始",
-   "link": "https://nijimen.kusuguru.co.jp/topics/690372",
-   "source": "にじめん",
+   "work": "新こち亀",
+   "title": "アニメ『新こち亀』2027年4月放送開始。OP主題歌はALI、新エピソード3話の先行カット解禁",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zOGIzWlo2cTRocDNzbnplSGZrSy1wSXQ5M3g2dnkyeW9TakNLcXd6djg2dDg1eHZHUjBYSzBxY2VwNERtSzVsLV9HbGl3cTZQYzJ5ZTBrYVBBZw?oc=5",
+   "source": "電撃オンライン",
    "sources": 10,
    "categories": [
-    "broadcast"
+    "broadcast",
+    "music",
+    "new"
    ],
    "platforms": [],
    "spoiler": false
@@ -9110,15 +9112,13 @@
    "precision": "month",
    "verb": "broadcast",
    "label": "放送",
-   "work": "新こち亀",
-   "title": "アニメ『新こち亀』2027年4月放送開始。OP主題歌はALI、新エピソード3話の先行カット解禁",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zOGIzWlo2cTRocDNzbnplSGZrSy1wSXQ5M3g2dnkyeW9TakNLcXd6djg2dDg1eHZHUjBYSzBxY2VwNERtSzVsLV9HbGl3cTZQYzJ5ZTBrYVBBZw?oc=5",
-   "source": "電撃オンライン",
-   "sources": 9,
+   "work": "桃源暗鬼",
+   "title": "TVアニメ『桃源暗鬼』～日光・華厳の滝編～クライマックスビジュアル公開！第二クールは2027年4月放送開始",
+   "link": "https://nijimen.kusuguru.co.jp/topics/690372",
+   "source": "にじめん",
+   "sources": 10,
    "categories": [
-    "broadcast",
-    "music",
-    "new"
+    "broadcast"
    ],
    "platforms": [],
    "spoiler": false
@@ -10488,8 +10488,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 845,
-   "accepted": 839
+   "archived": 844,
+   "accepted": 838
   },
   {
    "id": "natalie-comic",
@@ -10499,8 +10499,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 784,
-   "accepted": 784
+   "archived": 782,
+   "accepted": 782
   },
   {
    "id": "lisani",
@@ -10543,8 +10543,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 2016,
-   "accepted": 771
+   "archived": 2017,
+   "accepted": 772
   },
   {
    "id": "gnews-anime",
@@ -10554,8 +10554,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 4901,
-   "accepted": 4664
+   "archived": 4900,
+   "accepted": 4663
   },
   {
    "id": "gnews-tvanime",
@@ -10565,8 +10565,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1910,
-   "accepted": 1839
+   "archived": 1908,
+   "accepted": 1836
   },
   {
    "id": "gnews-movie",
@@ -10576,8 +10576,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1305,
-   "accepted": 1209
+   "archived": 1306,
+   "accepted": 1210
   },
   {
    "id": "gnews-seiyu",
@@ -10588,7 +10588,7 @@
    "error": null,
    "fetched": 100,
    "archived": 2817,
-   "accepted": 2553
+   "accepted": 2552
   },
   {
    "id": "natalie-eiga",
@@ -10598,7 +10598,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 998,
+   "archived": 994,
    "accepted": 147
   },
   {
@@ -10610,7 +10610,7 @@
    "error": null,
    "fetched": 50,
    "archived": 1735,
-   "accepted": 828
+   "accepted": 827
   },
   {
    "id": "4gamer",
@@ -10620,7 +10620,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1301,
+   "archived": 1298,
    "accepted": 113
   },
   {
@@ -10631,8 +10631,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1222,
-   "accepted": 280
+   "archived": 1218,
+   "accepted": 279
   },
   {
    "id": "gamespark",
@@ -10642,7 +10642,7 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1239,
+   "archived": 1237,
    "accepted": 85
   },
   {
@@ -10664,8 +10664,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 30099,
-   "accepted": 3469
+   "archived": 30089,
+   "accepted": 3466
   },
   {
    "id": "prtimes",
@@ -10675,8 +10675,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 28499,
-   "accepted": 557
+   "archived": 28450,
+   "accepted": 556
   },
   {
    "id": "ann",
@@ -10708,11 +10708,178 @@
    "ok": true,
    "error": null,
    "fetched": 10,
-   "archived": 227,
-   "accepted": 227
+   "archived": 228,
+   "accepted": 228
   }
  ],
  "items": [
+  {
+   "title": "Code Geass Celebrates 20th Anniversary With Gorgeous New $380 Release",
+   "summary": "Suzaku's Lancelot Knightmare mech from the iconic Code Geass is recreated 20 years later in a stunning new anniversary action figure by Band…",
+   "link": "https://www.cbr.com/code-geass-20th-anniversary-lancelot-albion-release/",
+   "pubDate": "2026-12-19T15:00:11.000Z",
+   "firstSeen": "2026-12-19T15:18:00.936Z",
+   "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/code-geass-lancelot-suzaku.jpg",
+   "source": "CBR Anime News",
+   "sourceId": "cbr-anime",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [
+    "goods"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "CBR Anime News",
+     "sourceId": "cbr-anime",
+     "link": "https://www.cbr.com/code-geass-20th-anniversary-lancelot-albion-release/"
+    }
+   ]
+  },
+  {
+   "title": "夢の杖を掲げて大空へ！「カードキャプターさくら クリアカード編 木之本桜 -soar-」【あみあみ展示撮り下ろし】(HOBBY Watch)",
+   "summary": "PROOFより、2027年7月に発売予定の1/7スケールフィギュア「木之本桜 -soar-」。こちらは、CLAMPによる漫画を原作としたアニメ「カードキャプターさくら クリアカード編」より、主人公の「",
+   "link": "https://news.yahoo.co.jp/articles/000760e965e40a0947c7ed10c9511cc710a01ad9?source=rss",
+   "pubDate": "2026-12-19T15:00:00.000Z",
+   "firstSeen": "2026-12-19T15:18:00.936Z",
+   "image": null,
+   "source": "HOBBY Watch（Yahoo!ニュース エンタメ）",
+   "sourceId": "yahoo-ent",
+   "syndicated": true,
+   "kind": "general",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "event",
+    "goods"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "HOBBY Watch（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/000760e965e40a0947c7ed10c9511cc710a01ad9?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "『漫画ゴジュウジャー』第4話は百夜陸王編 具島玲は迷いながら生きていた 鈴木秀脩「アーイーの子供いたの？」(オリコン)",
+   "summary": "オリジナル電子書籍『ナンバーワン戦隊ゴジュウジャー THE MANGA UNIVERSE』の第4話「百夜陸王編」が20日から東映特撮ファンクラブ（TTFC）で会員読み放題で配信される。【写真】『ゴジュ",
+   "link": "https://news.yahoo.co.jp/articles/62e9032ad3041f47ebfd2b6c5a286e00348a8cb9?source=rss",
+   "pubDate": "2026-12-19T15:00:00.000Z",
+   "firstSeen": "2026-12-19T15:18:00.936Z",
+   "image": null,
+   "source": "オリコン（Yahoo!ニュース エンタメ）",
+   "sourceId": "yahoo-ent",
+   "syndicated": true,
+   "kind": "general",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "media"
+   ],
+   "works": [
+    "漫画ゴジュウジャー"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "オリコン（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/62e9032ad3041f47ebfd2b6c5a286e00348a8cb9?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "テレ東、2027年4月に土曜夜1時間の新アニメ枠“ドアニ”誕生！第一弾は『カグラバチ』と『幼稚園WARS』",
+   "summary": "テレ東の新アニメ枠“ドアニ”で土曜の夜が変わる “ドアニ”は、まだ見ぬ「おもしろい」アニメを届けるためにテレ東が用意する土曜夜のアニメ枠です。キャッチコピーは「土曜の夜は、ドアニ。」。週末の夜に、アニメを楽しむ新しい習慣を届けます。 テーマ…",
+   "link": "https://nijimen.kusuguru.co.jp/topics/690682",
+   "pubDate": "2026-12-19T14:49:30.000Z",
+   "firstSeen": "2026-12-19T15:18:00.936Z",
+   "image": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/12/83b7350e3add419584ff421879031492.jpg",
+   "source": "にじめん",
+   "sourceId": "nijimen",
+   "syndicated": false,
+   "kind": "general",
+   "lang": "ja",
+   "score": 8,
+   "categories": [],
+   "works": [
+    "カグラバチ",
+    "幼稚園WARS"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "にじめん",
+     "sourceId": "nijimen",
+     "link": "https://nijimen.kusuguru.co.jp/topics/690682"
+    }
+   ]
+  },
+  {
+   "title": "「ブラッククローバー」“最恐バトルビジュアル”ラストはヤミ＆ナハト、激闘の軌跡PVも(コミックナタリー)",
+   "summary": "田畠裕基原作によるTVアニメ「ブラッククローバー」2nd Seasonより、“最恐バトルビジュアル”第4弾と、“2nd Season激闘の軌跡PV”が公開された。【動画】TVアニメ「ブラッククローバー",
+   "link": "https://news.yahoo.co.jp/articles/636f6a209eb1b2bd73ed342330a2344b408b5609?source=rss",
+   "pubDate": "2026-12-19T14:30:12.000Z",
+   "firstSeen": "2026-12-19T15:18:00.936Z",
+   "image": null,
+   "source": "コミックナタリー（Yahoo!ニュース エンタメ）",
+   "sourceId": "yahoo-ent",
+   "syndicated": true,
+   "kind": "general",
+   "lang": "ja",
+   "score": 11,
+   "categories": [
+    "visual"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "コミックナタリー（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/636f6a209eb1b2bd73ed342330a2344b408b5609?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "アニメ『新こち亀』2027年4月にフジテレビで放送決定！新たにアニメ化される3エピソードの先行カット公開",
+   "summary": "アニメ『新こちら葛飾区亀有公園前派出所』はフジテレビで放送、全12話 アニメ『新こちら葛飾区亀有公園前派出所』（『新こち亀』）は、原作連載50周年を記念して2025年に始動した新アニメプロジェクトです。放送はフジテレビ、先行配信はU-NEX…",
+   "link": "https://nijimen.kusuguru.co.jp/topics/690663",
+   "pubDate": "2026-12-19T14:28:48.000Z",
+   "firstSeen": "2026-12-19T15:18:00.936Z",
+   "image": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/12/01e135c7327c47ae9ed3f295e7757507.jpg",
+   "source": "にじめん",
+   "sourceId": "nijimen",
+   "syndicated": false,
+   "kind": "general",
+   "lang": "ja",
+   "score": 19,
+   "categories": [
+    "new",
+    "broadcast",
+    "media"
+   ],
+   "works": [
+    "新こち亀"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "にじめん",
+     "sourceId": "nijimen",
+     "link": "https://nijimen.kusuguru.co.jp/topics/690663"
+    }
+   ]
+  },
   {
    "title": "『記憶喪失の毒親』がComicFestaで12月19日より先行配信！記憶を失った主婦が「毒親」だった過去と向き合う",
    "summary": "ウェイブ×BS12 トゥエルビ協業第3弾『記憶喪失の毒親』がComicFestaで配信開始 『記憶喪失の毒親』は、電子コミック出版やアニメ制作・配信事業を手がける株式会社ウェイブと、BS12 トゥエルビを運営するワールド・ハイビジョン・チャ…",
@@ -12178,6 +12345,33 @@
    ]
   },
   {
+   "title": "声優・岩崎諒太、ARスポーツ「HADO」の公式テーマソング「HADO!!!!」のMVを公開",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB2X2hpUEtoRHU1NUVKNHZIM2pUa3JhTkM1ODZWN19wUG9LdXdaT3lfV243QzIzdmpvR2dzZUZhRWtPZ09teU9vR2ctUy0?oc=5",
+   "pubDate": "2026-12-19T09:08:25.000Z",
+   "firstSeen": "2026-12-19T15:18:00.936Z",
+   "image": null,
+   "source": "PANORA",
+   "sourceId": "gnews-seiyu",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "cast"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PANORA",
+     "sourceId": "gnews-seiyu",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB2X2hpUEtoRHU1NUVKNHZIM2pUa3JhTkM1ODZWN19wUG9LdXdaT3lfV243QzIzdmpvR2dzZUZhRWtPZ09teU9vR2ctUy0?oc=5",
+     "via": "Googleニュース「声優」"
+    }
+   ]
+  },
+  {
    "title": "「ヒロアカ」岡本信彦迫真の生アテレコに佐倉綾音が涙、完全新作映画の発表も（イベントレポート）",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9aNDlWOFEzdzFpdW81TlU5LXFfTTZRZW53RHJyZzFpUUF2NWltSS1lLXVGNFJvZ1ZhVGxoSVlxaHFFTEszLVFvVmJYd3A?oc=5",
@@ -12238,6 +12432,12 @@
      "name": "映画情報どっとこむ",
      "sourceId": "gnews-movie",
      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5HdjZaMjNrV2dIN2tQMmdxUzZEeUw5ZGRTR3R6QTVjQWM5YUdnRHpzc3UtTjB6LXY0V2tTVnYzQW1kSXdyWTltS3BVckk?oc=5",
+     "via": "Googleニュース「劇場版 アニメ」"
+    },
+    {
+     "name": "コラボカフェ",
+     "sourceId": "gnews-movie",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNelVLeG5MakVUbzhORUVkY240VkEzb0NYb2lfZGdWQWI0dEQyOVJvdmNPbmJtblE2ekQ3MW9YLURwbnNPSUlmeWJyNWF4Zl9lTFJCSDUxdzNwNGpuVzhzQ0tHcXpOOWpIMmJFb2Q1Ym9pOXpIUE1XMlR2ZEEtQUhSQXFoMTFEdw?oc=5",
      "via": "Googleニュース「劇場版 アニメ」"
     }
    ]
@@ -13519,9 +13719,9 @@
     },
     {
      "name": "MANTANWEB（Yahoo!ニュース）",
-     "sourceId": "gnews-anime",
+     "sourceId": "gnews-movie",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KNy1BZGRIb2NKT3k4ZVI1SW1mTG41T1gxYURKenVRWnBja2FxUUI4SVc5TzR6S1NGQ29aampZSklLSUlRX1RNRHJyMk9SWmhVTTJfREwzZUFnQ2pkOU1uekhIU2pqSjljaGdmVXNWS1RvQmFBOUJWblBYY1dhdXc?oc=5",
-     "via": "Googleニュース「アニメ」",
+     "via": "Googleニュース「劇場版 アニメ」",
      "syndicated": true
     },
     {
@@ -13809,6 +14009,36 @@
      "sourceId": "yahoo-ent",
      "link": "https://news.yahoo.co.jp/articles/721827bde46fa33286fdabe4b2812ec449cd2f16?source=rss",
      "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "TVアニメ「呪術廻戦」第4期「死滅回游 後編」PV第1弾カット [画像・動画ギャラリー 5/15]",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE40bmVvRDdiZmw0Y2ZjUkFMVWNHR1lvT2JPRWtrbkZFWWZWeERnQUZoWkZVS19zMGZ1X09UYU1pUHM2eXhJSnVZQ05WVGtDaGhMSkljLXhLS3djQ0pBSDhfVkRn?oc=5",
+   "pubDate": "2026-12-19T07:08:51.000Z",
+   "firstSeen": "2026-12-19T15:18:00.936Z",
+   "image": null,
+   "source": "ナタリー",
+   "sourceId": "gnews-anime",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 16,
+   "categories": [
+    "new",
+    "visual"
+   ],
+   "works": [
+    "呪術廻戦"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ナタリー",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE40bmVvRDdiZmw0Y2ZjUkFMVWNHR1lvT2JPRWtrbkZFWWZWeERnQUZoWkZVS19zMGZ1X09UYU1pUHM2eXhJSnVZQ05WVGtDaGhMSkljLXhLS3djQ0pBSDhfVkRn?oc=5",
+     "via": "Googleニュース「アニメ」"
     }
    ]
   },
@@ -15278,33 +15508,6 @@
    ]
   },
   {
-   "title": "「ワールドトリガー」REBOOTプロジェクト、「黒トリガー争奪編」来年10月放送 特報映像も（動画あり）",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE84OXdvVlVqQUdOZkE3TnhIdmhubVkyU2ZTR0gyWmhWQlR2STdDdXFsc21xbWZtTDc3LTBKQ01Tem5aTnQ2WGI2R29OWVc?oc=5",
-   "pubDate": "2026-12-19T05:30:00.000Z",
-   "firstSeen": "2026-12-19T06:18:19.695Z",
-   "image": null,
-   "source": "ナタリー",
-   "sourceId": "gnews-tvanime",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "visual"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ナタリー",
-     "sourceId": "gnews-tvanime",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE84OXdvVlVqQUdOZkE3TnhIdmhubVkyU2ZTR0gyWmhWQlR2STdDdXFsc21xbWZtTDc3LTBKQ01Tem5aTnQ2WGI2R29OWVc?oc=5",
-     "via": "Googleニュース「TVアニメ 放送」"
-    }
-   ]
-  },
-  {
    "title": "REBOOTプロジェクト本格始動！アニメ「ワールドトリガー1stシーズン」黒(ブラック)トリガー争奪編 2027年10月よりテレビ朝日系全国ネットにて放送開始！",
    "summary": "",
    "link": "https://prtimes.jp/main/html/rd/p/000000372.000059287.html",
@@ -15516,16 +15719,16 @@
    ]
   },
   {
-   "title": "『ワールドトリガー』完全新作アニメ来年10月放送 「黒トリガー争奪編」REBOOT企画",
+   "title": "「ワールドトリガー」REBOOTプロジェクト、「黒トリガー争奪編」来年10月放送 特報映像も（動画あり）",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vTWFNMGdGYTJCYVNPYmJUbGxtQ3NBa1FZLWplandaQ1JvSE9RUDE3aE1kRGhYTm9MSmY1c3hsVVAzNXNqOU44al9mMDQxZlk?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE84OXdvVlVqQUdOZkE3TnhIdmhubVkyU2ZTR0gyWmhWQlR2STdDdXFsc21xbWZtTDc3LTBKQ01Tem5aTnQ2WGI2R29OWVc?oc=5",
    "pubDate": "2026-12-19T05:05:00.000Z",
    "firstSeen": "2026-12-19T05:17:55.809Z",
    "image": null,
-   "source": "オリコンニュース",
-   "sourceId": "gnews-anime",
+   "source": "コミックナタリー",
+   "sourceId": "natalie-comic",
    "syndicated": false,
-   "kind": "aggregator",
+   "kind": "specialist",
    "lang": "ja",
    "score": 18,
    "categories": [
@@ -15539,6 +15742,11 @@
    ],
    "spoiler": false,
    "sources": [
+    {
+     "name": "コミックナタリー",
+     "sourceId": "natalie-comic",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE84OXdvVlVqQUdOZkE3TnhIdmhubVkyU2ZTR0gyWmhWQlR2STdDdXFsc21xbWZtTDc3LTBKQ01Tem5aTnQ2WGI2R29OWVc?oc=5"
+    },
     {
      "name": "オリコンニュース",
      "sourceId": "gnews-anime",
@@ -16183,16 +16391,16 @@
    ]
   },
   {
-   "title": "アニメ『ふつうの軽音部』ティザーPV解禁 ベーシスト幸山厘役の声優は豊崎愛生 - KAI-YOU",
+   "title": "機は熟した……アニメ「ふつうの軽音部」ティザーPV公開、幸山厘役は豊崎愛生（コメントあり / 動画あり）",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5JYmYzNEJ5Z19rbmVmcVJXMm9iU1k3blpKNUZaYmFucmNEQ0xWS1plcmNwMHdIRGl5ZzJfMFdQVnp3Y3JBN2g0Mg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBjb0pXVzJDTFUyNUJiWU44RlVJZmF3ZkY1c2hZZkNEWjhIVkpTbm1DcHhnX3ZPVmgwSkp4WU1OMVRmOW11VV9XaV9kVW4?oc=5",
    "pubDate": "2026-12-19T04:20:00.000Z",
    "firstSeen": "2026-12-19T05:17:55.809Z",
    "image": null,
-   "source": "Googleニュース「声優」",
-   "sourceId": "gnews-seiyu",
+   "source": "コミックナタリー",
+   "sourceId": "natalie-comic",
    "syndicated": false,
-   "kind": "aggregator",
+   "kind": "specialist",
    "lang": "ja",
    "score": 24,
    "categories": [
@@ -16205,6 +16413,11 @@
    "spoiler": false,
    "sources": [
     {
+     "name": "コミックナタリー",
+     "sourceId": "natalie-comic",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBjb0pXVzJDTFUyNUJiWU44RlVJZmF3ZkY1c2hZZkNEWjhIVkpTbm1DcHhnX3ZPVmgwSkp4WU1OMVRmOW11VV9XaV9kVW4?oc=5"
+    },
+    {
      "name": "Googleニュース「声優」",
      "sourceId": "gnews-seiyu",
      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5JYmYzNEJ5Z19rbmVmcVJXMm9iU1k3blpKNUZaYmFucmNEQ0xWS1plcmNwMHdIRGl5ZzJfMFdQVnp3Y3JBN2g0Mg?oc=5"
@@ -16213,12 +16426,6 @@
      "name": "電撃オンライン",
      "sourceId": "gnews-anime",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMTVIwa0xYZ0hJbmRIWC14WFZwaFdkZEVfOS1Ba3NQcTZqTVVxNHZnb29HUklEd2x6ZlhrZUFZTVVYNHVlQXU4QURqdk5wM1NOTmFpSTNvVFdLZw?oc=5",
-     "via": "Googleニュース「アニメ」"
-    },
-    {
-     "name": "ナタリー",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBjb0pXVzJDTFUyNUJiWU44RlVJZmF3ZkY1c2hZZkNEWjhIVkpTbm1DcHhnX3ZPVmgwSkp4WU1OMVRmOW11VV9XaV9kVW4?oc=5",
      "via": "Googleニュース「アニメ」"
     },
     {
@@ -16289,9 +16496,9 @@
     },
     {
      "name": "オリコン（Yahoo!ニュース）",
-     "sourceId": "gnews-seiyu",
+     "sourceId": "gnews-anime",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yMzBTWlFfanlxTzc1bDRMeGNEczd3dFI0V0hYajV2WVpqZWxTQ2tGRzR0VFg0V05YX2I4Y1dIcU1qbjVVODRlUjAwcFRRYUJMd29RYUl4dEF3Z2QtUThnN1U1UW02QXJTODFBOWtKUVp2ZldPalJHSUFvTjd3ZHc?oc=5",
-     "via": "Googleニュース「声優」",
+     "via": "Googleニュース「アニメ」",
      "syndicated": true
     }
    ]
@@ -197842,182 +198049,6 @@
      "sourceId": "gnews-seiyu",
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aQ2hQSWU0NGRPd0F5dG5sVlF5eGVlLVVwVnNNX0NPQUphbVg3dS1HQVZUQVEtUmhYdjBJX2JCcXJOR2hzQUVaekZGTDR2ZS1jWUd3NDFSbS0?oc=5",
      "via": "Googleニュース「声優」"
-    }
-   ]
-  },
-  {
-   "title": "『レイトン教授と蒸気の新世界』動画配信や攻略情報の掲載に関するガイドラインを公開。配信可能な範囲は「第1章クリアまで」",
-   "summary": "第1章であっても「ナゾ」やヒント、解答のみに焦点を当てた動画投稿は禁止。投稿には公式が配布する画像素材も使用可能",
-   "link": "https://news.denfaminicogamer.jp/news/2612044g",
-   "pubDate": "2026-12-04T12:07:33.000Z",
-   "firstSeen": "2026-12-04T12:17:57.990Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/img_02-1024x576.jpg",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "general",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "works": [
-    "レイトン教授と蒸気の新世界"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/2612044g"
-    }
-   ]
-  },
-  {
-   "title": "友達の左脚を奪ってしまった…責任の重さに悩む女子高生の償い方に「考えさせられる」【学園ヒューマンドラマ漫画3選】(WEBザテレビジョン)",
-   "summary": "コミックの映像化や、ドラマのコミカライズなどが多い今、エンタメ好きとしてチェックしておきたいホットなマンガ情報をお届けする「ザテレビジョンマンガ部」。【漫画】『友達の左脚が無くなった話』を読む今回は、",
-   "link": "https://news.yahoo.co.jp/articles/812318e15ab0384b04f2496b175babe4cfc10895?source=rss",
-   "pubDate": "2026-12-04T12:05:00.000Z",
-   "firstSeen": "2026-12-04T12:17:57.990Z",
-   "image": null,
-   "source": "WEBザテレビジョン（Yahoo!ニュース エンタメ）",
-   "sourceId": "yahoo-ent",
-   "syndicated": true,
-   "kind": "general",
-   "lang": "ja",
-   "score": 5,
-   "categories": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "WEBザテレビジョン（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/812318e15ab0384b04f2496b175babe4cfc10895?source=rss",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "アニメ「斉木楠雄のΨ難」10周年記念ジュエリー全19種が受注開始！9キャラのイメージカラーストーンが輝くリング＆ネックレス",
-   "summary": "アニメ「斉木楠雄のΨ難」10周年記念ジュエリー（FanFun MARKET） 今回のジュエリーでモデルになっているのは、斉木楠雄、燃堂力、海藤瞬、照橋心美、灰呂杵志、鳥束零太、窪谷須亜蓮、明智透真、斉木空助の9人。シルバーリングとネックレス…",
-   "link": "https://nijimen.kusuguru.co.jp/topics/676655",
-   "pubDate": "2026-12-04T12:02:57.000Z",
-   "firstSeen": "2026-12-04T12:17:57.990Z",
-   "image": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/12/b7f750d2138e4fda821bf1b7c67e0d5e.jpg",
-   "source": "にじめん",
-   "sourceId": "nijimen",
-   "syndicated": false,
-   "kind": "general",
-   "lang": "ja",
-   "score": 8,
-   "categories": [],
-   "works": [
-    "斉木楠雄のΨ難"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "にじめん",
-     "sourceId": "nijimen",
-     "link": "https://nijimen.kusuguru.co.jp/topics/676655"
-    }
-   ]
-  },
-  {
-   "title": "2年連続で史上最多の商品ラインナップで開催！mora 冬のハイレゾプライスオフ2026、2,200以上のハイレゾ音源がMAX80%オフ！",
-   "summary": "音楽ダウンロードサービス「mora ～WALKMAN®公式ミュージックストア～」にて、2026年12月4日(...",
-   "link": "https://www.lisani.jp/0000323613/",
-   "pubDate": "2026-12-04T12:00:25.000Z",
-   "firstSeen": "2026-12-04T12:17:57.990Z",
-   "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612041800-yh-004.jpg",
-   "source": "リスアニ！",
-   "sourceId": "lisani",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "リスアニ！",
-     "sourceId": "lisani",
-     "link": "https://www.lisani.jp/0000323613/"
-    }
-   ]
-  },
-  {
-   "title": "たらちねジョンの新作読切がボニータに、疎遠になった趣味友達の訃報から始まる物語",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGV3JGc3VkMktPYUJncWtYODhzSEZ0dkM5c2hOVVhqdnV1Y0Z1c3Rhb0FRN3VrUjdTQndZNE4yN1MxeGNNcnVEdVpiZ2w?oc=5",
-   "pubDate": "2026-12-04T11:48:00.000Z",
-   "firstSeen": "2026-12-11T03:17:58.678Z",
-   "image": null,
-   "source": "コミックナタリー",
-   "sourceId": "natalie-comic",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [
-    "obituary"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "コミックナタリー",
-     "sourceId": "natalie-comic",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGV3JGc3VkMktPYUJncWtYODhzSEZ0dkM5c2hOVVhqdnV1Y0Z1c3Rhb0FRN3VrUjdTQndZNE4yN1MxeGNNcnVEdVpiZ2w?oc=5"
-    }
-   ]
-  },
-  {
-   "title": "「maimai でらっくす」「CHUNITHM」「オンゲキ」の公式全国大会，現地観戦チケットオフィシャル先行の抽選受付を開始",
-   "summary": "",
-   "link": "https://www.4gamer.net/games/043/G104364/20261204061/",
-   "pubDate": "2026-12-04T11:47:55.000Z",
-   "firstSeen": "2026-12-04T12:17:57.990Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "general",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/043/G104364/20261204061/"
-    }
-   ]
-  },
-  {
-   "title": "日本、巨額損失でアニメ普及基金を廃止へ",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPZ1M4cTExT1p4WjF3a1duLUw5c29NaVRRNG9pajRJcUoyYm8yd0FsbHA4U0Y4anJBcnJiRFZndlJPX29xS2RkNkd3VEwwMmotX09MOXZxSXJpMm5SaHNvUFJnQXUyclQ4U29Ydnc4RnZnN21PSU9FNGhIYlVNdVJuNlQ5N0FHYWtLX01sZzhaRjN3QUZsU2RZSkRyeVd1Y1ZJWWxXS0prSDVoZlJSRm5KZGZNMmhYcUt2MGcyZS0tQnZuWTNnN3d5MlN2TGptLW9KSThGZFBZQUFBc19iSWc3dnV5TnN4Wkh6UVM3Y0tzMFh4S1hPcjdQdDI0SThmQ1FVN3Ztbkx3U0lFNHoycHYyYWVLYmc5VjVRNmNKby1UNVdrazhSZnpOcGZpVQ?oc=5",
-   "pubDate": "2026-12-04T11:31:16.000Z",
-   "firstSeen": "2026-12-04T12:17:57.990Z",
-   "image": null,
-   "source": "アラブニュース",
-   "sourceId": "gnews-anime",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "アラブニュース",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPZ1M4cTExT1p4WjF3a1duLUw5c29NaVRRNG9pajRJcUoyYm8yd0FsbHA4U0Y4anJBcnJiRFZndlJPX29xS2RkNkd3VEwwMmotX09MOXZxSXJpMm5SaHNvUFJnQXUyclQ4U29Ydnc4RnZnN21PSU9FNGhIYlVNdVJuNlQ5N0FHYWtLX01sZzhaRjN3QUZsU2RZSkRyeVd1Y1ZJWWxXS0prSDVoZlJSRm5KZGZNMmhYcUt2MGcyZS0tQnZuWTNnN3d5MlN2TGptLW9KSThGZFBZQUFBc19iSWc3dnV5TnN4Wkh6UVM3Y0tzMFh4S1hPcjdQdDI0SThmQ1FVN3Ztbkx3U0lFNHoycHYyYWVLYmc5VjVRNmNKby1UNVdrazhSZnpOcGZpVQ?oc=5",
-     "via": "Googleニュース「アニメ」"
     }
    ]
   }
