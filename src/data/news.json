@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-20T12:18:55.002Z",
+ "generatedAt": "2026-12-20T13:21:24.435Z",
  "count": 6000,
  "dedupe": {
-  "exact": 5946,
-  "syndicated": 679,
-  "similar": 892,
-  "syndicatedTotal": 7047,
-  "syndicatedLeft": 1212
+  "exact": 5944,
+  "syndicated": 682,
+  "similar": 893,
+  "syndicatedTotal": 7045,
+  "syndicatedLeft": 1213
  },
  "calendar": [
   {
@@ -6509,14 +6509,14 @@
    "precision": "day",
    "verb": "broadcast",
    "label": "放送",
-   "work": "真の聖女である私は追放されました。だからこの国はもう終わりです",
-   "title": "アニメ『真の聖女である私は追放されました。だからこの国はもう終わりです』は2027年1月10日（日）より放送開始 キービジュアル＆メインPVも公開",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JM1RTR3R1WDMwek1qUlRHeVoyOXFXOXJjNExzTk9BV1FHRnhwWGlLeDVOMTZmR1VFOFhXbEdjS2NSV2h1ampYMHRUTlRCeHcwLTRYSTJZRjRlS3N3WS1v?oc=5",
-   "source": "千葉テレビ放送株式会社",
-   "sources": 2,
+   "work": null,
+   "title": "「闇芝居」第18期、27年1月10日放送開始 アニメと連動したゲームをSteamで無料配信 : ニュース",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE55VEJuYWEyV2RybDRSSzdmNlRaa09BMjdwMWZpZURqTHg1NDhzQ0U2THVoQlZFZzRhRTVmYlR6cWJoUXZpUzlpWTBSSQ?oc=5",
+   "source": "アニメハック",
+   "sources": 4,
    "categories": [
     "broadcast",
-    "visual"
+    "game"
    ],
    "platforms": [],
    "spoiler": false
@@ -6526,14 +6526,14 @@
    "precision": "day",
    "verb": "broadcast",
    "label": "放送",
-   "work": null,
-   "title": "「闇芝居」第18期、27年1月10日放送開始 アニメと連動したゲームをSteamで無料配信 : ニュース",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE55VEJuYWEyV2RybDRSSzdmNlRaa09BMjdwMWZpZURqTHg1NDhzQ0U2THVoQlZFZzRhRTVmYlR6cWJoUXZpUzlpWTBSSQ?oc=5",
-   "source": "アニメハック",
+   "work": "真の聖女である私は追放されました。だからこの国はもう終わりです",
+   "title": "アニメ『真の聖女である私は追放されました。だからこの国はもう終わりです』は2027年1月10日（日）より放送開始 キービジュアル＆メインPVも公開",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JM1RTR3R1WDMwek1qUlRHeVoyOXFXOXJjNExzTk9BV1FHRnhwWGlLeDVOMTZmR1VFOFhXbEdjS2NSV2h1ampYMHRUTlRCeHcwLTRYSTJZRjRlS3N3WS1v?oc=5",
+   "source": "千葉テレビ放送株式会社",
    "sources": 2,
    "categories": [
     "broadcast",
-    "game"
+    "visual"
    ],
    "platforms": [],
    "spoiler": false
@@ -9813,6 +9813,23 @@
   {
    "date": "2027-05",
    "precision": "month",
+   "verb": "event",
+   "label": "開催",
+   "work": "ハイキュー!!",
+   "title": "アニメ『ハイキュー!!』のイベント「ハイキュー!! フェスタ 2027」2027年5月15・16日開催！ 烏野・鴎台とライバル校のキャストが日替わりで登壇",
+   "link": "https://nijimen.kusuguru.co.jp/topics/691328",
+   "source": "にじめん",
+   "sources": 1,
+   "categories": [
+    "cast",
+    "event"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2027-05",
+   "precision": "month",
    "verb": "release",
    "label": "発売",
    "work": "テニスの王子様",
@@ -10473,8 +10490,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 765,
-   "accepted": 765
+   "archived": 762,
+   "accepted": 762
   },
   {
    "id": "lisani",
@@ -10517,8 +10534,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 2011,
-   "accepted": 782
+   "archived": 2009,
+   "accepted": 781
   },
   {
    "id": "gnews-anime",
@@ -10528,8 +10545,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 4838,
-   "accepted": 4601
+   "archived": 4840,
+   "accepted": 4603
   },
   {
    "id": "gnews-tvanime",
@@ -10539,8 +10556,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1937,
-   "accepted": 1865
+   "archived": 1939,
+   "accepted": 1867
   },
   {
    "id": "gnews-movie",
@@ -10550,8 +10567,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1358,
-   "accepted": 1253
+   "archived": 1359,
+   "accepted": 1254
   },
   {
    "id": "gnews-seiyu",
@@ -10561,8 +10578,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 2779,
-   "accepted": 2519
+   "archived": 2780,
+   "accepted": 2520
   },
   {
    "id": "natalie-eiga",
@@ -10572,8 +10589,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 973,
-   "accepted": 145
+   "archived": 974,
+   "accepted": 144
   },
   {
    "id": "inside-games",
@@ -10583,8 +10600,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1711,
-   "accepted": 825
+   "archived": 1709,
+   "accepted": 823
   },
   {
    "id": "4gamer",
@@ -10594,8 +10611,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1245,
-   "accepted": 102
+   "archived": 1242,
+   "accepted": 100
   },
   {
    "id": "denfaminico",
@@ -10605,8 +10622,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1207,
-   "accepted": 286
+   "archived": 1205,
+   "accepted": 284
   },
   {
    "id": "gamespark",
@@ -10616,7 +10633,7 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1213,
+   "archived": 1211,
    "accepted": 81
   },
   {
@@ -10638,8 +10655,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 30090,
-   "accepted": 3459
+   "archived": 30084,
+   "accepted": 3454
   },
   {
    "id": "prtimes",
@@ -10649,8 +10666,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 27271,
-   "accepted": 529
+   "archived": 27245,
+   "accepted": 528
   },
   {
    "id": "ann",
@@ -10660,8 +10677,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 606,
-   "accepted": 606
+   "archived": 605,
+   "accepted": 605
   },
   {
    "id": "mal",
@@ -10687,6 +10704,185 @@
   }
  ],
  "items": [
+  {
+   "title": "アニメ『ハイキュー!!』のイベント「ハイキュー!! フェスタ 2027」2027年5月15・16日開催！ 烏野・鴎台とライバル校のキャストが日替わりで登壇",
+   "summary": "ハイキュー!! フェスタ 2027は日替わりテーマの2DAYS 第一体育館のステージは、2つの春高準々決勝を前に、キャストとファンが一緒に士気を高める場。2日間それぞれにテーマが設けられ、登壇する高校のキャストも日ごとに替わります。 DAY…",
+   "link": "https://nijimen.kusuguru.co.jp/topics/691328",
+   "pubDate": "2026-12-20T13:13:41.000Z",
+   "firstSeen": "2026-12-20T13:20:42.685Z",
+   "image": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/12/790374fce35942f2b53b3cb001dcd0ae.jpg",
+   "source": "にじめん",
+   "sourceId": "nijimen",
+   "syndicated": false,
+   "kind": "general",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "cast",
+    "event"
+   ],
+   "works": [
+    "ハイキュー!!"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "にじめん",
+     "sourceId": "nijimen",
+     "link": "https://nijimen.kusuguru.co.jp/topics/691328"
+    }
+   ]
+  },
+  {
+   "title": "劇場版『ダンダダン』2028年公開決定＆ファーストビジュアル初解禁！ 最強エピソード“ズマ篇”を描く",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lQS1pSm5QamVvSGsxNXVkRjRaRjllVm9pUXo0Z0pGVmx3TTQwcDNrdVlxRWxiZnpmRXVPbGg4Umt6Y3RtZjEzcEszZGJIV1J4QTYxa1gxSmNvbDAycFdzZ1dHdTkxcGF3QUdBeA?oc=5",
+   "pubDate": "2026-12-20T13:00:00.000Z",
+   "firstSeen": "2026-12-20T13:20:42.685Z",
+   "image": null,
+   "source": "Excite エキサイト",
+   "sourceId": "gnews-movie",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "movie"
+   ],
+   "works": [
+    "ダンダダン"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Excite エキサイト",
+     "sourceId": "gnews-movie",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lQS1pSm5QamVvSGsxNXVkRjRaRjllVm9pUXo0Z0pGVmx3TTQwcDNrdVlxRWxiZnpmRXVPbGg4Umt6Y3RtZjEzcEszZGJIV1J4QTYxa1gxSmNvbDAycFdzZ1dHdTkxcGF3QUdBeA?oc=5",
+     "via": "Googleニュース「劇場版 アニメ」"
+    }
+   ]
+  },
+  {
+   "title": "「コードギアス 星追いのアスパル」27年3月から4か月連続で劇場上映 佐藤拓也、坂泰斗、能登麻美子らが出演(映画.com)",
+   "summary": "アニメシリーズ「コードギアス 星追いのアスパル」が、2027年3月5日から4カ月連続でイベント上映されることが決定した。追加キャストとして、佐藤拓也、坂泰斗、堀内賢雄、内田夕夜、塚田悠衣、能登麻美子、",
+   "link": "https://news.yahoo.co.jp/articles/37376fe6d8ff0564c944551d5b2c98e4ca1727ad?source=rss",
+   "pubDate": "2026-12-20T13:00:00.000Z",
+   "firstSeen": "2026-12-20T13:20:42.685Z",
+   "image": null,
+   "source": "映画.com（Yahoo!ニュース エンタメ）",
+   "sourceId": "yahoo-ent",
+   "syndicated": true,
+   "kind": "general",
+   "lang": "ja",
+   "score": 10,
+   "categories": [
+    "cast",
+    "movie",
+    "event"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "映画.com（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/37376fe6d8ff0564c944551d5b2c98e4ca1727ad?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "声優・上坂すみれ、4年ぶり写真集で「願望を詰め込む」バニー、プール、仕事帰り…大人っぽさ溢れる全撮り下ろし(オタク総研)",
+   "summary": "声優・アーティストの上坂すみれが、約4年ぶりとなる3rd写真集「すみれのはな」を2027年3月8日に発売する。本人が考案したストーリー仕立ての一冊で、オールホワイトのバニーガール姿から大人っぽいカット",
+   "link": "https://news.yahoo.co.jp/articles/dea8db9640aa0c092d7d6f70f6638b7cffffd1be?source=rss",
+   "pubDate": "2026-12-20T12:50:00.000Z",
+   "firstSeen": "2026-12-20T13:20:42.685Z",
+   "image": null,
+   "source": "オタク総研（Yahoo!ニュース エンタメ）",
+   "sourceId": "yahoo-ent",
+   "syndicated": true,
+   "kind": "general",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "cast"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "オタク総研（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/dea8db9640aa0c092d7d6f70f6638b7cffffd1be?source=rss",
+     "syndicated": true
+    },
+    {
+     "name": "オタク総研（Yahoo!ニュース）",
+     "sourceId": "gnews-seiyu",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10QzJMNmwtY28xQTFuaFM5TUR5YUJpZWJLcThSUGp5ZnZuNDMzaWI1XzBaRUNzb3dwdDVOamdNelFwZC1GWnVENTZwWmtuVjdrMzJaZDJuYXVUMWo2d2dPOTFaR0x4cmJrNFVXQWRvSHdiYXRzV1JpTEFIS013QWc?oc=5",
+     "via": "Googleニュース「声優」",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "TVアニメ「ひだまりスケッチ」第1期 再放送決定！ | ニュース | ひだまりスケッチ | アニメ | アニプレックス オフィシャルサイト",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1RWmR2S0FVT2t3SFp3QjdCTU0wcFVDMzJpTkRmNG92d2N6VnhUZllhM0JrbkNrWko2RVp0T1BaS2Q1eXNNTGNOeldCVGdSVzdpN0dfT0xNS0FYWHpJVDBqclVkcTI5TW1iMTMxVUE4VUZxQ2J6NWJkQQ?oc=5",
+   "pubDate": "2026-12-20T12:34:55.000Z",
+   "firstSeen": "2026-12-20T13:20:42.685Z",
+   "image": null,
+   "source": "Aniplex",
+   "sourceId": "gnews-tvanime",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 14,
+   "categories": [
+    "broadcast"
+   ],
+   "works": [
+    "ひだまりスケッチ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Aniplex",
+     "sourceId": "gnews-tvanime",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1RWmR2S0FVT2t3SFp3QjdCTU0wcFVDMzJpTkRmNG92d2N6VnhUZllhM0JrbkNrWko2RVp0T1BaS2Q1eXNNTGNOeldCVGdSVzdpN0dfT0xNS0FYWHpJVDBqclVkcTI5TW1iMTMxVUE4VUZxQ2J6NWJkQQ?oc=5",
+     "via": "Googleニュース「TVアニメ 放送」"
+    }
+   ]
+  },
+  {
+   "title": "『ダンダダン』第3期は27年夏放送、第2期終盤で衝撃展開見せた「バモラ」役発表 新キャラ集結のビジュアル披露",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1abVRqWG1zQUo2a0xPTTd5aGY2ZUVyZ0VKckp5cXhzUnFveUZYTjc4bmQyTFNLbGhwZ2hnOGpLUTdOdnlwQ1N0V1FENA?oc=5",
+   "pubDate": "2026-12-20T12:24:33.000Z",
+   "firstSeen": "2026-12-20T13:20:42.685Z",
+   "image": null,
+   "source": "オタク総研",
+   "sourceId": "gnews-tvanime",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 12,
+   "categories": [
+    "new"
+   ],
+   "works": [
+    "ダンダダン"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "オタク総研",
+     "sourceId": "gnews-tvanime",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1abVRqWG1zQUo2a0xPTTd5aGY2ZUVyZ0VKckp5cXhzUnFveUZYTjc4bmQyTFNLbGhwZ2hnOGpLUTdOdnlwQ1N0V1FENA?oc=5",
+     "via": "Googleニュース「TVアニメ 放送」"
+    }
+   ]
+  },
   {
    "title": "TVアニメ『地雷なんですか？地原さん』地原 舞音楽プロジェクト第6弾！6th Digital Single「さよならプリンセス」が12月25日に配信決定！",
    "summary": "2027年1月より放送されるTVアニメ『地雷なんですか？地原さん』に先駆けて始動した、 地原 舞(...",
@@ -10808,6 +11004,13 @@
      "name": "マグミクス（Yahoo!ニュース）",
      "sourceId": "gnews-seiyu",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SUnhDZGlZUTU1Vm00WmR4Z2R0eV9pUnNsb2F3YTlFT1BkbHVWWUV0bmIwcmdXQ2M4OVJ1TGhRQWY1YjY5ZWMwVXJJamRpQmFjUFI1ZkYwUHZ0YUJfckd1bWdIVnlIOTFfUDFHdWx3ZjVES2E2WmM5S2djcWhER1U?oc=5",
+     "via": "Googleニュース「声優」",
+     "syndicated": true
+    },
+    {
+     "name": "ｄメニューニュース",
+     "sourceId": "gnews-seiyu",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CX2NLemx3cnlvaFBmc05ySHl1WE1vdjJGM2tvemFwdVAxTFJRUy1rVHgwR0M1eVBMZDVaZVBpTFRlWXlDSlQwQ0hVZkx6eVlUNDA4WmUzaUlfaEF1NUZPUXRpbVp2Vm8weHdWNFJlMzFxUGdJUmNDSWVjdlpodDjSAYQBQVVfeXFMUEo1cm5WakxzVThXUGVMTURDZXBaVEVuZzNhclJWM2d2RHRaMEFaRk9ZbjJYU1Y1eHVseXFqUW4tMjVyVFgxWkllcndiazdtdnpkaTZNR0hLZUhnaHdZbkhVSDRzTGdfbThabWp6dEpGMDNxVnB3U20yV1NyYW51dVlsZmJ1?oc=5",
      "via": "Googleニュース「声優」",
      "syndicated": true
     }
@@ -10966,15 +11169,15 @@
    ]
   },
   {
-   "title": "TVアニメ『ふつつかな悪女』第2クールのEDテーマに五鳥 蓮「炎舞」決定！放送直前PVも公開",
+   "title": "冬アニメ『ふつつかな悪女』第2クールEDテーマを使用した放送直前PV公開！",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5FTXFzVXMwcHM2NjRoV05fU2p3Z3pCRThCeGxjYTc5azhQZUJfcmQ4dWtmbXlpTklWTDJsXzA4blNac3FlTWZIaFRaelhSMG4yRkFfcHlheVVnQkNlMDdsTGlCbEJOdXZ2SkRLZUxKa2R2MkgwUVhma1IzYw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsdjhpRzlCX084T0tIM2pteWFFNGFCRVU5d21ybVYwcGFneW5KOTZYVkcycWtNX3g5M0xoSmR2NlVqQnduTXZFUldQTnpUdy1FcFlaaW5VaTBseUN4VEFSUUItRi1GUGNYb0FF?oc=5",
    "pubDate": "2026-12-20T11:00:21.000Z",
    "firstSeen": "2026-12-20T11:18:00.476Z",
    "image": null,
-   "source": "ニコニコニュース",
-   "sourceId": "gnews-tvanime",
-   "syndicated": true,
+   "source": "アニメイトタイムズ",
+   "sourceId": "gnews-anime",
+   "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
    "score": 30,
@@ -10987,6 +11190,12 @@
    ],
    "spoiler": false,
    "sources": [
+    {
+     "name": "アニメイトタイムズ",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsdjhpRzlCX084T0tIM2pteWFFNGFCRVU5d21ybVYwcGFneW5KOTZYVkcycWtNX3g5M0xoSmR2NlVqQnduTXZFUldQTnpUdy1FcFlaaW5VaTBseUN4VEFSUUItRi1GUGNYb0FF?oc=5",
+     "via": "Googleニュース「アニメ」"
+    },
     {
      "name": "ニコニコニュース",
      "sourceId": "gnews-tvanime",
@@ -11256,7 +11465,7 @@
    ]
   },
   {
-   "title": "2027年は『SPY×FAMILY』尽くし！4年ぶり劇場版は冬公開、原作監修の完全オリジナルストーリーに TV第4期も秋放送",
+   "title": "2027年は『SPY×FAMILY』尽くし！4年ぶり劇場版は完全オリジナルストーリーに TV第4期は秋放送",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB5c3diQjRHYVZRSXJwNk55SVhQY0pQU1BJZG45TEE1aE9oMW5VcS1nR01ZNDVORXBWUjJmOTN0M1N1RzlPblh5QzNoaw?oc=5",
    "pubDate": "2026-12-20T10:33:48.000Z",
@@ -11267,7 +11476,7 @@
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
-   "score": 10,
+   "score": 8,
    "categories": [
     "new",
     "movie"
@@ -12601,15 +12810,15 @@
    ]
   },
   {
-   "title": "アオアシ＞テレビアニメ第2期 第2クールはNHK・Eテレで2027年4月スタート 次の相手は船橋学院高校 さらなる成長、激動の展開（MANTANWEB）",
+   "title": "アオアシ：テレビアニメ第2期 第2クールはNHK・Eテレで2027年4月スタート 次の相手は船橋学院高校 さらなる成長、激動の展開",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42Y3JQbjM3UndfQmpBdFk4Q1UxT1l3bFpDYzZuVl9MZmFFalFNTFNEOFk3X1pZN0hNVE10T1ZBY1BSVG0wRnhjSEZVMjdJLTlmMjFYWVl3WlN4ZFBhT1JSUVNHV0ZnT0RlZTFaekd4TU51bjRCVVQ4TV9ZbWlrQVk?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rWk1GamRmdVdPaHFlNnlqeHZkc3VyNTU4dGYtclllQjEyX0t2WVVuS2pjR1cyZjJ6NDQxUXZLalhKM0hudWtaOHl2Y3hDeVY2cklUcnRhTFh1RGFvWUdkNmQ1TTlVZ2FPN3d3?oc=5",
    "pubDate": "2026-12-20T08:25:00.000Z",
    "firstSeen": "2026-12-20T09:17:53.923Z",
    "image": null,
-   "source": "MANTANWEB（Yahoo!ニュース）",
+   "source": "MANTAN WEB",
    "sourceId": "gnews-tvanime",
-   "syndicated": true,
+   "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
    "score": 30,
@@ -12619,6 +12828,12 @@
    "works": [],
    "spoiler": false,
    "sources": [
+    {
+     "name": "MANTAN WEB",
+     "sourceId": "gnews-tvanime",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rWk1GamRmdVdPaHFlNnlqeHZkc3VyNTU4dGYtclllQjEyX0t2WVVuS2pjR1cyZjJ6NDQxUXZLalhKM0hudWtaOHl2Y3hDeVY2cklUcnRhTFh1RGFvWUdkNmQ1TTlVZ2FPN3d3?oc=5",
+     "via": "Googleニュース「TVアニメ 放送」"
+    },
     {
      "name": "MANTANWEB（Yahoo!ニュース）",
      "sourceId": "gnews-tvanime",
@@ -12821,9 +13036,9 @@
     },
     {
      "name": "中日スポーツ（Yahoo!ニュース）",
-     "sourceId": "gnews-seiyu",
+     "sourceId": "gnews-anime",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VWWNRWmRYR2EzcUFwMXB4RVJrQlpadVkyYzdzRk1uNWhPNXp6eENfd21nbHprSFRSY0lfVFltS0NCS1RnUUxodVk5T3h1Z1ExQ3huN1AxaUNSLVZqWk9GeURFRlhPMVMwSmF3UlRQeHFIcGR4amtEVExIZFdoM1U?oc=5",
-     "via": "Googleニュース「声優」",
+     "via": "Googleニュース「アニメ」",
      "syndicated": true
     }
    ]
@@ -13077,6 +13292,13 @@
      "name": "映画ナタリー（Yahoo!ニュース エンタメ）",
      "sourceId": "yahoo-ent",
      "link": "https://news.yahoo.co.jp/articles/ad537c0a10a3375c90df8fe6b32c157ce100e2c8?source=rss",
+     "syndicated": true
+    },
+    {
+     "name": "映画ナタリー（Yahoo!ニュース）",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15VFVLV3NFdmZ5SGo3Y0ZnR0xCUVVXQXpMUUlBRm5ZdnkwcDlFdGcxdTVBUWZqQjdKMV9ac1owb3dnSDdvLUVGZ3hHVmhNZFdNbHBxb0tSRndpSEVoMm8zeDNlc09sNkJIVG56WE53bm1pbklaVVBxa3dyZlRDUEE?oc=5",
+     "via": "Googleニュース「アニメ」",
      "syndicated": true
     }
    ]
@@ -13795,9 +14017,9 @@
     },
     {
      "name": "シネマトゥデイ（Yahoo!ニュース）",
-     "sourceId": "gnews-tvanime",
+     "sourceId": "gnews-anime",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EU0RHcEFJSVRYZ2dHemFmUGZjT0VyZlczNUV3WklvNHVPNEFiN3hiTHdmODB4N2x5UTJkZ1V5c0g5Zm9BS21rOFFpd0Y3bGJ1NVlGc0kzYmZEUFBwdmtzSHQ4VktSY1RXVWU3MzNGdTlCOWxMSE53Z0M1bG05SUU?oc=5",
-     "via": "Googleニュース「TVアニメ 放送」",
+     "via": "Googleニュース「アニメ」",
      "syndicated": true
     }
    ]
@@ -15534,6 +15756,13 @@
      "sourceId": "gnews-movie",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yX003ejlXX29hdWNad3J2Ykd2QjFJSTFfWTNheXZTRm51ajRwTFdMTjBFUThWYVBvdWotSFNQTEY1cmJ5LTZEX3ZiSGZFOUljS3NoVXItVEVPVmlDZkRPUU5FbUtabE1RSTMw?oc=5",
      "via": "Googleニュース「劇場版 アニメ」"
+    },
+    {
+     "name": "MANTANWEB（Yahoo!ニュース）",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05aGlzUlhTMWd2dzBkcXZ0RENXNGcydVp3QVg5Qk04U2ZGeGNIYlhsTVV5MVl6UXBuQTBDeEdsc09NN1Y2QWluUEFSTDBoSVkyNTVueUlWejNsNTNwaENGM0F2SUVHS0xPX1EtczFRNnFuMXZGWGJQcHJJS0lEYlk?oc=5",
+     "via": "Googleニュース「アニメ」",
+     "syndicated": true
     }
    ]
   },
@@ -15885,7 +16114,7 @@
    "title": "TVアニメ『ダンダダン』第3期が2027年7月放送決定！口裂け女カシマレイコが迫るキービジュアル公開",
    "summary": "TVアニメ『ダンダダン』第3期キービジュアル 第3期のキービジュアルでは、神越市に潜む都市伝説・口裂け女のカシマレイコが画面の中央に大きく構えています。彼女が手にした鏡に向かって、モモ、オカルン、そして“怪獣スーツ”から顔をのぞかせるバモラ…",
    "link": "https://nijimen.kusuguru.co.jp/topics/691065",
-   "pubDate": "2026-12-20T05:12:16.000Z",
+   "pubDate": "2026-12-20T05:12:00.000Z",
    "firstSeen": "2026-12-20T05:18:04.579Z",
    "image": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/12/9156ab5926cf4fc59f66c0a94485811c.jpg",
    "source": "にじめん",
@@ -17086,6 +17315,12 @@
      "name": "マイナビニュース",
      "sourceId": "gnews-tvanime",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmQmUzWWFtNjlxWk9lZG9jejUzM2YzUkhwVzhUdWozSmNGR2V4b0N4LThRQk1ycmhYOXdPcFZpUzQtcnFhZGNsSUd1cXhJS29GMFJfMFZqMG9KSFQ4?oc=5",
+     "via": "Googleニュース「TVアニメ 放送」"
+    },
+    {
+     "name": "アットエス",
+     "sourceId": "gnews-tvanime",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcEtpSDhXUFMwalFnUWtSRGtxTGhuMTdZekNoNy04ZUk1UC1ZQ29wcVhhMUVUb1F1UFpnRWpKTE5RdF9qZHFJcXg2Vml5SFNFTHFuNWpQMEFIcjdPVm1GOWFSS21SVFpxTFBnR1p6OGVyS0VscWI1cV9nRkVJc0lpSkl4LThPQy1o?oc=5",
      "via": "Googleニュース「TVアニメ 放送」"
     },
     {
@@ -18752,9 +18987,9 @@
     },
     {
      "name": "オリコン（Yahoo!ニュース）",
-     "sourceId": "gnews-anime",
+     "sourceId": "gnews-tvanime",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yTW1VTmxSYjEwMzdxY0hMN2ppalJyYVV5V0trampyTGlFRjNXUFNzQkFiSk9YWFV2eEt6VXpYb3NKTUN3TXQ2X2tCWXQ0ckI4dUJUai13d3JlZGNxR2NQa29BZVJPZXVXTjJsZnp4aWpVWG5qUHJlQnlpNURVNnM?oc=5",
-     "via": "Googleニュース「アニメ」",
+     "via": "Googleニュース「TVアニメ 放送」",
      "syndicated": true
     },
     {
@@ -24840,6 +25075,12 @@
      "via": "Googleニュース「劇場版 アニメ」"
     },
     {
+     "name": "AppBank",
+     "sourceId": "gnews-movie",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KUHFYZzlkVE12Y3V4NjdNNHdxbWtSWUNXWVBQbk5vUGd2M2NSZDhFVUJubXZwQ0FsSjBRMVBQOUl6YmFjblY4Zk5hTEJGMUszbEQySF9jOS1WTHZVZTh4U2VLeHlReFZCRWc?oc=5",
+     "via": "Googleニュース「劇場版 アニメ」"
+    },
+    {
      "name": "オリコン（Yahoo!ニュース エンタメ）",
      "sourceId": "yahoo-ent",
      "link": "https://news.yahoo.co.jp/articles/94270dd0c575421e87be54549683836094817e9e?source=rss",
@@ -26641,9 +26882,9 @@
     },
     {
      "name": "オリコン（Yahoo!ニュース）",
-     "sourceId": "gnews-tvanime",
+     "sourceId": "gnews-movie",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNSU83R1poVWsySlBSZ2VSXzBwbHROYWNsMFVHa2pIOVdZVW1PWDFUaWdVWG5hOFIyQUh2OHpXSEItQnZkdE5yLWtNSFhXdFNqZmRQT19LQUFNOG1uY18xWEd3YjFnalN4VlVPNW5ZUVBxOEdMV3NCcTVxV09Lcjg?oc=5",
-     "via": "Googleニュース「TVアニメ 放送」",
+     "via": "Googleニュース「劇場版 アニメ」",
      "syndicated": true
     }
    ]
@@ -27959,6 +28200,32 @@
      "name": "MANTANWEB（Yahoo!ニュース）",
      "sourceId": "gnews-anime",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00MHhPa3FNM29aN1hYeEpQcWZFbHNuSTQxMlJ0ZnhVc2gzLVZ1SEoxWGQ1RkxvX0V2QVRDeEVQRERFR0dmSjVZZjZNWDZaUDRlWkIwYnc0dkhQR05xMEVUdnlPX1BIeHQzSFZja0R6V1BaWmRlYkF1QnAtWnJCUms?oc=5",
+     "via": "Googleニュース「アニメ」",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "日本人女性のアニメ風「猫口」が話題、欧米のネットユーザーからは反発も―中国メディア",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1hV1R4VHpzaHhBMDhXZnFHY0g3RTJjdmVRb0Z0Q2RPVlhPQlVhaC1Ka3FudC15ZlloOFV5Nm5RWWhfVDJQWEQ0b0ZXZXhTOGRlZHgyMg?oc=5",
+   "pubDate": "2026-12-19T04:03:11.000Z",
+   "firstSeen": "2026-12-20T13:20:42.685Z",
+   "image": null,
+   "source": "ニコニコニュース",
+   "sourceId": "gnews-anime",
+   "syndicated": true,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ニコニコニュース",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1hV1R4VHpzaHhBMDhXZnFHY0g3RTJjdmVRb0Z0Q2RPVlhPQlVhaC1Ka3FudC15ZlloOFV5Nm5RWWhfVDJQWEQ0b0ZXZXhTOGRlZHgyMg?oc=5",
      "via": "Googleニュース「アニメ」",
      "syndicated": true
     }
@@ -123564,6 +123831,18 @@
      "via": "Googleニュース「アニメ」"
     },
     {
+     "name": "映画.com",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5raEV4a1M0OXcwX3l3dGRKY1J6dGVkTG14RFVXcHN2NlMyMGhTbGlXbWRhS0pBNS1WQ2EzVFVlWGRmNENCTVRxU3R3?oc=5",
+     "via": "Googleニュース「アニメ」"
+    },
+    {
+     "name": "映画.com（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/0e3808a25bd7adc6e6958f0d7d00331c74dde692?source=rss",
+     "syndicated": true
+    },
+    {
      "name": "ニコニコニュース",
      "sourceId": "gnews-tvanime",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE52S3hoR3NqTmtzdUJqY3hkN1JIcVZvWGJia2tJb3NnZzdITDlrNmlwa3pjeW1Ld0tLVEljOEp1ZWpTY093eC0zMG9leElsVExQazRNQ2F3cmRHYUZyTXZsbVduWTBsR0ZmeFY5bG4tMUZjRms?oc=5",
@@ -198599,197 +198878,6 @@
      "sourceId": "yahoo-ent",
      "link": "https://news.yahoo.co.jp/articles/18a72ea730438eb1ba3b942e3a1a889febd1367e?source=rss",
      "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "The Ramparts of Ice Season 2 ‒ Episode 24",
-   "summary": "I'm not against Koyuki and Minato getting together at all, but I can't be the only one that thinks it's way too soon for this to happen righ…",
-   "link": "https://www.animenewsnetwork.com/review/the-ramparts-of-ice-season-2/episode-24/.244506",
-   "pubDate": "2026-12-05T18:30:00.000Z",
-   "firstSeen": "2026-12-05T19:17:56.399Z",
-   "image": null,
-   "source": "Anime News Network",
-   "sourceId": "ann",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "new"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Anime News Network",
-     "sourceId": "ann",
-     "link": "https://www.animenewsnetwork.com/review/the-ramparts-of-ice-season-2/episode-24/.244506"
-    }
-   ]
-  },
-  {
-   "title": "MURCIELAGO-ムルシエラゴ-：“劇薬級”のキャラ集結！ テレビアニメPV＆ビジュアル公開 大森日雅、大地葉出演",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHVmFNbTd0djlaZE85ZllBcVpDX3FfLVdKUFhaRnNKQXhBUDVvYU9KX19NRlZtOGJNXzJxNWlZdVFqTENvUl9rNTBldUtSLTdZYWdMTmxwREwwX3BKM2Utb2dabGFuUWR3b3RJ?oc=5",
-   "pubDate": "2026-12-05T18:30:00.000Z",
-   "firstSeen": "2026-12-05T21:17:53.353Z",
-   "image": null,
-   "source": "Mantan Web",
-   "sourceId": "gnews-anime",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 12,
-   "categories": [
-    "visual",
-    "cast"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Mantan Web",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHVmFNbTd0djlaZE85ZllBcVpDX3FfLVdKUFhaRnNKQXhBUDVvYU9KX19NRlZtOGJNXzJxNWlZdVFqTENvUl9rNTBldUtSLTdZYWdMTmxwREwwX3BKM2Utb2dabGFuUWR3b3RJ?oc=5",
-     "via": "Googleニュース「アニメ」"
-    },
-    {
-     "name": "Yahoo!ニュース",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNTFFXMFlMbFNsLUlNazkwaGNKUV9LQ2pxbnIwanFiSEk4V2x1QzZPaVlONWF0RjFHWFNZVTN1MVpSS25jNVZpVFYzSFlmdXdid01sbDJWOEE4M3pXMkNZSXNOalQ2TjZkTzdPTDN5WVByWkJ3TVhaS29naTBObjg?oc=5",
-     "via": "Googleニュース「アニメ」",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "冬アニメ『MURCIÉLAGO-ムルシエラゴ-』メインPV解禁、追加声優に大森日雅・大地葉",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWUGg4R3JNZThDdWdmdVJseFAtZmtWUFo4c3NtQ2JXMmxUdjBxNEk4aU1xYWNvVkhIazFNTTJYSUVJR1JyNFJRUFNxNk03b05nRkw0RHNjbTBFNk9tUkhTSENNejd6Vjc4Q1pr?oc=5",
-   "pubDate": "2026-12-05T18:30:00.000Z",
-   "firstSeen": "2026-12-06T12:17:54.749Z",
-   "image": null,
-   "source": "アニメイトタイムズ",
-   "sourceId": "gnews-seiyu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 16,
-   "categories": [
-    "visual",
-    "cast"
-   ],
-   "works": [
-    "MURCIÉLAGO-ムルシエラゴ-"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "アニメイトタイムズ",
-     "sourceId": "gnews-seiyu",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWUGg4R3JNZThDdWdmdVJseFAtZmtWUFo4c3NtQ2JXMmxUdjBxNEk4aU1xYWNvVkhIazFNTTJYSUVJR1JyNFJRUFNxNk03b05nRkw0RHNjbTBFNk9tUkhTSENNejd6Vjc4Q1pr?oc=5",
-     "via": "Googleニュース「声優」"
-    }
-   ]
-  },
-  {
-   "title": "メダリスト 2025年放送 score10 夜に吠える｜アニメ／ヒーロー｜見逃し無料配信はTVer！人気の動画見放題",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1KMGotTGZzTURYVVczN3RkOWFuTFNib2tXRFJRZkZIeEs1OS1LOTFBVkFwaEV5a21xWkg0S1pWd2Y5d0lDYVJ0Nnpudw?oc=5",
-   "pubDate": "2026-12-05T18:19:36.000Z",
-   "firstSeen": "2026-12-05T19:17:56.399Z",
-   "image": null,
-   "source": "TVer",
-   "sourceId": "gnews-anime",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 6,
-   "categories": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "TVer",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1KMGotTGZzTURYVVczN3RkOWFuTFNib2tXRFJRZkZIeEs1OS1LOTFBVkFwaEV5a21xWkg0S1pWd2Y5d0lDYVJ0Nnpudw?oc=5",
-     "via": "Googleニュース「アニメ」"
-    }
-   ]
-  },
-  {
-   "title": "Pokémon Brings Back Mewtwo and More With 6 Legendary $50 Releases",
-   "summary": "Pokémon fans can now bring home six of the most iconic legendary Pokémon of all time as the first entries in a brand-new official line of co…",
-   "link": "https://www.cbr.com/pokemon-mewtwo-legendary-discoveries-figures/",
-   "pubDate": "2026-12-05T17:00:12.000Z",
-   "firstSeen": "2026-12-05T17:17:53.724Z",
-   "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/01/angry-mewtwo.jpg",
-   "source": "CBR Anime News",
-   "sourceId": "cbr-anime",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "CBR Anime News",
-     "sourceId": "cbr-anime",
-     "link": "https://www.cbr.com/pokemon-mewtwo-legendary-discoveries-figures/"
-    }
-   ]
-  },
-  {
-   "title": "That Time I Got Reincarnated as a Slime Season 4 Episodes 85-96 Anime Review",
-   "summary": "Not only is this the best arc of the series so far, but it also makes many of the weaker arcs better in retrospect.",
-   "link": "https://www.animenewsnetwork.com/review/that-time-i-got-reincarnated-as-a-slime-season-4-episodes-85-96/anime/.243963",
-   "pubDate": "2026-12-05T17:00:00.000Z",
-   "firstSeen": "2026-12-05T17:17:53.724Z",
-   "image": null,
-   "source": "Anime News Network",
-   "sourceId": "ann",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 8,
-   "categories": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Anime News Network",
-     "sourceId": "ann",
-     "link": "https://www.animenewsnetwork.com/review/that-time-i-got-reincarnated-as-a-slime-season-4-episodes-85-96/anime/.243963"
-    }
-   ]
-  },
-  {
-   "title": "【鳴潮】アンナはいつ実装される？｜性能・声優",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1EOGRnMEhGQ3cyN0pwTW5QRjJ2NHRGZld5NlFFOEpONlRiQ0F6dFFMYUxVb05TX2d6bmh1X0pudnF5M1ZKeVB4cldNcnQ1cGlwa000?oc=5",
-   "pubDate": "2026-12-05T16:53:26.000Z",
-   "firstSeen": "2026-12-06T09:17:55.749Z",
-   "image": null,
-   "source": "GameWith",
-   "sourceId": "gnews-seiyu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "cast"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GameWith",
-     "sourceId": "gnews-seiyu",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1EOGRnMEhGQ3cyN0pwTW5QRjJ2NHRGZld5NlFFOEpONlRiQ0F6dFFMYUxVb05TX2d6bmh1X0pudnF5M1ZKeVB4cldNcnQ1cGlwa000?oc=5",
-     "via": "Googleニュース「声優」"
     }
    ]
   }
