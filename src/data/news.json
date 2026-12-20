@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-20T11:18:53.486Z",
+ "generatedAt": "2026-12-20T12:18:55.002Z",
  "count": 6000,
  "dedupe": {
   "exact": 5946,
-  "syndicated": 678,
+  "syndicated": 679,
   "similar": 892,
-  "syndicatedTotal": 7055,
+  "syndicatedTotal": 7047,
   "syndicatedLeft": 1212
  },
  "calendar": [
@@ -4236,6 +4236,23 @@
    "categories": [
     "event",
     "goods"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-25",
+   "precision": "day",
+   "verb": "stream",
+   "label": "配信",
+   "work": "地雷なんですか?地原さん",
+   "title": "TVアニメ『地雷なんですか？地原さん』地原 舞音楽プロジェクト第6弾！6th Digital Single「さよならプリンセス」が12月25日に配信決定！",
+   "link": "https://www.lisani.jp/0000324725/",
+   "source": "リスアニ！",
+   "sources": 1,
+   "categories": [
+    "new",
+    "broadcast"
    ],
    "platforms": [],
    "spoiler": false
@@ -9885,7 +9902,7 @@
    "title": "『劇場版ハイキュー!! VS 小さな巨人』2027年6月4日公開決定！日向と星海が激突するティザーPV解禁",
    "link": "https://nijimen.kusuguru.co.jp/topics/691055",
    "source": "にじめん",
-   "sources": 9,
+   "sources": 10,
    "categories": [
     "visual",
     "movie",
@@ -10073,7 +10090,7 @@
    "title": "「ダークギャザリング」第2期は来年7月放送、PV公開 神社のおじさん役は石田彰（コメントあり / 動画あり）",
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA5VGRzc0ViVWF3RGszY2VsVU1GNGFuYXpnZVg2MmhCLUtJUHUwdG9mbDVkeUl5enM2eEduZklfQjNBS2NMZURVVUxmQWk?oc=5",
    "source": "コミックナタリー",
-   "sources": 6,
+   "sources": 8,
    "categories": [
     "new",
     "visual"
@@ -10288,11 +10305,27 @@
    "title": "アニメ『ウィッチウォッチ』第2期が2027年10月放送決定！",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aVFU1ZTZLVlRKUWQ5ckpTVEp1d0drejE5YWxzWWZadUd5RC1MZW1XRUVnZzlFNUNqWUtBeWlaQnZhbGFPc0YycW1MenVuVF9JaG9OLVlsaGRldw?oc=5",
    "source": "電撃オンライン",
-   "sources": 8,
+   "sources": 9,
    "categories": [
     "new",
     "broadcast",
     "visual"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2027-10",
+   "precision": "month",
+   "verb": "broadcast",
+   "label": "放送",
+   "work": "SPY×FAMILY",
+   "title": "TVアニメ『SPY×FAMILY』Season 4が2027年10月放送決定！テレ東系列他でフォージャー家に再会",
+   "link": "https://nijimen.kusuguru.co.jp/topics/691314",
+   "source": "にじめん",
+   "sources": 3,
+   "categories": [
+    "broadcast"
    ],
    "platforms": [],
    "spoiler": false
@@ -10330,22 +10363,6 @@
    "categories": [
     "broadcast",
     "visual"
-   ],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
-   "date": "2027-10",
-   "precision": "month",
-   "verb": "broadcast",
-   "label": "放送",
-   "work": "SPY×FAMILY",
-   "title": "TVアニメ『SPY×FAMILY』Season 4が2027年10月放送決定！テレ東系列他でフォージャー家に再会",
-   "link": "https://nijimen.kusuguru.co.jp/topics/691314",
-   "source": "にじめん",
-   "sources": 2,
-   "categories": [
-    "broadcast"
    ],
    "platforms": [],
    "spoiler": false
@@ -10456,8 +10473,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 766,
-   "accepted": 766
+   "archived": 765,
+   "accepted": 765
   },
   {
    "id": "lisani",
@@ -10500,8 +10517,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 2014,
-   "accepted": 784
+   "archived": 2011,
+   "accepted": 782
   },
   {
    "id": "gnews-anime",
@@ -10511,8 +10528,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 4843,
-   "accepted": 4606
+   "archived": 4838,
+   "accepted": 4601
   },
   {
    "id": "gnews-tvanime",
@@ -10522,8 +10539,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1936,
-   "accepted": 1864
+   "archived": 1937,
+   "accepted": 1865
   },
   {
    "id": "gnews-movie",
@@ -10533,8 +10550,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1361,
-   "accepted": 1254
+   "archived": 1358,
+   "accepted": 1253
   },
   {
    "id": "gnews-seiyu",
@@ -10544,8 +10561,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 2778,
-   "accepted": 2517
+   "archived": 2779,
+   "accepted": 2519
   },
   {
    "id": "natalie-eiga",
@@ -10555,7 +10572,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 972,
+   "archived": 973,
    "accepted": 145
   },
   {
@@ -10566,8 +10583,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1713,
-   "accepted": 828
+   "archived": 1711,
+   "accepted": 825
   },
   {
    "id": "4gamer",
@@ -10577,8 +10594,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1252,
-   "accepted": 103
+   "archived": 1245,
+   "accepted": 102
   },
   {
    "id": "denfaminico",
@@ -10588,8 +10605,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1209,
-   "accepted": 289
+   "archived": 1207,
+   "accepted": 286
   },
   {
    "id": "gamespark",
@@ -10599,7 +10616,7 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1215,
+   "archived": 1213,
    "accepted": 81
   },
   {
@@ -10622,7 +10639,7 @@
    "error": null,
    "fetched": 50,
    "archived": 30090,
-   "accepted": 3468
+   "accepted": 3459
   },
   {
    "id": "prtimes",
@@ -10632,7 +10649,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 27298,
+   "archived": 27271,
    "accepted": 529
   },
   {
@@ -10643,8 +10660,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 607,
-   "accepted": 607
+   "archived": 606,
+   "accepted": 606
   },
   {
    "id": "mal",
@@ -10670,6 +10687,161 @@
   }
  ],
  "items": [
+  {
+   "title": "TVアニメ『地雷なんですか？地原さん』地原 舞音楽プロジェクト第6弾！6th Digital Single「さよならプリンセス」が12月25日に配信決定！",
+   "summary": "2027年1月より放送されるTVアニメ『地雷なんですか？地原さん』に先駆けて始動した、 地原 舞(...",
+   "link": "https://www.lisani.jp/0000324725/",
+   "pubDate": "2026-12-20T12:00:54.000Z",
+   "firstSeen": "2026-12-20T12:18:02.521Z",
+   "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612201800-yh-007.jpg",
+   "source": "リスアニ！",
+   "sourceId": "lisani",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 18,
+   "categories": [
+    "new",
+    "broadcast"
+   ],
+   "works": [
+    "地雷なんですか?地原さん",
+    "さよならプリンセス"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "リスアニ！",
+     "sourceId": "lisani",
+     "link": "https://www.lisani.jp/0000324725/"
+    }
+   ]
+  },
+  {
+   "title": "「ブラッククローバー」2nd Season、最恐バトルビジュアル最終弾はヤミ＆ナハト！ルチフェロとの決戦に挑む二人",
+   "summary": "「ブラッククローバー」2nd Season『最恐バトルビジュアル』第4弾はヤミ＆ナハト 2nd Seasonの激しいバトルシーンを切り取ってきた『最恐バトルビジュアル』企画が、この第4弾でラストを迎えます。最後に選ばれたのは、放送されたばか…",
+   "link": "https://nijimen.kusuguru.co.jp/topics/691322",
+   "pubDate": "2026-12-20T11:52:40.000Z",
+   "firstSeen": "2026-12-20T12:18:02.521Z",
+   "image": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/12/5881cf22164f4f689f4375c5469ce815.jpg",
+   "source": "にじめん",
+   "sourceId": "nijimen",
+   "syndicated": false,
+   "kind": "general",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "にじめん",
+     "sourceId": "nijimen",
+     "link": "https://nijimen.kusuguru.co.jp/topics/691322"
+    }
+   ]
+  },
+  {
+   "title": "TVアニメ『ダークギャザリング』京都・弑逆桔梗編が2027年7月放送決定！ティザーPVも公開",
+   "summary": "TVアニメ『ダークギャザリング』京都・弑逆桔梗編は2027年7月スタート 放送が決まった「京都・弑逆桔梗編」は、TVアニメ『ダークギャザリング』の第2期にあたるシリーズです。原作は集英社『ジャンプSQ.』連載の近藤憲一先生による漫画で、アニ…",
+   "link": "https://nijimen.kusuguru.co.jp/topics/691318",
+   "pubDate": "2026-12-20T11:45:24.000Z",
+   "firstSeen": "2026-12-20T12:18:02.521Z",
+   "image": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/12/9fd67cacf2e54821a655b98def6711eb.jpg",
+   "source": "にじめん",
+   "sourceId": "nijimen",
+   "syndicated": false,
+   "kind": "general",
+   "lang": "ja",
+   "score": 30,
+   "categories": [
+    "new",
+    "broadcast",
+    "visual",
+    "media"
+   ],
+   "works": [
+    "ダークギャザリング"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "にじめん",
+     "sourceId": "nijimen",
+     "link": "https://nijimen.kusuguru.co.jp/topics/691318"
+    },
+    {
+     "name": "ニコニコニュース",
+     "sourceId": "gnews-tvanime",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wQTZGNFRZaFN3R0xRSXg2dmdhNlUtVnd6VnBoZGJ1bVNNWWN0bVZJVXRJN3V3aFNndjUzcDJyVlRhVjV4V1JLNDd0VzFfNHpBVURDN0t5VTZqRUNFQjZtYjhIMXZXbXB1eEQwRi1ORmRtVUE?oc=5",
+     "via": "Googleニュース「TVアニメ 放送」",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "「どこから出してるんだ…」 実は声優の芝居だったアニメ効果音 「脳がバグる」と反響(マグミクス)",
+   "summary": "ときに声優は、耳を疑うような演技で視聴者を驚かせることがあります。たとえば『進撃の巨人』で「エレン・イェーガー」が巨人化した際にあげる雄たけびは、音声加工を施したものではなく、担当声優の梶裕貴さんが「",
+   "link": "https://news.yahoo.co.jp/articles/f0e682bdb49185b20e7772dfe9822a492004c932?source=rss",
+   "pubDate": "2026-12-20T11:40:00.000Z",
+   "firstSeen": "2026-12-20T12:18:02.521Z",
+   "image": null,
+   "source": "マグミクス（Yahoo!ニュース エンタメ）",
+   "sourceId": "yahoo-ent",
+   "syndicated": true,
+   "kind": "general",
+   "lang": "ja",
+   "score": 12,
+   "categories": [
+    "cast"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "マグミクス（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/f0e682bdb49185b20e7772dfe9822a492004c932?source=rss",
+     "syndicated": true
+    },
+    {
+     "name": "マグミクス（Yahoo!ニュース）",
+     "sourceId": "gnews-seiyu",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SUnhDZGlZUTU1Vm00WmR4Z2R0eV9pUnNsb2F3YTlFT1BkbHVWWUV0bmIwcmdXQ2M4OVJ1TGhRQWY1YjY5ZWMwVXJJamRpQmFjUFI1ZkYwUHZ0YUJfckd1bWdIVnlIOTFfUDFHdWx3ZjVES2E2WmM5S2djcWhER1U?oc=5",
+     "via": "Googleニュース「声優」",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "アニメ『スラムダンク』全101話がABEMAで無料放送決定！",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52dl9Ea2xKSEtZTURMOUl5UTFkLW5kbkt2ejdKNnZCa3RuSG11WnFYT2hIZEdKbkRaWUhURmhDcFdxazFzalhIMW53NHY2aFFkeWNFOFcteUVhUQ?oc=5",
+   "pubDate": "2026-12-20T11:20:00.000Z",
+   "firstSeen": "2026-12-20T12:18:02.521Z",
+   "image": null,
+   "source": "電撃オンライン",
+   "sourceId": "gnews-anime",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "broadcast"
+   ],
+   "works": [
+    "スラムダンク"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電撃オンライン",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52dl9Ea2xKSEtZTURMOUl5UTFkLW5kbkt2ejdKNnZCa3RuSG11WnFYT2hIZEdKbkRaWUhURmhDcFdxazFzalhIMW53NHY2aFFkeWNFOFcteUVhUQ?oc=5",
+     "via": "Googleニュース「アニメ」"
+    }
+   ]
+  },
   {
    "title": "映画「ONE PIECE」最新作、公開日は来年8月6日(中日スポーツ)",
    "summary": "映画「ONE PIECE FILM GOD VALLEY」が2027年8月6日に公開されることが20日、千葉・幕張メッセで行われた「ジャンプフェスタ2027」で発表された。 週刊少年ジャンプで連載が続",
@@ -10726,6 +10898,13 @@
      "name": "にじめん",
      "sourceId": "nijimen",
      "link": "https://nijimen.kusuguru.co.jp/topics/691314"
+    },
+    {
+     "name": "ニコニコニュース",
+     "sourceId": "gnews-tvanime",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pUFZjaG9xdGJHcUItQzBNVDctbmEzUjBnTlJpNFdnS19tM3ltdjl3WlBBUEF2Ri1uNGFnRzBwdjROWWNwUUxZT2xiNW41TmlQRnJkRVpjN0o0MTdVNGlIQ1NQSHY4V3lKamRrd2JDeFRBNEFIMWc?oc=5",
+     "via": "Googleニュース「TVアニメ 放送」",
+     "syndicated": true
     }
    ]
   },
@@ -10885,16 +11064,16 @@
    ]
   },
   {
-   "title": "「転生魔女は滅びを告げる」27年にTVアニメ化 ティザービジュアル、メインスタッフ発表(映画.com)",
-   "summary": "柚原テイル氏のライトノベル「転生魔女は滅びを告げる」が2027年にテレビアニメ化されることが決まり、ティザービジュアル、メインスタッフが発表された。さらに、原作者・柚原氏とコミカライズを手がけるsor",
-   "link": "https://news.yahoo.co.jp/articles/710ce776628993ab70fcdc7c3084865846f00c3b?source=rss",
+   "title": "「転生魔女は滅びを告げる」27年にTVアニメ化 ティザービジュアル、メインスタッフ発表",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5QM1hGX25ycnJSV0tTWlZYY2NhU3lKT3BhVVBuY2VvajRYbUVoWU9HQ3lpeUVtVV9WWXRLbFV1c09rX3pLb0VBQUxB?oc=5",
    "pubDate": "2026-12-20T11:00:00.000Z",
    "firstSeen": "2026-12-20T11:18:00.476Z",
    "image": null,
-   "source": "映画.com（Yahoo!ニュース エンタメ）",
-   "sourceId": "yahoo-ent",
-   "syndicated": true,
-   "kind": "general",
+   "source": "映画.com",
+   "sourceId": "gnews-anime",
+   "syndicated": false,
+   "kind": "aggregator",
    "lang": "ja",
    "score": 33,
    "categories": [
@@ -10906,6 +11085,12 @@
    "works": [],
    "spoiler": false,
    "sources": [
+    {
+     "name": "映画.com",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5QM1hGX25ycnJSV0tTWlZYY2NhU3lKT3BhVVBuY2VvajRYbUVoWU9HQ3lpeUVtVV9WWXRLbFV1c09rX3pLb0VBQUxB?oc=5",
+     "via": "Googleニュース「アニメ」"
+    },
     {
      "name": "映画.com（Yahoo!ニュース エンタメ）",
      "sourceId": "yahoo-ent",
@@ -13274,34 +13459,6 @@
    ]
   },
   {
-   "title": "高市政権批判を連投→アカウントが“スタッフ管理”に》エヴァ声優・緒方恵美のXめぐる対応に「当然の投稿をして来ただけ」反発も（SmartFLASH…",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tV0ppRGU1UUFrRVNpeGxaNjBYd0NGLTdqVUY1TnFEdkJ1WGR1UXd1cVY0VFhKTnY4RlZ6RGxUS3BQczU3V2dGVFg0azRFS1ZRTm9HV1RHam5lNjhxcEJIVkxWbnBUVUxGejhlaDI3VDF2RTR5TGZsdjlEVWxGT0U?oc=5",
-   "pubDate": "2026-12-20T07:30:48.000Z",
-   "firstSeen": "2026-12-20T08:17:59.304Z",
-   "image": null,
-   "source": "Yahoo!ニュース",
-   "sourceId": "gnews-seiyu",
-   "syndicated": true,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "cast"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Yahoo!ニュース",
-     "sourceId": "gnews-seiyu",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tV0ppRGU1UUFrRVNpeGxaNjBYd0NGLTdqVUY1TnFEdkJ1WGR1UXd1cVY0VFhKTnY4RlZ6RGxUS3BQczU3V2dGVFg0azRFS1ZRTm9HV1RHam5lNjhxcEJIVkxWbnBUVUxGejhlaDI3VDF2RTR5TGZsdjlEVWxGT0U?oc=5",
-     "via": "Googleニュース「声優」",
-     "syndicated": true
-    }
-   ]
-  },
-  {
    "title": "SUPER BEAVER、アニメ「あかね噺」第２期でオープニング＆エンディングのダブル主題歌決定！渋谷龍太のコメント全文",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43VkthTTdGNlltUG5XeGtBb1EzWlBjTlYtcGx4dGxSRnVud2dIS2FxQTlrQzBkTDItSENpUGRoSGZLdU9pellHQV9iNzhralVVaUdhb1gxTGRibmVGbW1hdUwxVlZtcVFYakNkZ2o2Q3VCajd6eFhGQ0hfRnlhQmM?oc=5",
@@ -13355,6 +13512,41 @@
      "name": "2026年12月20日掲載（ライブドアニュース）",
      "sourceId": "gnews-seiyu",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NLVNjZVMtLWtkSUtlNHdpSXp5VE1qYkZMZmZya2dMbkhzMlFlck1QWm9HS1hBbjZ5dXVuWmhwdndzOUNzSmJ0Rld2cGNWTG5rQ2gxdkhyclZMTUlTREE?oc=5",
+     "via": "Googleニュース「声優」",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "《高市政権批判を連投→アカウントが“スタッフ管理”に》エヴァ声優・緒方恵美のXめぐる対応に「当然の投稿をして来ただけ」反発も",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HRFZHYnlMa3o3VlhSbVNKUXhDRFNIek5ybkpSNUJiMDFxR3N1TDdxT3UzWGVNU0xjS1VFMjg0emRURUJ1MmZmX0NlRXJVejZhVkwwcU9LOEV6bWRrMVFZ?oc=5",
+   "pubDate": "2026-12-20T07:30:33.000Z",
+   "firstSeen": "2026-12-20T08:17:59.304Z",
+   "image": null,
+   "source": "ライブドアニュース",
+   "sourceId": "gnews-seiyu",
+   "syndicated": true,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "cast"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ライブドアニュース",
+     "sourceId": "gnews-seiyu",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HRFZHYnlMa3o3VlhSbVNKUXhDRFNIek5ybkpSNUJiMDFxR3N1TDdxT3UzWGVNU0xjS1VFMjg0emRURUJ1MmZmX0NlRXJVejZhVkwwcU9LOEV6bWRrMVFZ?oc=5",
+     "via": "Googleニュース「声優」",
+     "syndicated": true
+    },
+    {
+     "name": "Yahoo!ニュース",
+     "sourceId": "gnews-seiyu",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tV0ppRGU1UUFrRVNpeGxaNjBYd0NGLTdqVUY1TnFEdkJ1WGR1UXd1cVY0VFhKTnY4RlZ6RGxUS3BQczU3V2dGVFg0azRFS1ZRTm9HV1RHam5lNjhxcEJIVkxWbnBUVUxGejhlaDI3VDF2RTR5TGZsdjlEVWxGT0U?oc=5",
      "via": "Googleニュース「声優」",
      "syndicated": true
     }
@@ -13603,9 +13795,9 @@
     },
     {
      "name": "シネマトゥデイ（Yahoo!ニュース）",
-     "sourceId": "gnews-anime",
+     "sourceId": "gnews-tvanime",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EU0RHcEFJSVRYZ2dHemFmUGZjT0VyZlczNUV3WklvNHVPNEFiN3hiTHdmODB4N2x5UTJkZ1V5c0g5Zm9BS21rOFFpd0Y3bGJ1NVlGc0kzYmZEUFBwdmtzSHQ4VktSY1RXVWU3MzNGdTlCOWxMSE53Z0M1bG05SUU?oc=5",
-     "via": "Googleニュース「アニメ」",
+     "via": "Googleニュース「TVアニメ 放送」",
      "syndicated": true
     }
    ]
@@ -14347,6 +14539,33 @@
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qbTdpYUc2S1MxNFRTN2c5RXVUS2pMQWlPcFJ0SDRjMUh5RjJ1SDhfb0ZnVlhNZ2I1TmdCWFZQTXNfcXNySHVmMnd5bFdVQXVG?oc=5",
      "via": "Googleニュース「劇場版 アニメ」",
      "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "１１週連続１位！劇場版も大ヒット【中“毒”性ばつぐんアニメ】「どハマり」「油断してた」深夜アニメの一線を画した人気の理由",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1IN1NEaENUUUlXTV81MjZCN0YxM0pDX1lKaVVPZ21tbDdxamROd1RaNzhWOXBQbFNMVFJwT1AzczJtTUxrQ0F3XzdPUmVvNE0?oc=5",
+   "pubDate": "2026-12-20T06:35:00.000Z",
+   "firstSeen": "2026-12-20T12:18:02.521Z",
+   "image": null,
+   "source": "TRILL",
+   "sourceId": "gnews-movie",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 16,
+   "categories": [
+    "movie"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "TRILL",
+     "sourceId": "gnews-movie",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1IN1NEaENUUUlXTV81MjZCN0YxM0pDX1lKaVVPZ21tbDdxamROd1RaNzhWOXBQbFNMVFJwT1AzczJtTUxrQ0F3XzdPUmVvNE0?oc=5",
+     "via": "Googleニュース「劇場版 アニメ」"
     }
    ]
   },
@@ -15225,6 +15444,13 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nYkUtVHVjRmFwQ1pFelhSNE9hUUxualRIRVpSQ3ZhOGtmSGVMdXl0NXVZSVhWMlBZQXBlanZmaDU1dXRBcnYtR2h0a0lIaXZvU1pJcXMwMnVMTF9tbG1RMkNTSDV2eUJQbkxwUWlXVmtFbWhQYWdsdzJjWkRkM00?oc=5",
      "via": "Googleニュース「TVアニメ 放送」",
      "syndicated": true
+    },
+    {
+     "name": "ニコニコニュース",
+     "sourceId": "gnews-tvanime",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BNHNDZnVqbkRpSU9QZmFaQ1F1WHRlWGFGcWZNX0U4akprMmlRSjZQWWxWWmw0ejVLQzJENXRzeHk4aHlvSWVMaUtqWTZRM241akZLV0xkakhmTEV5WDhiNGpCbGtwR0czQjVwaHYtVEE1QjdxYXc?oc=5",
+     "via": "Googleニュース「TVアニメ 放送」",
+     "syndicated": true
     }
    ]
   },
@@ -15832,6 +16058,13 @@
      "name": "スポニチアネックス（Yahoo!ニュース エンタメ）",
      "sourceId": "yahoo-ent",
      "link": "https://news.yahoo.co.jp/articles/6bc1bfca5900c6ec85ce9aadaa550e723aef2d5b?source=rss",
+     "syndicated": true
+    },
+    {
+     "name": "スポニチアネックス（Yahoo!ニュース）",
+     "sourceId": "gnews-movie",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sanhocVh1cy13QW5QazQ0OUNoMkdKb09GcVprR3B2QmdMN2tFclhmaDhzZWVFTW1XV1VnVTJ5R09pQWFYdmRCNVVaeDJIZjFZVHJGVlBtU2NJVEZlR1RiZzFhcmxKZ2d1S2xrZXg3dzNYb0NnUVNuRkxoSUZndVU?oc=5",
+     "via": "Googleニュース「劇場版 アニメ」",
      "syndicated": true
     }
    ]
@@ -16857,9 +17090,9 @@
     },
     {
      "name": "Yahoo!ニュース",
-     "sourceId": "gnews-tvanime",
+     "sourceId": "gnews-anime",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pRW0xRnFvX1JYS2haS2ZjOXN3T2dZSk1fMnJXLXptRmtQZWp3Z2U4VFo5aWVLQ19ibVctOE1BR2hiVjN3Wm1NVDEtdEJ2SV9UeEs1djEtdjhWbnhUWWdzdnNPeS1PanRQVC1MWlZMTkNzQjlWRzNlaVBvaDEzN3c?oc=5",
-     "via": "Googleニュース「TVアニメ 放送」",
+     "via": "Googleニュース「アニメ」",
      "syndicated": true
     }
    ]
@@ -198557,164 +198790,6 @@
      "sourceId": "gnews-seiyu",
      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1EOGRnMEhGQ3cyN0pwTW5QRjJ2NHRGZld5NlFFOEpONlRiQ0F6dFFMYUxVb05TX2d6bmh1X0pudnF5M1ZKeVB4cldNcnQ1cGlwa000?oc=5",
      "via": "Googleニュース「声優」"
-    }
-   ]
-  },
-  {
-   "title": "The Apothecary Diaries Season 3 ‒ Episode 58",
-   "summary": "Maomao is present in the western capital as the princess of the La clan. To say that this annoys her may be understating the matter.",
-   "link": "https://www.animenewsnetwork.com/review/the-apothecary-diaries-season-3/episode-58/.244501",
-   "pubDate": "2026-12-05T15:30:00.000Z",
-   "firstSeen": "2026-12-05T16:17:56.315Z",
-   "image": null,
-   "source": "Anime News Network",
-   "sourceId": "ann",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "new"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Anime News Network",
-     "sourceId": "ann",
-     "link": "https://www.animenewsnetwork.com/review/the-apothecary-diaries-season-3/episode-58/.244501"
-    }
-   ]
-  },
-  {
-   "title": "ぼのぼの 2022年放送 第296話 クモモの姉ふたたび｜アニメ／ヒーロー｜見逃し無料配信はTVer！人気の動画見放題",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0xZmh3TV9abHk0Q3kxRWFVeFE1cmVSS1BrYkFUdVYxWU5DTjV5akdnVlpNLVNQSTNMd3FnVkxLUm9HVEdkV1E4a3BBMA?oc=5",
-   "pubDate": "2026-12-05T15:22:17.000Z",
-   "firstSeen": "2026-12-05T16:17:56.315Z",
-   "image": null,
-   "source": "TVer",
-   "sourceId": "gnews-anime",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 6,
-   "categories": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "TVer",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0xZmh3TV9abHk0Q3kxRWFVeFE1cmVSS1BrYkFUdVYxWU5DTjV5akdnVlpNLVNQSTNMd3FnVkxLUm9HVEdkV1E4a3BBMA?oc=5",
-     "via": "Googleニュース「アニメ」"
-    }
-   ]
-  },
-  {
-   "title": "【佐久間と梶裕貴、アフレコの予定が…!?】声優が教える喜怒哀楽の表現!田中の才能に一同爆笑!",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB6bGM2eGgta05Da1FETXVyNXhEMXk2dkFGbzNjTjJMdkp2SGtRcVB3LVBhN1htMkNEVlYwbnNXS2hteWttbUQ0WW5XYw?oc=5",
-   "pubDate": "2026-12-05T15:19:13.000Z",
-   "firstSeen": "2026-12-05T16:17:56.315Z",
-   "image": null,
-   "source": "TVer",
-   "sourceId": "gnews-seiyu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "cast"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "TVer",
-     "sourceId": "gnews-seiyu",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB6bGM2eGgta05Da1FETXVyNXhEMXk2dkFGbzNjTjJMdkp2SGtRcVB3LVBhN1htMkNEVlYwbnNXS2hteWttbUQ0WW5XYw?oc=5",
-     "via": "Googleニュース「声優」"
-    }
-   ]
-  },
-  {
-   "title": "Legendary '90s Magical Girl Anime Brings Back Its 3 Heroines With New Releases",
-   "summary": "Fans of CLAMP's magical girl Isekai series can now pre-order upcoming collectibles based on the classic Magic Knight Rayearth trio, plus Mok…",
-   "link": "https://www.cbr.com/magic-knight-rayearth-new-nendoroid-figures/",
-   "pubDate": "2026-12-05T15:00:12.000Z",
-   "firstSeen": "2026-12-05T15:17:52.973Z",
-   "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2020/11/magic-knight-rayearth.jpg",
-   "source": "CBR Anime News",
-   "sourceId": "cbr-anime",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 8,
-   "categories": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "CBR Anime News",
-     "sourceId": "cbr-anime",
-     "link": "https://www.cbr.com/magic-knight-rayearth-new-nendoroid-figures/"
-    }
-   ]
-  },
-  {
-   "title": "青いバラの勝負服をまとって♪ DOLK『ウマ娘 プリティーダービー』ライスシャワーのキャストドールがビジュアル初公開",
-   "summary": "DOLK『ウマ娘 プリティーダービー』ライスシャワー キャストドールの特徴 “みんなを幸せにしたい”という思いを胸に、ひたむきに走り続けるライスシャワー。そんな彼女を、関節を動かせるキャストドールとして立体化したのが今回のアイテムです。 キ…",
-   "link": "https://nijimen.kusuguru.co.jp/topics/678049",
-   "pubDate": "2026-12-05T14:48:58.000Z",
-   "firstSeen": "2026-12-05T15:17:52.973Z",
-   "image": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/12/b6def118749242af94ec006d417ba9ea.jpg",
-   "source": "にじめん",
-   "sourceId": "nijimen",
-   "syndicated": false,
-   "kind": "general",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "cast"
-   ],
-   "works": [
-    "ウマ娘 プリティーダービー"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "にじめん",
-     "sourceId": "nijimen",
-     "link": "https://nijimen.kusuguru.co.jp/topics/678049"
-    }
-   ]
-  },
-  {
-   "title": "『映画ちいかわ 人魚の島のひみつ』がTikTokトレンド大賞2026エンタメ部門賞（作品編）を受賞！授賞式にちいかわ・ハチワレ・うさぎが登場",
-   "summary": "『映画ちいかわ 人魚の島のひみつ』がTikTokトレンド大賞2026エンタメ部門賞（作品編）を受賞 エンタメ部門賞は、TikTokで多くの人を巻き込み、世代を問わず楽しまれたエンタメ作品に贈られる賞です。今回、その作品編に本作が選ばれました…",
-   "link": "https://nijimen.kusuguru.co.jp/topics/678042",
-   "pubDate": "2026-12-05T14:37:30.000Z",
-   "firstSeen": "2026-12-05T15:17:52.973Z",
-   "image": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/12/3df248b85c814bfeb35a6bbd318b59ba.jpg",
-   "source": "にじめん",
-   "sourceId": "nijimen",
-   "syndicated": false,
-   "kind": "general",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "movie"
-   ],
-   "works": [
-    "ちいかわ 人魚の島のひみつ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "にじめん",
-     "sourceId": "nijimen",
-     "link": "https://nijimen.kusuguru.co.jp/topics/678042"
     }
    ]
   }
