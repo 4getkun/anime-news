@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-23T23:01:13.647Z",
+ "generatedAt": "2026-12-23T23:19:01.252Z",
  "count": 6000,
  "dedupe": {
-  "exact": 6480,
+  "exact": 6482,
   "syndicated": 748,
   "similar": 955,
-  "syndicatedTotal": 7370,
-  "syndicatedLeft": 1197
+  "syndicatedTotal": 7373,
+  "syndicatedLeft": 1201
  },
  "calendar": [
   {
@@ -98,38 +98,6 @@
    "categories": [
     "event",
     "goods"
-   ],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
-   "date": "2026-12-10",
-   "precision": "day",
-   "verb": "event",
-   "label": "開催",
-   "work": "薬屋のひとりごと",
-   "title": "美しすぎる湯あみ後の壬氏様…！「薬屋のひとりごと」グルメからお風呂まで楽しめる極楽湯コラボ第2弾が本日12月10日より開催中",
-   "link": "https://animeanime.jp/article/2026/12/10/105500.html",
-   "source": "アニメ！アニメ！",
-   "sources": 2,
-   "categories": [
-    "goods"
-   ],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
-   "date": "2026-12-10",
-   "precision": "day",
-   "verb": "release",
-   "label": "発売",
-   "work": "999号室",
-   "title": "「999号室」PVで二宮和也がナレーションを担当、あらすじを紹介 本日2巻が発売（動画あり）",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE05QVl2SWE5TVVWRzdtOHV6c1dkY09wUTU3NnRlZ2EtSFY0ZzI5bE95R1ZWejQ5ejdfVGpTYy1LQVYtaGpzZmw1NTRNLXQ?oc=5",
-   "source": "コミックナタリー",
-   "sources": 2,
-   "categories": [
-    "visual"
    ],
    "platforms": [],
    "spoiler": false
@@ -4549,6 +4517,22 @@
    "precision": "month",
    "verb": "broadcast",
    "label": "放送",
+   "work": "モフサンド",
+   "title": "アニメ『モフサンド』テレ東「アニもり！」で1月放送開始 - 愛猫の写真募集も",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9iNlZMWmg4RHlMR2JDMVdaaUtGSi1zQU9ZaEJjSU5oUlNBNFJMYjJJOTE0RWc2YlIyVWRnUVFuSWZOWnhoYmhybUE0aUtWTG1FWDlPY0pEQXRaNFpL?oc=5",
+   "source": "マイナビニュース",
+   "sources": 1,
+   "categories": [
+    "broadcast"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2027-01",
+   "precision": "month",
+   "verb": "broadcast",
+   "label": "放送",
    "work": "美味しんぼ",
    "title": "35年ぶり続編『美味しんぼ』地上波はローカル月曜深夜2時…観るなら配信推奨？テレビより3日早く元日から先行(オタク総研)",
    "link": "https://news.yahoo.co.jp/articles/94b94bc2bb10290ea5d59050d229f4b18632c534?source=rss",
@@ -5271,6 +5255,22 @@
    "categories": [
     "broadcast",
     "game"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2027-01-06",
+   "precision": "day",
+   "verb": "stream",
+   "label": "配信",
+   "work": "幻想水滸伝",
+   "title": "梶浦由記によるソロプロジェクト、FictionJunctionの新曲「約束の場所」がアニメ『幻想水滸伝』２クール目オープニング主題歌に決定！1月6日より音源配信スタート！",
+   "link": "https://www.lisani.jp/0000324943/",
+   "source": "リスアニ！",
+   "sources": 1,
+   "categories": [
+    "music"
    ],
    "platforms": [],
    "spoiler": false
@@ -7614,7 +7614,7 @@
    "title": "『ghost／夜の果て』ベールに包まれていたストーリーが明らかに！ニケが“ゴースト”と呼ばれる理由とは？場面写真10点も解禁(MOVIE WALKER PRESS)",
    "link": "https://news.yahoo.co.jp/articles/80843f7a10dc8f874671dacb61d753df8ff07d86?source=rss",
    "source": "MOVIE WALKER PRESS（Yahoo!ニュース エンタメ）",
-   "sources": 2,
+   "sources": 1,
    "categories": [
     "cast"
    ],
@@ -10280,8 +10280,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1012,
-   "accepted": 1006
+   "archived": 1013,
+   "accepted": 1007
   },
   {
    "id": "natalie-comic",
@@ -10346,8 +10346,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 4926,
-   "accepted": 4715
+   "archived": 4925,
+   "accepted": 4714
   },
   {
    "id": "gnews-tvanime",
@@ -10357,8 +10357,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 2169,
-   "accepted": 2091
+   "archived": 2171,
+   "accepted": 2093
   },
   {
    "id": "gnews-movie",
@@ -10390,7 +10390,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1031,
+   "archived": 1033,
    "accepted": 177
   },
   {
@@ -10401,7 +10401,7 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1903,
+   "archived": 1905,
    "accepted": 923
   },
   {
@@ -10412,8 +10412,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1320,
-   "accepted": 116
+   "archived": 1322,
+   "accepted": 117
   },
   {
    "id": "denfaminico",
@@ -10423,8 +10423,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1276,
-   "accepted": 309
+   "archived": 1275,
+   "accepted": 308
   },
   {
    "id": "gamespark",
@@ -10456,8 +10456,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 30348,
-   "accepted": 3562
+   "archived": 30383,
+   "accepted": 3567
   },
   {
    "id": "prtimes",
@@ -10467,7 +10467,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 30168,
+   "archived": 30166,
    "accepted": 605
   },
   {
@@ -10478,8 +10478,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 700,
-   "accepted": 700
+   "archived": 701,
+   "accepted": 701
   },
   {
    "id": "mal",
@@ -10505,6 +10505,294 @@
   }
  ],
  "items": [
+  {
+   "title": "TVアニメ「mofusand」2027年1月10日にテレ東系でスタート 視聴者の愛猫写真を募集(コミックナタリー)",
+   "summary": "TVアニメ「mofusand」が、2027年1月10日にテレ東系6局ネット「アニもり！」枠で放送開始。この発表に合わせ、「SAME NYAN-The Beginning-」と題したキービジュアルと、ぢ",
+   "link": "https://news.yahoo.co.jp/articles/03448f09c757f2bf10d59f81f9d8bc4b0b59426d?source=rss",
+   "pubDate": "2026-12-23T23:15:10.000Z",
+   "firstSeen": "2026-12-23T23:18:03.853Z",
+   "image": null,
+   "source": "コミックナタリー（Yahoo!ニュース エンタメ）",
+   "sourceId": "yahoo-ent",
+   "syndicated": true,
+   "kind": "general",
+   "lang": "ja",
+   "score": 21,
+   "categories": [
+    "broadcast",
+    "visual"
+   ],
+   "works": [
+    "mofusand"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "コミックナタリー（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/03448f09c757f2bf10d59f81f9d8bc4b0b59426d?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "アニメ『モフサンド』テレ東「アニもり！」で1月放送開始 - 愛猫の写真募集も",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9iNlZMWmg4RHlMR2JDMVdaaUtGSi1zQU9ZaEJjSU5oUlNBNFJMYjJJOTE0RWc2YlIyVWRnUVFuSWZOWnhoYmhybUE0aUtWTG1FWDlPY0pEQXRaNFpL?oc=5",
+   "pubDate": "2026-12-23T23:15:00.000Z",
+   "firstSeen": "2026-12-23T23:18:03.853Z",
+   "image": null,
+   "source": "マイナビニュース",
+   "sourceId": "gnews-tvanime",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "broadcast"
+   ],
+   "works": [
+    "モフサンド"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "マイナビニュース",
+     "sourceId": "gnews-tvanime",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9iNlZMWmg4RHlMR2JDMVdaaUtGSi1zQU9ZaEJjSU5oUlNBNFJMYjJJOTE0RWc2YlIyVWRnUVFuSWZOWnhoYmhybUE0aUtWTG1FWDlPY0pEQXRaNFpL?oc=5",
+     "via": "Googleニュース「TVアニメ 放送」"
+    }
+   ]
+  },
+  {
+   "title": "【アニメ『mofusand』】2027年1月より「アニもり！」にて放送決定！ 「忘にゃん会」も配信",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9FWUR4MjRMMWlTYmJib2pmcHRmM3MzMnZjRUdUek9GbzcwQWRnYVl6NFpoQmdSLWxINzJpbllKRmRqLVh5NjFEdjFKcjhIYks3VnpoUmQ3aw?oc=5",
+   "pubDate": "2026-12-23T23:15:00.000Z",
+   "firstSeen": "2026-12-23T23:18:03.853Z",
+   "image": null,
+   "source": "アニメージュプラス",
+   "sourceId": "gnews-anime",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 15,
+   "categories": [
+    "broadcast",
+    "visual"
+   ],
+   "works": [
+    "mofusand"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "アニメージュプラス",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9FWUR4MjRMMWlTYmJib2pmcHRmM3MzMnZjRUdUek9GbzcwQWRnYVl6NFpoQmdSLWxINzJpbllKRmRqLVh5NjFEdjFKcjhIYks3VnpoUmQ3aw?oc=5",
+     "via": "Googleニュース「アニメ」"
+    },
+    {
+     "name": "アニメージュプラス（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/07a82b3a48197c403cd2d7683f434e9e22c8a3d6?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "配信見据え試されるコンテンツ力 「VIVANT」「ちいかわ」劇場版が大ヒット(産経新聞)",
+   "summary": "視聴者のテレビ離れが進む中、今年は国民的なスポーツの祭典を伝える番組などに注目が集まった。3月の「ワールド・ベースボール・クラシック（WBC）」は米動画配信大手のネットフリックスが独占配信し、放送が配",
+   "link": "https://news.yahoo.co.jp/articles/33ff1d927d32bc84bf21c1a64b9cf99c6ab1ea9a?source=rss",
+   "pubDate": "2026-12-23T23:11:39.000Z",
+   "firstSeen": "2026-12-23T23:18:03.853Z",
+   "image": null,
+   "source": "産経新聞（Yahoo!ニュース エンタメ）",
+   "sourceId": "yahoo-ent",
+   "syndicated": true,
+   "kind": "general",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "movie"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "産経新聞（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/33ff1d927d32bc84bf21c1a64b9cf99c6ab1ea9a?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "つい、太ももに目が…！アニメ『ニーア オートマタ』より、緊張感あふれる「2B/9S」が1/7スケールフィギュア化(インサイド)",
+   "summary": "CyberZは、フィギュアブランド「SHIBUYA SCRAMBLE FIGURE」より「NieR:Automata Ver1.1a 1/7スケールフィギュア 2B/9S」の予約を受付中です。【画像】",
+   "link": "https://news.yahoo.co.jp/articles/a96830835339203ef8c7cbe52b6bf2193efe28cd?source=rss",
+   "pubDate": "2026-12-23T23:10:03.000Z",
+   "firstSeen": "2026-12-23T23:18:03.853Z",
+   "image": null,
+   "source": "インサイド（Yahoo!ニュース エンタメ）",
+   "sourceId": "yahoo-ent",
+   "syndicated": true,
+   "kind": "general",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "goods"
+   ],
+   "works": [
+    "ニーア オートマタ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/a96830835339203ef8c7cbe52b6bf2193efe28cd?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "＜ドゥームズデイ＞「あまりに衝撃」「続編も既に待ち遠しい」国内外から反響続々 森川智之、中村悠一、梶裕貴…日本版声優も話題(WEBザテレビジョン)",
+   "summary": "12月18日に日米同時公開された映画「アベンジャーズ／ドゥームズデイ」が、公開から3日間で日本国内興行収入15億6699万円、観客動員数91万9923人を記録。前作「アベンジャーズ／エンドゲーム」(2",
+   "link": "https://news.yahoo.co.jp/articles/38133edfc2c6799854d841da19eb402d8789f181?source=rss",
+   "pubDate": "2026-12-23T23:10:00.000Z",
+   "firstSeen": "2026-12-23T23:18:03.853Z",
+   "image": null,
+   "source": "WEBザテレビジョン（Yahoo!ニュース エンタメ）",
+   "sourceId": "yahoo-ent",
+   "syndicated": true,
+   "kind": "general",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "new",
+    "cast",
+    "movie"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "WEBザテレビジョン（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/38133edfc2c6799854d841da19eb402d8789f181?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "梶浦由記によるソロプロジェクト、FictionJunctionの新曲「約束の場所」がアニメ『幻想水滸伝』２クール目オープニング主題歌に決定！1月6日より音源配信スタート！",
+   "summary": "アニメを中⼼とした劇伴⾳楽を⼿掛ける作曲家、梶浦由記のソロプロジェクト、FictionJunction...",
+   "link": "https://www.lisani.jp/0000324943/",
+   "pubDate": "2026-12-23T23:00:04.000Z",
+   "firstSeen": "2026-12-23T23:18:03.853Z",
+   "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612231800-yh-010.jpg",
+   "source": "リスアニ！",
+   "sourceId": "lisani",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 16,
+   "categories": [
+    "music"
+   ],
+   "works": [
+    "幻想水滸伝",
+    "約束の場所"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "リスアニ！",
+     "sourceId": "lisani",
+     "link": "https://www.lisani.jp/0000324943/"
+    }
+   ]
+  },
+  {
+   "title": "そうだ アニメ，見よう：第275回は年末年始の特別版。TYPE-MOON特番やMAPPA作品の72時間放送，物語シリーズ最新作「かれんオウガ」が登場",
+   "summary": "2026年も残すところあとわずか。年末年始はアニメファンにとって見逃せない番組が目白押しだ。「そうだアニメ，見よう」第275回では，大晦日の「TYPE-MOONProject大晦日TVスペシャル2026」をはじめ，BS12やABEMA，アニマックスなどで楽しめる注目のアニメ番組を…",
+   "link": "https://www.4gamer.net/games/338/G033856/20261222031/",
+   "pubDate": "2026-12-23T23:00:00.000Z",
+   "firstSeen": "2026-12-23T23:18:03.853Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "general",
+   "lang": "ja",
+   "score": 14,
+   "categories": [
+    "broadcast"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/338/G033856/20261222031/"
+    }
+   ]
+  },
+  {
+   "title": "The Darwin Incident Manga Ends With 13th Volume",
+   "summary": "Manga launched in 2020, inspired January 2026 TV anime",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-23/the-darwin-incident-manga-ends-with-13th-volume/.245157",
+   "pubDate": "2026-12-23T23:00:00.000Z",
+   "firstSeen": "2026-12-23T23:18:03.853Z",
+   "image": null,
+   "source": "Anime News Network",
+   "sourceId": "ann",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 8,
+   "categories": [
+    "media"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Anime News Network",
+     "sourceId": "ann",
+     "link": "https://www.animenewsnetwork.com/news/2026-12-23/the-darwin-incident-manga-ends-with-13th-volume/.245157"
+    }
+   ]
+  },
+  {
+   "title": "サカモト デイズ作者が描く呪術／ちいかわ 新特典にネットざわつく【12／23よく読まれたアニメ＆ゲームニュース】",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xR003ZkdoNGhsdndKVEkxZEVYdnZDYTRMVEMwWTJqVURlTzRBWUxmNWdkV2VSX3BpUWFEQ3dpdUV3ZDdqYnZIQTBrclFLbzh3?oc=5",
+   "pubDate": "2026-12-23T22:50:00.000Z",
+   "firstSeen": "2026-12-23T23:18:03.853Z",
+   "image": null,
+   "source": "オリコンニュース",
+   "sourceId": "gnews-anime",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "game"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "オリコンニュース",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xR003ZkdoNGhsdndKVEkxZEVYdnZDYTRMVEMwWTJqVURlTzRBWUxmNWdkV2VSX3BpUWFEQ3dpdUV3ZDdqYnZIQTBrclFLbzh3?oc=5",
+     "via": "Googleニュース「アニメ」"
+    }
+   ]
+  },
   {
    "title": "私服姿でも太ももバッチリ！『ブルアカ』より「ユウカ」が、ウェーブキャットのぬいぐるみを抱える可愛い姿でプライズ展開",
    "summary": "",
@@ -19560,22 +19848,30 @@
   {
    "title": "「ドラゴンボール」孫悟空VSジャッキー・チュンのフィギュアほか、「セル培養カプセルライト」など新作プライズ5アイテムが公開！",
    "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/23/193220.html",
+   "link": "https://animeanime.jp/article/2026/12/24/105911.html",
    "pubDate": "2026-12-23T06:00:03.000Z",
    "firstSeen": "2026-12-23T06:18:00.228Z",
    "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
+   "source": "アニメ！アニメ！",
+   "sourceId": "animeanime",
    "syndicated": false,
-   "kind": "general",
+   "kind": "specialist",
    "lang": "ja",
    "score": 4,
    "categories": [
     "goods"
    ],
-   "works": [],
+   "works": [
+    "ドラゴンボール",
+    "セル培養カプセルライト"
+   ],
    "spoiler": false,
    "sources": [
+    {
+     "name": "アニメ！アニメ！",
+     "sourceId": "animeanime",
+     "link": "https://animeanime.jp/article/2026/12/24/105911.html"
+    },
     {
      "name": "インサイド",
      "sourceId": "inside-games",
@@ -197823,339 +198119,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE91c2JnU3QxcVNtV1VLdG83cFNGamxwNHRwLUNoZlI0Zm1XS0VKZDU2STJDcGR0S0tYMkdYdnBkbXNTLVRidm55N3Z0MHllSjc2Zzh6NkVGUmFONFdKOGVCS1JyZXVpbU9LVzljWXVYQ1RyWHBoR0FzYkNmb3RCM2c?oc=5",
      "via": "Googleニュース「声優」",
      "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "美しすぎる湯あみ後の壬氏様…！「薬屋のひとりごと」グルメからお風呂まで楽しめる極楽湯コラボ第2弾が本日12月10日より開催中",
-   "summary": "",
-   "link": "https://animeanime.jp/article/2026/12/10/105500.html",
-   "pubDate": "2026-12-10T02:00:03.000Z",
-   "firstSeen": "2026-12-10T02:18:00.853Z",
-   "image": null,
-   "source": "アニメ！アニメ！",
-   "sourceId": "animeanime",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "goods"
-   ],
-   "works": [
-    "薬屋のひとりごと"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "アニメ！アニメ！",
-     "sourceId": "animeanime",
-     "link": "https://animeanime.jp/article/2026/12/10/105500.html"
-    },
-    {
-     "name": "アニメ！アニメ！（Yahoo!ニュース）",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lcWtyUThEcFU5SU1PUEpSczVtRm1QenNUTDZ3em11RG9aV1QwOFZpUDFnTzZ0X1gwVEFhUE9Fcm8tSUVSaUItalc2dVQxakN3SFMwM0I1emtnSjAzeEh4TmxkM3hhTzkwWEtjR0Nia2xQSjEzOURpMHl6bTlBRFk?oc=5",
-     "via": "Googleニュース「アニメ」",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "冬をイメージした「スヌーピー」当りくじが豪華！ぬいぐるみほか、電気ケトルやスープマグなど寒い季節に最適",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/10/192402.html",
-   "pubDate": "2026-12-10T02:00:03.000Z",
-   "firstSeen": "2026-12-10T02:18:00.853Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "general",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "goods"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/10/192402.html"
-    },
-    {
-     "name": "インサイド（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/22ce8eba0ff78add5ae60a0a21fb8e08296fa3ff?source=rss",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "「ghost／夜の果て」高橋一生が32年ぶり劇場アニメ参加の裏側語る、役への思いも（コメントあり / 動画あり）",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1Wbm5KMGxKd1FTLUJzNHBZTW50bUJiS1VNa2xCYkkwaHZ1WEZWZk5oa3ZUTHc2Wml2cDBieEtzRmkzYVdURFFGa2tRbEs?oc=5",
-   "pubDate": "2026-12-10T02:00:00.000Z",
-   "firstSeen": "2026-12-10T02:18:00.853Z",
-   "image": null,
-   "source": "ナタリー",
-   "sourceId": "gnews-anime",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "visual",
-    "cast",
-    "movie"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ナタリー",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1Wbm5KMGxKd1FTLUJzNHBZTW50bUJiS1VNa2xCYkkwaHZ1WEZWZk5oa3ZUTHc2Wml2cDBieEtzRmkzYVdURFFGa2tRbEs?oc=5",
-     "via": "Googleニュース「アニメ」"
-    },
-    {
-     "name": "コミックナタリー（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/ad964b44dbd1597d47f722c4006f5265a10d6220?source=rss",
-     "syndicated": true
-    },
-    {
-     "name": "コミックナタリー（Yahoo!ニュース）",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xZEk3Q3V0dVN5Nm92cXpsZ04xNTlqRVd1QmgwU0lCRGRlS1RSYU51NGxlOFNNV2dDNnI0TFRXRTNEOXhkME40ZjhpTzdNbTdndUFrVkRnVnRhc3FvdmpYWDFTc0ExX0N0ZWtWZnFCRUU5azkwZkRRZjhuZEVLTjA?oc=5",
-     "via": "Googleニュース「アニメ」",
-     "syndicated": true
-    },
-    {
-     "name": "ニコニコニュース",
-     "sourceId": "gnews-movie",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ua1lQZTF3Z0xLd2xaRjJ3cXNSYTBoekZ1eXZ3RU45RE4ybzUwanloS2ktY0RyaHdudzloTWdsVnhJOEdlTjJFZWl3WFZMU21zRVBnWnRQNThkcXhEeU12TksxX3FLQm1kQ3F5b1h4Z0JxYlprcnhtQU96UQ?oc=5",
-     "via": "Googleニュース「劇場版 アニメ」",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "高橋一生が32年ぶりに劇場アニメ声優、「ghost／夜の果て」は「深く刺さって残り続ける」",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAxSEUwSXpmN0dscVRNbjhuQi1nci0xSDBBeUZITWZmUVJDZkotbHMyU3F5dm1YbjdXa1RTUXJjV2VvY1VIcVVodGxnMA?oc=5",
-   "pubDate": "2026-12-10T02:00:00.000Z",
-   "firstSeen": "2026-12-10T02:18:00.853Z",
-   "image": null,
-   "source": "ナタリー",
-   "sourceId": "gnews-seiyu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 17,
-   "categories": [
-    "cast"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ナタリー",
-     "sourceId": "gnews-seiyu",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAxSEUwSXpmN0dscVRNbjhuQi1nci0xSDBBeUZITWZmUVJDZkotbHMyU3F5dm1YbjdXa1RTUXJjV2VvY1VIcVVodGxnMA?oc=5",
-     "via": "Googleニュース「声優」"
-    },
-    {
-     "name": "映画ナタリー（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/23cf794dc38ef6e7952f0e2cbd7cb64d3356593e?source=rss",
-     "syndicated": true
-    },
-    {
-     "name": "映画ナタリー（Yahoo!ニュース）",
-     "sourceId": "gnews-seiyu",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nUWw1dEVUOHZtdUNtS2FSdEU0d2dUMXZqbnlMTXVqVS1oNGMyX29IenYzRWlraURxbWc2R0s0S08zNEF5elRSY0Q0eC1EWDVoam1UZlJxY0NlcUJ5WjU2dlBrU1JodS1GUkpsVmV1bHJYUWhKdkFnSjlmclRpWlk?oc=5",
-     "via": "Googleニュース「声優」",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "八代拓がAI上司やゴリラ相手に大奮闘！岡本信彦を救うイケメン対応に挑戦『声優と夜あそび 土』 | 声優 | アニメフリークス",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9YWUU3Y3l6T1dKVjhFcThOYnV1OTVpNkdvNWQ2SnJhenRNTVE4cC1vTFpEUW1UNjI2bndvVjNXOUJBbFR3THQxTXNRclVOXzNreVhBNA?oc=5",
-   "pubDate": "2026-12-10T02:00:00.000Z",
-   "firstSeen": "2026-12-10T02:18:00.853Z",
-   "image": null,
-   "source": "ABEMA TIMES",
-   "sourceId": "gnews-seiyu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 12,
-   "categories": [
-    "cast"
-   ],
-   "works": [
-    "声優と夜あそび 土"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ABEMA TIMES",
-     "sourceId": "gnews-seiyu",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9YWUU3Y3l6T1dKVjhFcThOYnV1OTVpNkdvNWQ2SnJhenRNTVE4cC1vTFpEUW1UNjI2bndvVjNXOUJBbFR3THQxTXNRclVOXzNreVhBNA?oc=5",
-     "via": "Googleニュース「声優」"
-    }
-   ]
-  },
-  {
-   "title": "「999号室」PVで二宮和也がナレーションを担当、あらすじを紹介 本日2巻が発売（動画あり）",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE05QVl2SWE5TVVWRzdtOHV6c1dkY09wUTU3NnRlZ2EtSFY0ZzI5bE95R1ZWejQ5ejdfVGpTYy1LQVYtaGpzZmw1NTRNLXQ?oc=5",
-   "pubDate": "2026-12-10T02:00:00.000Z",
-   "firstSeen": "2026-12-10T02:18:00.853Z",
-   "image": null,
-   "source": "コミックナタリー",
-   "sourceId": "natalie-comic",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "visual"
-   ],
-   "works": [
-    "999号室"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "コミックナタリー",
-     "sourceId": "natalie-comic",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE05QVl2SWE5TVVWRzdtOHV6c1dkY09wUTU3NnRlZ2EtSFY0ZzI5bE95R1ZWejQ5ejdfVGpTYy1LQVYtaGpzZmw1NTRNLXQ?oc=5"
-    },
-    {
-     "name": "コミックナタリー（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/26f108e0a5aa0565c914fec1e724b5a361602beb?source=rss",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "Anime World Offers Condolences After Kanon, Air, Clannad Writer Jun Maeda's Death, Part II",
-   "summary": "Creators, artists, fans come together for their farewells",
-   "link": "https://www.animenewsnetwork.com/interest/2026-12-09/anime-world-offers-condolences-after-kanon-air-clannad-writer-jun-maeda-death-part-ii/.244625",
-   "pubDate": "2026-12-10T02:00:00.000Z",
-   "firstSeen": "2026-12-10T02:18:00.853Z",
-   "image": null,
-   "source": "Anime News Network",
-   "sourceId": "ann",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 8,
-   "categories": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Anime News Network",
-     "sourceId": "ann",
-     "link": "https://www.animenewsnetwork.com/interest/2026-12-09/anime-world-offers-condolences-after-kanon-air-clannad-writer-jun-maeda-death-part-ii/.244625"
-    }
-   ]
-  },
-  {
-   "title": "『ghost／夜の果て』高橋一生さんが『耳をすませば』以来32年ぶりに劇場アニメで声優を務める。夏目真悟監督×マッドハウスが贈るオリジナル長編アニメ。2027年2月11日公開",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VQlJSZzF3UXBhS1k0QjRHOEU0U0tKcXBKMnU3QzVnMklqOFNBSC1mVFVubkFQdVNHWFVUdkZhRHBDSWJlNkc3TjdTN3l3YkhWZlBzeTVScw?oc=5",
-   "pubDate": "2026-12-10T02:00:00.000Z",
-   "firstSeen": "2026-12-10T04:17:55.767Z",
-   "image": null,
-   "source": "ファミ通",
-   "sourceId": "gnews-seiyu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 16,
-   "categories": [
-    "cast"
-   ],
-   "works": [
-    "ghost/夜の果て",
-    "耳をすませば"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ファミ通",
-     "sourceId": "gnews-seiyu",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VQlJSZzF3UXBhS1k0QjRHOEU0U0tKcXBKMnU3QzVnMklqOFNBSC1mVFVubkFQdVNHWFVUdkZhRHBDSWJlNkc3TjdTN3l3YkhWZlBzeTVScw?oc=5",
-     "via": "Googleニュース「声優」"
-    }
-   ]
-  },
-  {
-   "title": "「昔の卑屈な山ちゃんからは考えられない」山里亮太、仲良し声優からの言葉に照れる「ブラボー！って思った」…「ＤａｙＤａｙ．」",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFMWo0by1qVXhIQ2dVSE50MmFES3BlZUZjdVMzREVaVER5cENJelNkMGpSbGtaaFMwQWQ4NEstVHBsNlplZFRBQklyZmZIbV9VR0lFblc4enZPbVZERkx3NlRn?oc=5",
-   "pubDate": "2026-12-10T01:56:00.000Z",
-   "firstSeen": "2026-12-10T02:18:00.853Z",
-   "image": null,
-   "source": "スポーツ報知",
-   "sourceId": "gnews-seiyu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "cast"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "スポーツ報知",
-     "sourceId": "gnews-seiyu",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFMWo0by1qVXhIQ2dVSE50MmFES3BlZUZjdVMzREVaVER5cENJelNkMGpSbGtaaFMwQWQ4NEstVHBsNlplZFRBQklyZmZIbV9VR0lFblc4enZPbVZERkx3NlRn?oc=5",
-     "via": "Googleニュース「声優」"
-    },
-    {
-     "name": "Yahoo!ニュース",
-     "sourceId": "gnews-seiyu",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qbzR1Y05Gb3hiSFJ3M09mdmstM2VxNFRIUlBJVEZWOHNZZWFiblBFbFZhMmhGejFXWmRPb1F5WXpGdXotOU11OC13eC1vbEtxMWNFTDRJQ3BLd3NhdlBTN3N2Ykh0R29qeXlRRW9MYmplUFI1MVlLbjRGRTVXeTQ?oc=5",
-     "via": "Googleニュース「声優」",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "お掃除を頑張るハローキティ、ポムポムプリンたち！「サンリオキャラクターズ」×「激落ちくん」ボトルキャップフィギュア全12種が順次発売",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/10/192401.html",
-   "pubDate": "2026-12-10T01:50:03.000Z",
-   "firstSeen": "2026-12-10T02:18:00.853Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "general",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "goods"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/10/192401.html"
     }
    ]
   }
