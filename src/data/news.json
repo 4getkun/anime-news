@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-24T15:19:01.134Z",
+ "generatedAt": "2026-12-24T16:18:36.244Z",
  "count": 6000,
  "dedupe": {
-  "exact": 6551,
+  "exact": 6554,
   "syndicated": 755,
-  "similar": 956,
+  "similar": 957,
   "syndicatedTotal": 7392,
-  "syndicatedLeft": 1204
+  "syndicatedLeft": 1202
  },
  "calendar": [
   {
@@ -4057,6 +4057,22 @@
    "categories": [
     "cast",
     "movie"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-31",
+   "precision": "day",
+   "verb": "broadcast",
+   "label": "放送",
+   "work": "伝説アニメ",
+   "title": "２６年経っても“トラウマ”『伝説アニメ』【１２月３１日】放送決定で話題沸騰！「もう二度と放送されないかと…」走った激震",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBVcFhrLXRsQlhkM0t0OHU4ZWt1Y2VyRXc1UGNUV0hiNnFHMXJqX25xUlhCdlY1WTVqSTdoTS1adzllTHNHT2cteG4tRm1kSUk?oc=5",
+   "source": "TRILL",
+   "sources": 1,
+   "categories": [
+    "broadcast"
    ],
    "platforms": [],
    "spoiler": false
@@ -8594,13 +8610,15 @@
    "precision": "month",
    "verb": "broadcast",
    "label": "放送",
-   "work": "すみだペンギン恋愛白書",
-   "title": "すみだペンギン相関図がアニメ化。『すみだペンギン恋愛白書』2027年4月放送",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCS2Ryb0pKcW5iajRDLUtOZWlLMjgweUQ1NFRsRFpRU21XN2VJcTN0RGcwR2phSW4xWk1GTnVaTjhpVkF0Q3E3eFNBNFYyZWdRZXhVdFV5MV8tZw?oc=5",
-   "source": "電撃オンライン",
+   "work": "死神さんは余命半年",
+   "title": "栗みや「死神さんは余命半年」TVアニメ化、2027年4月よりカンテレで放送（コメントあり）",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1DcWhReTJSS1dFSWcwN2hOYjhidWt5OXdETm93R1RKNl9IUURMQXV1MWFDOUJLRC1RZ1VOcFN2Z3UyOF9TR19TS3c1WUE?oc=5",
+   "source": "コミックナタリー",
    "sources": 4,
    "categories": [
-    "new"
+    "new",
+    "visual",
+    "cast"
    ],
    "platforms": [],
    "spoiler": false
@@ -8633,22 +8651,6 @@
     "new",
     "broadcast",
     "visual"
-   ],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
-   "date": "2027-04",
-   "precision": "month",
-   "verb": "broadcast",
-   "label": "放送",
-   "work": null,
-   "title": "栗みや「死神さんは余命半年」TVアニメ化、2027年4月よりカンテレで放送（コメントあり）",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1DcWhReTJSS1dFSWcwN2hOYjhidWt5OXdETm93R1RKNl9IUURMQXV1MWFDOUJLRC1RZ1VOcFN2Z3UyOF9TR19TS3c1WUE?oc=5",
-   "source": "ナタリー",
-   "sources": 2,
-   "categories": [
-    "new"
    ],
    "platforms": [],
    "spoiler": false
@@ -8807,6 +8809,22 @@
    "categories": [
     "broadcast",
     "visual"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2027-04",
+   "precision": "month",
+   "verb": "broadcast",
+   "label": "放送",
+   "work": "すみだペンギン恋愛白書",
+   "title": "すみだペンギン相関図がアニメ化。『すみだペンギン恋愛白書』2027年4月放送",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCS2Ryb0pKcW5iajRDLUtOZWlLMjgweUQ1NFRsRFpRU21XN2VJcTN0RGcwR2phSW4xWk1GTnVaTjhpVkF0Q3E3eFNBNFYyZWdRZXhVdFV5MV8tZw?oc=5",
+   "source": "電撃オンライン",
+   "sources": 2,
+   "categories": [
+    "new"
    ],
    "platforms": [],
    "spoiler": false
@@ -10291,8 +10309,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1060,
-   "accepted": 1054
+   "archived": 1061,
+   "accepted": 1055
   },
   {
    "id": "natalie-comic",
@@ -10302,8 +10320,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 769,
-   "accepted": 769
+   "archived": 774,
+   "accepted": 774
   },
   {
    "id": "lisani",
@@ -10357,8 +10375,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 4907,
-   "accepted": 4702
+   "archived": 4909,
+   "accepted": 4704
   },
   {
    "id": "gnews-tvanime",
@@ -10379,8 +10397,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1518,
-   "accepted": 1417
+   "archived": 1513,
+   "accepted": 1411
   },
   {
    "id": "gnews-seiyu",
@@ -10390,8 +10408,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 2925,
-   "accepted": 2696
+   "archived": 2927,
+   "accepted": 2698
   },
   {
    "id": "natalie-eiga",
@@ -10401,7 +10419,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1012,
+   "archived": 1013,
    "accepted": 178
   },
   {
@@ -10445,7 +10463,7 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1242,
+   "archived": 1241,
    "accepted": 85
   },
   {
@@ -10467,7 +10485,7 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 30415,
+   "archived": 30417,
    "accepted": 3577
   },
   {
@@ -10478,7 +10496,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 30101,
+   "archived": 30121,
    "accepted": 622
   },
   {
@@ -10489,8 +10507,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 711,
-   "accepted": 711
+   "archived": 709,
+   "accepted": 709
   },
   {
    "id": "mal",
@@ -10516,6 +10534,34 @@
   }
  ],
  "items": [
+  {
+   "title": "「風都探偵 仮面ライダースカルの肖像」の配信はどこで見れる？見放題のサブスクとアマプラ・無料で見る方法を調査",
+   "summary": "",
+   "link": "https://animeanime.jp/article/2026/12/25/105942.html",
+   "pubDate": "2026-12-24T15:17:25.000Z",
+   "firstSeen": "2026-12-24T16:17:58.166Z",
+   "image": null,
+   "source": "アニメ！アニメ！",
+   "sourceId": "animeanime",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "ranking"
+   ],
+   "works": [
+    "風都探偵 仮面ライダースカルの肖像"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "アニメ！アニメ！",
+     "sourceId": "animeanime",
+     "link": "https://animeanime.jp/article/2026/12/25/105942.html"
+    }
+   ]
+  },
   {
    "title": "『コードギアス 反逆のルルーシュ』20周年記念イベント開催、新作アニメーションの制作決定を発表 福山潤、櫻井孝宏らが出演",
    "summary": "",
@@ -10912,7 +10958,7 @@
    "firstSeen": "2026-12-24T15:18:02.407Z",
    "image": null,
    "source": "エンタメ特化型情報メディア スパイス",
-   "sourceId": "gnews-tvanime",
+   "sourceId": "gnews-anime",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -10929,9 +10975,9 @@
    "sources": [
     {
      "name": "エンタメ特化型情報メディア スパイス",
-     "sourceId": "gnews-tvanime",
+     "sourceId": "gnews-anime",
      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1lMXpPLURjM2ZMeEJBa1pjdG4zVkJ1aV9jQjh2UTM2cHZCNUFHanNqM1RCTjFtajNVWjhrRzcyM2lzOWVrTVV6NS1Pc1NmbEXSAVRBVV95cUxNSW9odU5sWE02dy1vUldXajhXbUM0dW44VHRWVlUybjBMOXM1UnRtX05mT1hWOU1VeTE2SThkN2R5dmxuUGtsNko5aXdseGo3a3kxOWk?oc=5",
-     "via": "Googleニュース「TVアニメ 放送」"
+     "via": "Googleニュース「アニメ」"
     },
     {
      "name": "アニメージュプラス（Yahoo!ニュース エンタメ）",
@@ -11939,6 +11985,35 @@
      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5SMFBwT29lcW1adzRnYVkwY1hzeU05cXUzV1VmY01lZ0lKUFpsZ01RR1ZIcjNRQWp6WnQySk51UjJMeFRVSnhHc1Zhb202SzRXd081R3daWExHNERXS1o1N2tWT2VlbV85YVhCa1ZSQdIBdEFVX3lxTFBkMm9kaHFONWhjRjJUZ0FySzJnYUhWanBfNm5vZW1Ed0xQRG1mNGI3by1yYXl0VkI4YTZKWS1CZmw3WXJxUUtIY1lSZzdHVk1aQVhld3ZQaHZ6NmVrMXNObU8yUzBjR0pHb0VzYzNSWkE3SXN6?oc=5",
      "via": "Googleニュース「TVアニメ 放送」",
      "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "２６年経っても“トラウマ”『伝説アニメ』【１２月３１日】放送決定で話題沸騰！「もう二度と放送されないかと…」走った激震",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBVcFhrLXRsQlhkM0t0OHU4ZWt1Y2VyRXc1UGNUV0hiNnFHMXJqX25xUlhCdlY1WTVqSTdoTS1adzllTHNHT2cteG4tRm1kSUk?oc=5",
+   "pubDate": "2026-12-24T13:35:00.000Z",
+   "firstSeen": "2026-12-24T16:17:58.166Z",
+   "image": null,
+   "source": "TRILL",
+   "sourceId": "gnews-anime",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "broadcast"
+   ],
+   "works": [
+    "伝説アニメ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "TRILL",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBVcFhrLXRsQlhkM0t0OHU4ZWt1Y2VyRXc1UGNUV0hiNnFHMXJqX25xUlhCdlY1WTVqSTdoTS1adzllTHNHT2cteG4tRm1kSUk?oc=5",
+     "via": "Googleニュース「アニメ」"
     }
    ]
   },
@@ -13751,9 +13826,9 @@
     },
     {
      "name": "KING RECORDS TODAY",
-     "sourceId": "gnews-anime",
+     "sourceId": "gnews-tvanime",
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2NnVFUS1pdzdnR1N4V0dvN0VuT1RYb09MVVM3OVR5a0dDZ1BMV2tKZWFOOWtWNGFJNUNVeXpvOU9ZVVh4SGcxSWlZQzJYdXVqOWo1cHdnaEI?oc=5",
-     "via": "Googleニュース「アニメ」"
+     "via": "Googleニュース「TVアニメ 放送」"
     },
     {
      "name": "コミックナタリー（Yahoo!ニュース エンタメ）",
@@ -14090,32 +14165,6 @@
    ]
   },
   {
-   "title": "【ライブレポート】SPYAIRアニメベスト収録曲満載の2026年集大成ライブ、“エピソード2”での再会を誓い合った一夜",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbjE5NDJCWjVzdFZDUlRDcFNoT0RmNXNqMjJ2VURLVEhPWno0bEswZGlsLTNFZWd4anJSdll0ckd5ajRxZVQ3Ml84WDlibll1YktqSnUyZDBsZkFZT0l4anI2NXlhOFQ0M3dQTGp1MTdqWmhfeEF3UXpPZVZQQlhSNlNKOC0xa0JVbjhkYmZB?oc=5",
-   "pubDate": "2026-12-24T09:30:11.000Z",
-   "firstSeen": "2026-12-24T10:18:03.102Z",
-   "image": null,
-   "source": "Yahoo!ニュース",
-   "sourceId": "gnews-anime",
-   "syndicated": true,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Yahoo!ニュース",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbjE5NDJCWjVzdFZDUlRDcFNoT0RmNXNqMjJ2VURLVEhPWno0bEswZGlsLTNFZWd4anJSdll0ckd5ajRxZVQ3Ml84WDlibll1YktqSnUyZDBsZkFZT0l4anI2NXlhOFQ0M3dQTGp1MTdqWmhfeEF3UXpPZVZQQlhSNlNKOC0xa0JVbjhkYmZB?oc=5",
-     "via": "Googleニュース「アニメ」",
-     "syndicated": true
-    }
-   ]
-  },
-  {
    "title": "化物語、偽物語…「〈物語〉シリーズ」過去作10作品が全話無料一挙放送！新作「業物語 かれんオウガ」も大晦日に無料放送【ABEMA】",
    "summary": "",
    "link": "https://animeanime.jp/article/2026/12/24/105933.html",
@@ -14146,6 +14195,38 @@
      "name": "アニメ！アニメ！（Yahoo!ニュース）",
      "sourceId": "gnews-anime",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WbVgzSWhpLUM2YXhtYm8wNzA5RmZNV0xNbTJQSzgtR0J6WXViUzRfQU53bjJreWJQY2xySE5uTzNGNFpUOE05V1ZKaHZkV0t4amNhVW54NkFNNlpMUjNlaUh1djRrTFhQMUR4Vk9Eb1BWcjV0QW5mckh4bHZncUU?oc=5",
+     "via": "Googleニュース「アニメ」",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "SPYAIRアニメベスト収録曲満載の2026年集大成ライブ、“エピソード2”での再会を誓い合った一夜（ライブレポート / 写真13枚）",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5zZHN6cnVqbk9oSEJhNnVrckd5YUhBZWNTa1BNc0ZvemRNSzZrSVdPSVdFd2FYeFZ3dmZPd2pId0xEdm9BT1c5OVhkNnE?oc=5",
+   "pubDate": "2026-12-24T09:30:00.000Z",
+   "firstSeen": "2026-12-24T10:18:03.102Z",
+   "image": null,
+   "source": "ナタリー",
+   "sourceId": "gnews-anime",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ナタリー",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5zZHN6cnVqbk9oSEJhNnVrckd5YUhBZWNTa1BNc0ZvemRNSzZrSVdPSVdFd2FYeFZ3dmZPd2pId0xEdm9BT1c5OVhkNnE?oc=5",
+     "via": "Googleニュース「アニメ」"
+    },
+    {
+     "name": "Yahoo!ニュース",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbjE5NDJCWjVzdFZDUlRDcFNoT0RmNXNqMjJ2VURLVEhPWno0bEswZGlsLTNFZWd4anJSdll0ckd5ajRxZVQ3Ml84WDlibll1YktqSnUyZDBsZkFZT0l4anI2NXlhOFQ0M3dQTGp1MTdqWmhfeEF3UXpPZVZQQlhSNlNKOC0xa0JVbjhkYmZB?oc=5",
      "via": "Googleニュース「アニメ」",
      "syndicated": true
     }
@@ -14665,6 +14746,12 @@
      "name": "産経ニュース",
      "sourceId": "gnews-tvanime",
      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1KbV96UjYxYmZRTmZGYlhZMUpPZHdwVUpZSm80RFRveW12TkF0UFhyYTJ0b3FFTDJIS0tpVkt2YjZUTC1vQS1RZXFwRFJYTlQ3c1E3emlqdHhqRjRDdnlpLXBUWGxmUWdScTRULVYxSG5OTWNZaUZtUlpETQ?oc=5",
+     "via": "Googleニュース「TVアニメ 放送」"
+    },
+    {
+     "name": "イザ！",
+     "sourceId": "gnews-tvanime",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1NSkZHV1FZaDJtUFZfTFhoU0NaUkd1OU9CaDkwTXk4YUZPY3dVZ2dQRVBYNnQ0dDVUY2hYQXp0UDVMZmlSNE45SGIwOUd6VGdHRXQ4YVFvUEdYWFVXbUttSElKMlpacnVzcXlWdzNBOUYwUkNqbVlST2ln?oc=5",
      "via": "Googleニュース「TVアニメ 放送」"
     }
    ]
@@ -16287,7 +16374,7 @@
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
-   "score": 24,
+   "score": 28,
    "categories": [
     "new",
     "media"
@@ -18545,6 +18632,41 @@
    ]
   },
   {
+   "title": "アフタヌーンの歩みを振り返る「アフタヌーン40周年展」が大阪巡回、新たなグッズも登場",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBNMTd2eFUwYi01WU1obGlUaUxyay1TWEl1WUFSR2lMREZXd3JvRloxaVJlSkxDM3BQMWdZM2NjcDVUdGxWUGJCa05oQUU?oc=5",
+   "pubDate": "2026-12-24T04:00:00.000Z",
+   "firstSeen": "2026-12-24T04:18:00.255Z",
+   "image": null,
+   "source": "コミックナタリー",
+   "sourceId": "natalie-comic",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "event",
+    "goods"
+   ],
+   "works": [
+    "アフタヌーン40周年展"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "コミックナタリー",
+     "sourceId": "natalie-comic",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBNMTd2eFUwYi01WU1obGlUaUxyay1TWEl1WUFSR2lMREZXd3JvRloxaVJlSkxDM3BQMWdZM2NjcDVUdGxWUGJCa05oQUU?oc=5"
+    },
+    {
+     "name": "コミックナタリー（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/5f352ba89128aa46c6d0ffe9999a3d990dad916a?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
    "title": "I Was Sacrificed to a Vampire, But He Spoils Me Instead! Manga to End",
    "summary": "First part of final chapter posted on Monday",
    "link": "https://www.animenewsnetwork.com/news/2026-12-23/i-was-sacrificed-to-a-vampire-but-he-spoils-me-instead-manga-to-end/.245141",
@@ -18792,9 +18914,9 @@
     },
     {
      "name": "Yahoo!ニュース",
-     "sourceId": "gnews-anime",
+     "sourceId": "gnews-tvanime",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNWWlqY2hPUnVkSTR5Qm1kLVM0RXlrQzkxZkR4VnlpRUFQWEc3QlZxQWgydjhYTjF1WEs4M28wTHZKdnJMTFhJc3MwLXJHWFZnYUNCMXJSOGFXcWFjekZnYXZ1eHEtMmlTNkNWeXRpYXpJOWZqcVlUR2Fwd19tUnM?oc=5",
-     "via": "Googleニュース「アニメ」",
+     "via": "Googleニュース「TVアニメ 放送」",
      "syndicated": true
     }
    ]
@@ -19095,6 +19217,34 @@
      "sourceId": "gnews-anime",
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HQnVUTy04QzJVVzUwRVdrYWtGY216V3FuLXYycEhjUHo4NEl0M0NKOG5FNk5EZWpYbkNMRVBNTTZSMzY0dDhWLVR5VzJfdjVQeHRyOQ?oc=5",
      "via": "Googleニュース「アニメ」"
+    }
+   ]
+  },
+  {
+   "title": "「ヨソジの春」本編収めた30秒PR映像 主題歌はCrystal Kayの書き下ろし（動画あり / コメントあり）",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5OZHVRV0RGYUE1Nlo4THBzcDVkVE5VWFFKNVFJS1BCNGZocC1FbUZxLUlNcFpuU0FJWjJPdW56N2UtSDZ6eGswOTN4V18?oc=5",
+   "pubDate": "2026-12-24T03:17:00.000Z",
+   "firstSeen": "2026-12-24T16:17:58.166Z",
+   "image": null,
+   "source": "コミックナタリー",
+   "sourceId": "natalie-comic",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "music"
+   ],
+   "works": [
+    "ヨソジの春"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "コミックナタリー",
+     "sourceId": "natalie-comic",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5OZHVRV0RGYUE1Nlo4THBzcDVkVE5VWFFKNVFJS1BCNGZocC1FbUZxLUlNcFpuU0FJWjJPdW56N2UtSDZ6eGswOTN4V18?oc=5"
     }
    ]
   },
@@ -19649,18 +19799,18 @@
    ]
   },
   {
-   "title": "累計3,800万PV突破の人気WEBTOON作品『死神さんは余命半年』が2027年4月よりカンテレにてTVアニメ化決定！原作者・栗みや先生＆監督のコメントも公開",
-   "summary": "株式会社イマジカインフォス（本社：東京都千代田区／代表取締役社長：前田起也、以下 イマジカインフォス）は、大日本印刷株式会社（本社：東京都新宿区／代表取締役社長：北島義斉、以下 DNP）との共同事業「An...",
-   "link": "https://prtimes.jp/main/html/rd/p/000001884.000007785.html",
+   "title": "栗みや「死神さんは余命半年」TVアニメ化、2027年4月よりカンテレで放送（コメントあり）",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1DcWhReTJSS1dFSWcwN2hOYjhidWt5OXdETm93R1RKNl9IUURMQXV1MWFDOUJLRC1RZ1VOcFN2Z3UyOF9TR19TS3c1WUE?oc=5",
    "pubDate": "2026-12-24T03:00:00.000Z",
    "firstSeen": "2026-12-24T03:18:58.833Z",
    "image": null,
-   "source": "PR TIMES",
-   "sourceId": "prtimes",
+   "source": "コミックナタリー",
+   "sourceId": "natalie-comic",
    "syndicated": false,
-   "kind": "press",
+   "kind": "specialist",
    "lang": "ja",
-   "score": 22,
+   "score": 26,
    "categories": [
     "new",
     "visual",
@@ -19672,6 +19822,11 @@
    "spoiler": false,
    "sources": [
     {
+     "name": "コミックナタリー",
+     "sourceId": "natalie-comic",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1DcWhReTJSS1dFSWcwN2hOYjhidWt5OXdETm93R1RKNl9IUURMQXV1MWFDOUJLRC1RZ1VOcFN2Z3UyOF9TR19TS3c1WUE?oc=5"
+    },
+    {
      "name": "PR TIMES",
      "sourceId": "prtimes",
      "link": "https://prtimes.jp/main/html/rd/p/000001884.000007785.html"
@@ -19681,6 +19836,13 @@
      "sourceId": "gnews-tvanime",
      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4xcWxzenNiMWV3R3ZIZmtpa3F6bWEzUTVqQ25adGF3RTVEMGF3YmpoT0RJU3IwSGtCNjlEb0dfNTJLd2NVbGZ1QmR3?oc=5",
      "via": "Googleニュース「TVアニメ 放送」"
+    },
+    {
+     "name": "ニコニコニュース",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE95SjBEbnJ6YU5rYXBTNm1CeGozdzAxZklpSEN1aGx4Q2NVXzVlNVNnOUtlNnIyX1NfWFNpeGlGZ3Z4TDBiZ3dudWNmYnI2bGdjTHVhMw?oc=5",
+     "via": "Googleニュース「アニメ」",
+     "syndicated": true
     }
    ]
   },
@@ -19774,40 +19936,6 @@
      "sourceId": "gnews-tvanime",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qd1VvdVhvcURteVNhZURjc1pRYTQ2ZmFlRVZweW5reWR4Y19wUTVKN2lTZ2Zqd0E4ZHdmLTVsRjg1N3ZpNHE4andUN0d4WEgxQWJvS1ZUaEF3Z0RRS25vVnA1VVBRN21aUnoxQzN0cVNIdElGRkdXTFBSMFMwQ0k?oc=5",
      "via": "Googleニュース「TVアニメ 放送」",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "栗みや「死神さんは余命半年」TVアニメ化、2027年4月よりカンテレで放送（コメントあり）",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1DcWhReTJSS1dFSWcwN2hOYjhidWt5OXdETm93R1RKNl9IUURMQXV1MWFDOUJLRC1RZ1VOcFN2Z3UyOF9TR19TS3c1WUE?oc=5",
-   "pubDate": "2026-12-24T03:00:00.000Z",
-   "firstSeen": "2026-12-24T03:18:58.833Z",
-   "image": null,
-   "source": "ナタリー",
-   "sourceId": "gnews-tvanime",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 20,
-   "categories": [
-    "new"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ナタリー",
-     "sourceId": "gnews-tvanime",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1DcWhReTJSS1dFSWcwN2hOYjhidWt5OXdETm93R1RKNl9IUURMQXV1MWFDOUJLRC1RZ1VOcFN2Z3UyOF9TR19TS3c1WUE?oc=5",
-     "via": "Googleニュース「TVアニメ 放送」"
-    },
-    {
-     "name": "ニコニコニュース",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE95SjBEbnJ6YU5rYXBTNm1CeGozdzAxZklpSEN1aGx4Q2NVXzVlNVNnOUtlNnIyX1NfWFNpeGlGZ3Z4TDBiZ3dudWNmYnI2bGdjTHVhMw?oc=5",
-     "via": "Googleニュース「アニメ」",
      "syndicated": true
     }
    ]
@@ -19979,6 +20107,13 @@
      "sourceId": "gnews-seiyu",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpT0ZSUy03RW5EcVVyejlJLU5wTmtFNzA0Wm1KWFVLUF82SGJhZUlTb1hJendoaTZYSU5jbGVpMGlUeGtfZ0dtS282MGJVdTJwdGRuczQyMnhPVUM5TzhfMEhKMDFpV2MxTzFF?oc=5",
      "via": "Googleニュース「声優」"
+    },
+    {
+     "name": "Infoseek",
+     "sourceId": "gnews-seiyu",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1xaC1Nak1YcXNSVFJ3OGNscmFzNUprMVY4Sk1NTzJ4REVqeGFtalVIajByRDZHLU93QzlIYTlZMVpyVHBreGcwTzVNZUQ3cVZVQjhYdFJFUEkzY2xzaHI3TjFiMmZlZVMteVBiZElIMFEwQQ?oc=5",
+     "via": "Googleニュース「声優」",
+     "syndicated": true
     }
    ]
   },
@@ -22631,10 +22766,10 @@
    "pubDate": "2026-12-23T23:15:00.000Z",
    "firstSeen": "2026-12-23T23:18:03.853Z",
    "image": null,
-   "source": "ナタリー",
-   "sourceId": "gnews-anime",
+   "source": "コミックナタリー",
+   "sourceId": "natalie-comic",
    "syndicated": false,
-   "kind": "aggregator",
+   "kind": "specialist",
    "lang": "ja",
    "score": 21,
    "categories": [
@@ -22647,10 +22782,9 @@
    "spoiler": false,
    "sources": [
     {
-     "name": "ナタリー",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBZLWFIMldKSDJDR2ltR2Z1NGkxSTRVbkV2NGRPYmJRaXNjMk5QSXlsQ3M1Nk5ibWpNZGhCU196dkk4S0txbWxxNXJ2aG0?oc=5",
-     "via": "Googleニュース「アニメ」"
+     "name": "コミックナタリー",
+     "sourceId": "natalie-comic",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBZLWFIMldKSDJDR2ltR2Z1NGkxSTRVbkV2NGRPYmJRaXNjMk5QSXlsQ3M1Nk5ibWpNZGhCU196dkk4S0txbWxxNXJ2aG0?oc=5"
     },
     {
      "name": "コミックナタリー（Yahoo!ニュース エンタメ）",
@@ -28188,7 +28322,7 @@
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
-   "score": 22,
+   "score": 26,
    "categories": [
     "new"
    ],
@@ -28932,7 +29066,7 @@
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
-   "score": 20,
+   "score": 24,
    "categories": [
     "new"
    ],
@@ -34421,7 +34555,7 @@
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
-   "score": 22,
+   "score": 26,
    "categories": [
     "new",
     "media"
@@ -34476,24 +34610,25 @@
    "pubDate": "2026-12-23T03:13:00.000Z",
    "firstSeen": "2026-12-23T03:18:34.334Z",
    "image": null,
-   "source": "ナタリー",
-   "sourceId": "gnews-tvanime",
+   "source": "コミックナタリー",
+   "sourceId": "natalie-comic",
    "syndicated": false,
-   "kind": "aggregator",
+   "kind": "specialist",
    "lang": "ja",
-   "score": 22,
+   "score": 26,
    "categories": [
     "new",
     "broadcast"
    ],
-   "works": [],
+   "works": [
+    "来る日もねこめ~わく"
+   ],
    "spoiler": false,
    "sources": [
     {
-     "name": "ナタリー",
-     "sourceId": "gnews-tvanime",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5HWk1ZeHNxeWZvQ3JEbU4xeUFFTVRfYnI4NFdjTkwtY1RxZUx6RzE3Z0FVUFd6VFlkYXVPczdjYnJqQTRkMXUxb3h6UEQ?oc=5",
-     "via": "Googleニュース「TVアニメ 放送」"
+     "name": "コミックナタリー",
+     "sourceId": "natalie-comic",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5HWk1ZeHNxeWZvQ3JEbU4xeUFFTVRfYnI4NFdjTkwtY1RxZUx6RzE3Z0FVUFd6VFlkYXVPczdjYnJqQTRkMXUxb3h6UEQ?oc=5"
     },
     {
      "name": "コミックナタリー（Yahoo!ニュース エンタメ）",
@@ -115713,6 +115848,13 @@
      "sourceId": "gnews-tvanime",
      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8tbHlOUjhZTkJwblJrRUw4QWV5a1hMaThtS3FUQ0dNLWZUY2dreV9mZXRTeWJvblNxVTdoSTNBTnRrNzdqSWVSYm9uOEpBS25abUVmNTIwLUtCLUMwZ1NubVIwOG9EZExZS1NOQ1lTSkVqNVpNaUtHZzdnbw?oc=5",
      "via": "Googleニュース「TVアニメ 放送」",
+     "syndicated": true
+    },
+    {
+     "name": "映画.com（Yahoo!ニュース）",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HOHM3Q1NMZFdBVmFFLWZ6SGxzMTRxcFQ2YzA0YmFvaFhweXdsOC1iaE1SZk9lU0RWYnFGQjFZekZPdnctSWRNS1VQd25WZl9ZcjlKYUJtVWR2TnR6QmlKa3NKdlEyX2pwVXB1Ukp4U0RmbEdCeERLV3NSZm1YQmM?oc=5",
+     "via": "Googleニュース「アニメ」",
      "syndicated": true
     }
    ]
@@ -197806,105 +197948,6 @@
      "sourceId": "yahoo-ent",
      "link": "https://news.yahoo.co.jp/articles/9535aade5ec6b582602aff1fe6de9bedbbc4278d?source=rss",
      "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "『学マス』一番くじ第7弾！葛城リーリヤ、紫雲清夏ら3人のフィギュアほか、“聖歌隊×星座”テーマの描きおろしグッズなど",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/11/192461.html",
-   "pubDate": "2026-12-11T00:00:03.000Z",
-   "firstSeen": "2026-12-11T00:17:57.104Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "general",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "goods"
-   ],
-   "works": [
-    "学マス"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/11/192461.html"
-    },
-    {
-     "name": "インサイド（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/6c97b4a6f6aeefa0afdabe107af19a2995d8319c?source=rss",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "山田孝之「ナイト・テイルズ・クラブ」配信日決定！加瀬亮、高杉真宙、藤井隆ら追加キャスト13名発表(シネマトゥデイ)",
-   "summary": "澤村伊智のホラー短編集を実写化し、山田孝之がメイン・ストーリーテラーを務めるディズニープラス スター オリジナルシリーズ「ナイト・テイルズ・クラブ」（全6話）が、2027年1月29日より独占配信される",
-   "link": "https://news.yahoo.co.jp/articles/ebe3efb82a676f4b306f681e4d4398b1b215d057?source=rss",
-   "pubDate": "2026-12-11T00:00:01.000Z",
-   "firstSeen": "2026-12-11T00:17:57.104Z",
-   "image": null,
-   "source": "シネマトゥデイ（Yahoo!ニュース エンタメ）",
-   "sourceId": "yahoo-ent",
-   "syndicated": true,
-   "kind": "general",
-   "lang": "ja",
-   "score": 12,
-   "categories": [
-    "broadcast",
-    "cast",
-    "stage"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "シネマトゥデイ（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/ebe3efb82a676f4b306f681e4d4398b1b215d057?source=rss",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "“すみペン”がまさかのアニメ化！アニメ「すみだペンギン恋愛白書」2027年4月放送決定！",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFB2VHUtbnU3bDJFZ3lWOXZRLTRtbkF3ME9QeGtNVmZDb0IxUWYxczNLMGJZZzlfTl9od3hkc0k1cE9Edw?oc=5",
-   "pubDate": "2026-12-11T00:00:01.000Z",
-   "firstSeen": "2026-12-11T03:17:58.678Z",
-   "image": null,
-   "source": "PR EDGE",
-   "sourceId": "gnews-anime",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 14,
-   "categories": [
-    "new",
-    "broadcast"
-   ],
-   "works": [
-    "すみだペンギン恋愛白書"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PR EDGE",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFB2VHUtbnU3bDJFZ3lWOXZRLTRtbkF3ME9QeGtNVmZDb0IxUWYxczNLMGJZZzlfTl9od3hkc0k1cE9Edw?oc=5",
-     "via": "Googleニュース「アニメ」"
-    },
-    {
-     "name": "PR TIMES",
-     "sourceId": "gnews-tvanime",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpeW50LVpkOTdpTGhBRk9wVGkxSG8zZEdTd0M2MGo0aEpuSFloa3FfODV0ZHhMN0pXbXF2Ti1xU0VsY1AxY1NGN2tpV3NvRkN5UUpRSm9WSzY0OEc5OHRxVjZBNzVIN0xET3c?oc=5",
-     "via": "Googleニュース「TVアニメ 放送」"
     }
    ]
   }
