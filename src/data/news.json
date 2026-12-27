@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-27T21:19:08.261Z",
+ "generatedAt": "2026-12-27T22:18:49.782Z",
  "count": 6000,
  "dedupe": {
-  "exact": 6650,
+  "exact": 6647,
   "syndicated": 770,
-  "similar": 938,
-  "syndicatedTotal": 7316,
-  "syndicatedLeft": 1162
+  "similar": 939,
+  "syndicatedTotal": 7302,
+  "syndicatedLeft": 1167
  },
  "calendar": [
   {
@@ -2676,6 +2676,23 @@
    "source": "コミックナタリー",
    "sources": 1,
    "categories": [],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-25",
+   "precision": "day",
+   "verb": "stream",
+   "label": "配信",
+   "work": "屁理屈と哲学",
+   "title": "直木賞作家・小川哲氏の『屁理屈と哲学』がオーディオブックに！ 声優・梅原裕一郎氏の朗読で12月25日（金）配信開始。",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GU3Q3VlI5dENfRU1FaHlaZEc3anp4TkVnREVrMTQ3UDNDWnM2Zno4ZXJZeWpYajNlU2dWTTN5OGdMZWZYY0pGSktSeUlBcUFqN3Z5UGUyb1d3NU5VNHR0aHY4OGpCMHhKcFBJ?oc=5",
+   "source": "PR TIMES",
+   "sources": 1,
+   "categories": [
+    "broadcast",
+    "cast"
+   ],
    "platforms": [],
    "spoiler": false
   },
@@ -9358,20 +9375,6 @@
    "spoiler": false
   },
   {
-   "date": "2027-04",
-   "precision": "month",
-   "verb": "release",
-   "label": "発売",
-   "work": null,
-   "title": "ユニクロから「mofusand」の新作UTが4月上旬発売！「いちごとにゃんこ」にフィーチャーした全5種類",
-   "link": "https://www.inside-games.jp/article/2026/12/14/192628.html",
-   "source": "インサイド",
-   "sources": 1,
-   "categories": [],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
    "date": "2027-04-02",
    "precision": "day",
    "verb": "broadcast",
@@ -10587,8 +10590,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 1988,
-   "accepted": 829
+   "archived": 1983,
+   "accepted": 825
   },
   {
    "id": "gnews-anime",
@@ -10598,8 +10601,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 4750,
-   "accepted": 4557
+   "archived": 4749,
+   "accepted": 4556
   },
   {
    "id": "gnews-tvanime",
@@ -10609,8 +10612,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 2303,
-   "accepted": 2220
+   "archived": 2302,
+   "accepted": 2219
   },
   {
    "id": "gnews-movie",
@@ -10620,7 +10623,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1584,
+   "archived": 1583,
    "accepted": 1482
   },
   {
@@ -10631,8 +10634,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 2885,
-   "accepted": 2642
+   "archived": 2884,
+   "accepted": 2641
   },
   {
    "id": "natalie-eiga",
@@ -10642,8 +10645,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 966,
-   "accepted": 168
+   "archived": 962,
+   "accepted": 163
   },
   {
    "id": "inside-games",
@@ -10653,8 +10656,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1962,
-   "accepted": 960
+   "archived": 1969,
+   "accepted": 963
   },
   {
    "id": "4gamer",
@@ -10664,7 +10667,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1213,
+   "archived": 1214,
    "accepted": 111
   },
   {
@@ -10675,7 +10678,7 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1187,
+   "archived": 1186,
    "accepted": 296
   },
   {
@@ -10686,7 +10689,7 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1187,
+   "archived": 1185,
    "accepted": 83
   },
   {
@@ -10708,8 +10711,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 30317,
-   "accepted": 3491
+   "archived": 30285,
+   "accepted": 3478
   },
   {
    "id": "prtimes",
@@ -10719,8 +10722,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 27661,
-   "accepted": 581
+   "archived": 27639,
+   "accepted": 580
   },
   {
    "id": "ann",
@@ -10730,8 +10733,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 676,
-   "accepted": 676
+   "archived": 677,
+   "accepted": 677
   },
   {
    "id": "mal",
@@ -10752,11 +10755,155 @@
    "ok": true,
    "error": null,
    "fetched": 10,
-   "archived": 227,
-   "accepted": 227
+   "archived": 226,
+   "accepted": 226
   }
  ],
  "items": [
+  {
+   "title": "INI木村柾哉、同じ目線に立つリーダー論 ストイックに頑張れる原動力は「間違いなくファンの皆さん」【「高校生家族」インタビュー後編】(モデルプレス)",
+   "summary": "【モデルプレス＝2026/12/28】2027年1月8日公開の映画『高校生家族』に出演するINIの木村柾哉（きむら・まさや／29）にインタビュー。俳優業の楽しさ、一緒に高校生活を送りたいメンバーに迫っ",
+   "link": "https://news.yahoo.co.jp/articles/6dd6d132a353a6bc870de306b354889b2d88f731?source=rss",
+   "pubDate": "2026-12-27T22:00:04.000Z",
+   "firstSeen": "2026-12-27T22:18:01.870Z",
+   "image": null,
+   "source": "モデルプレス（Yahoo!ニュース エンタメ）",
+   "sourceId": "yahoo-ent",
+   "syndicated": true,
+   "kind": "general",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "cast",
+    "movie"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "モデルプレス（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/6dd6d132a353a6bc870de306b354889b2d88f731?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "INI木村柾哉「最後かもしれない」高校生役・青春謳歌したダンス部時代 同級生になりたいのは高塚大夢「バンドを組みたい」【「高校生家族」インタビュー前編】(モデルプレス)",
+   "summary": "【モデルプレス＝2026/12/28】2027年1月8日公開の映画『高校生家族』に出演するINIの木村柾哉（きむら・まさや／29）にインタビュー。俳優業の楽しさ、一緒に高校生活を送りたいメンバーについ",
+   "link": "https://news.yahoo.co.jp/articles/9014322f8554e7cf66293554322d67e3d480b37b?source=rss",
+   "pubDate": "2026-12-27T22:00:04.000Z",
+   "firstSeen": "2026-12-27T22:18:01.870Z",
+   "image": null,
+   "source": "モデルプレス（Yahoo!ニュース エンタメ）",
+   "sourceId": "yahoo-ent",
+   "syndicated": true,
+   "kind": "general",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "cast",
+    "movie"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "モデルプレス（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/9014322f8554e7cf66293554322d67e3d480b37b?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "「悪祓士のキヨシくん」28年放送決定 キヨシ役は波多野翔、アニメーション制作はマッドハウス(映画.com)",
+   "summary": "「週刊少年ジャンプ」（集英社刊）で連載中の漫画をテレビアニメ化する「悪祓士（エクソシスト）のキヨシくん」が2028年に放送されることが決定した。主人公・祓清（はらい・きよし）役は波多野翔が務め、アニメ",
+   "link": "https://news.yahoo.co.jp/articles/201175172064ba61c72e1375bafc77b2c7d7b554?source=rss",
+   "pubDate": "2026-12-27T22:00:00.000Z",
+   "firstSeen": "2026-12-27T22:18:01.870Z",
+   "image": null,
+   "source": "映画.com（Yahoo!ニュース エンタメ）",
+   "sourceId": "yahoo-ent",
+   "syndicated": true,
+   "kind": "general",
+   "lang": "ja",
+   "score": 29,
+   "categories": [
+    "broadcast",
+    "new",
+    "media"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "映画.com（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/201175172064ba61c72e1375bafc77b2c7d7b554?source=rss",
+     "syndicated": true
+    },
+    {
+     "name": "映画.com（Yahoo!ニュース）",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tXzNMUXdLZVBhQm1La01DZlBpTy1XdUI3YUYxZzc2bTl1WkNSYXlISjlDVzMwRjAwbm5LTmRRYlhwMm1GZjlvS0haVWc4bkV4QVBZUUJhTlZtU0NrWnpHRGRja2lFbmJBcS12bW81MFFmVmZFU24yaFluQVVQY2s?oc=5",
+     "via": "Googleニュース「アニメ」",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "Merry Christmas 2026 From Around the Anime World, Part XI",
+   "summary": "Featuring Chainsaw Man, Street Fighter 6, Sonic the Hedgehog, Chiikawa, Haruhi Suzumiya, Nintendo, Kodansha, Space Brothers, Ryu Ga Gotoku S…",
+   "link": "https://www.animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xi/.245265",
+   "pubDate": "2026-12-27T22:00:00.000Z",
+   "firstSeen": "2026-12-27T22:18:01.870Z",
+   "image": null,
+   "source": "Anime News Network",
+   "sourceId": "ann",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 8,
+   "categories": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Anime News Network",
+     "sourceId": "ann",
+     "link": "https://www.animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xi/.245265"
+    }
+   ]
+  },
+  {
+   "title": "2026年、映画興収100億円突破は「4本」タイ記録か。すべてアニメ。「VIVANT」は来年の対象 #エキスパートトピ",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeXAxOE5DaEFRLVd5MlluVmZUT0UtZGdCbDJjeWM2TGhSWFpMLWU0Qk42MGM5d0tzMnBaY25udGd0bzd1aTZkeHk3Mm5HS1hhRVlTN1Yxa3VXZHVjOTdTS01zT1p6cC1rUGdtdW9yYXVlTWdjNFFDb0tydTk3LTJPTzZEWXQ4UTRT?oc=5",
+   "pubDate": "2026-12-27T21:54:24.000Z",
+   "firstSeen": "2026-12-27T22:18:01.870Z",
+   "image": null,
+   "source": "Yahoo!ニュース",
+   "sourceId": "gnews-anime",
+   "syndicated": true,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "movie"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Yahoo!ニュース",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeXAxOE5DaEFRLVd5MlluVmZUT0UtZGdCbDJjeWM2TGhSWFpMLWU0Qk42MGM5d0tzMnBaY25udGd0bzd1aTZkeHk3Mm5HS1hhRVlTN1Yxa3VXZHVjOTdTS01zT1p6cC1rUGdtdW9yYXVlTWdjNFFDb0tydTk3LTJPTzZEWXQ4UTRT?oc=5",
+     "via": "Googleニュース「アニメ」",
+     "syndicated": true
+    }
+   ]
+  },
   {
    "title": "「えっ、そういうことか！」 新作『ガンダムSEED』ムビチケで予想、「まさかの人物」の大活躍(マグミクス)",
    "summary": "新作映画『機動戦士ガンダムSEED FREEDOM ZERO』の2027年1月15日（金）の公開が迫ってきています。ファンの期待はますます過熱していることでしょう。【画像】えっ「そういう見方があったか",
@@ -12056,6 +12203,34 @@
    ]
   },
   {
+   "title": "＜スピリットサークル＞テレビアニメ ノンクレジットED映像公開 佐藤竜雄監督が絵コンテ担当 初回3時間SPで追加キャスト発表",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXSERRRVB0Sm5VcDh1YWNMZk5OOERxSDBGWVVwWUxUcXNSVGlMUkVCckxFNldPd3dLcURQMXFaREQwMWFTZk5oeVN2NkV5ekFHTEw0bk9Ba0REYUtpZ3pLSV9WUmtZNGsxM0RXX0tRRlFSNmRsYWFvRkZ3WDZtYjQ?oc=5",
+   "pubDate": "2026-12-27T12:00:00.000Z",
+   "firstSeen": "2026-12-27T22:18:01.870Z",
+   "image": null,
+   "source": "Yahoo!ニュース",
+   "sourceId": "gnews-anime",
+   "syndicated": true,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 20,
+   "categories": [
+    "cast"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Yahoo!ニュース",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXSERRRVB0Sm5VcDh1YWNMZk5OOERxSDBGWVVwWUxUcXNSVGlMUkVCckxFNldPd3dLcURQMXFaREQwMWFTZk5oeVN2NkV5ekFHTEw0bk9Ba0REYUtpZ3pLSV9WUmtZNGsxM0RXX0tRRlFSNmRsYWFvRkZ3WDZtYjQ?oc=5",
+     "via": "Googleニュース「アニメ」",
+     "syndicated": true
+    }
+   ]
+  },
+  {
    "title": "【ニケ】ドロシー：ゴッデスの評価と声優 | おすすめ編成･キューブ･オバロ【NIKKE】",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ybXVCMXF1eHRLdVBwOEJSOGtLMk02ZjNXUWxmd3pjenZlS3ZHMjE0YTRJbGJiN2NaRFlxY2VwR0RiTDl1QkItVEsxWjl1WXBIOEhaTWZGU2k?oc=5",
@@ -12694,6 +12869,13 @@
      "name": "オタク総研（Yahoo!ニュース エンタメ）",
      "sourceId": "yahoo-ent",
      "link": "https://news.yahoo.co.jp/articles/18559b62e3c369649310ee8a0de8b5ca3b74b150?source=rss",
+     "syndicated": true
+    },
+    {
+     "name": "オタク総研（Yahoo!ニュース）",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02WnU2M0RWaU5wc3JrRUstcU52Z1VENUoxVEJKQmRKWWNFMjRQZWp2b2hKMXZjY1NrS3JuT0g3SGRoOFluZzhnY3FUSEVoNnk4em51cHg4ZXB0QkgwX3J0b0g2ZnRMdnNmaWRFSjZDUzFoS2RfN1RZU29IVGM1X0E?oc=5",
+     "via": "Googleニュース「アニメ」",
      "syndicated": true
     }
    ]
@@ -14969,7 +15151,7 @@
    "firstSeen": "2026-12-27T06:17:58.994Z",
    "image": null,
    "source": "オリコンニュース",
-   "sourceId": "gnews-seiyu",
+   "sourceId": "gnews-anime",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -14985,9 +15167,9 @@
    "sources": [
     {
      "name": "オリコンニュース",
-     "sourceId": "gnews-seiyu",
+     "sourceId": "gnews-anime",
      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAzZU1kSFRaSU5iSGVlbVdfb1V2NDJ1bk5aNGpUQjdqZ21nOFNDVC1jQU5RWnlDY1R5UzJjc01SMHdnOEZBX0M1YkNVcFM?oc=5",
-     "via": "Googleニュース「声優」"
+     "via": "Googleニュース「アニメ」"
     }
    ]
   },
@@ -18250,37 +18432,6 @@
    ]
   },
   {
-   "title": "【ブラクロ】アニメ『ブラッククローバー』Final Season制作決定！ キャスト9名の直筆コメントとED主題歌＆感動名場面で彩るスペシャルサンクスムービーも公開",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5yX0M2cXRHQmhGQVN3cGpiMXB6X1hFUFZrNmJnb3RlaVluVXJienYzMkFSa01keHNRVXJ6aU5YVWZTN29zQ2V0SDlkZXQzdw?oc=5",
-   "pubDate": "2026-12-26T20:22:20.000Z",
-   "firstSeen": "2026-12-26T21:18:06.653Z",
-   "image": null,
-   "source": "PASH! PLUS",
-   "sourceId": "gnews-anime",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 16,
-   "categories": [
-    "new",
-    "cast",
-    "music"
-   ],
-   "works": [
-    "ブラッククローバー"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PASH! PLUS",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5yX0M2cXRHQmhGQVN3cGpiMXB6X1hFUFZrNmJnb3RlaVluVXJienYzMkFSa01keHNRVXJ6aU5YVWZTN29zQ2V0SDlkZXQzdw?oc=5",
-     "via": "Googleニュース「アニメ」"
-    }
-   ]
-  },
-  {
    "title": "矢吹奈子 今年の漢字は「新」 「楽しくお芝居ができるようになった一年」声優にも初挑戦(スポニチアネックス)",
    "summary": "女優の矢吹奈子（25）が26日、都内で2027年カレンダーの発売記念イベントを行った。【写真】矢吹奈子 純白ウェディングドレスS！ 今年は韓国アニメ映画「縁の手紙」で声優に初挑戦したほか、俳優としてド",
    "link": "https://news.yahoo.co.jp/articles/8ae2eac8da56e7bb6f9d80ae669fdcc7a5d9e9b1?source=rss",
@@ -19032,32 +19183,40 @@
    "pubDate": "2026-12-26T14:50:00.000Z",
    "firstSeen": "2026-12-26T15:18:00.854Z",
    "image": null,
-   "source": "ナタリー",
-   "sourceId": "gnews-anime",
+   "source": "コミックナタリー",
+   "sourceId": "natalie-comic",
    "syndicated": false,
-   "kind": "aggregator",
+   "kind": "specialist",
    "lang": "ja",
    "score": 17,
    "categories": [
     "new",
     "cast",
     "visual",
-    "broadcast"
+    "broadcast",
+    "music"
    ],
-   "works": [],
+   "works": [
+    "ブラッククローバー"
+   ],
    "spoiler": false,
    "sources": [
     {
-     "name": "ナタリー",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9fRGRaS2pPN0NyaVVWQXlndXFUZEdFaGwxWHBLaWZkV2NjaGxYWGhMY2tmRllsZFFjWk93c0dhTC1scDFKLVpnTEloYTE?oc=5",
-     "via": "Googleニュース「アニメ」"
+     "name": "コミックナタリー",
+     "sourceId": "natalie-comic",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9fRGRaS2pPN0NyaVVWQXlndXFUZEdFaGwxWHBLaWZkV2NjaGxYWGhMY2tmRllsZFFjWk93c0dhTC1scDFKLVpnTEloYTE?oc=5"
     },
     {
      "name": "WEBザテレビジョン",
      "sourceId": "gnews-seiyu",
      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9FUnlqMnpJTWF0U1VwX2pEbnR4SjdYRDFYRndZTGFGVWZNU3JYZUdfS2kwMl9rREp3MjVneWtlZ1dPU0p1aVZETldPMFJZUQ?oc=5",
      "via": "Googleニュース「声優」"
+    },
+    {
+     "name": "PASH! PLUS",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5yX0M2cXRHQmhGQVN3cGpiMXB6X1hFUFZrNmJnb3RlaVluVXJienYzMkFSa01keHNRVXJ6aU5YVWZTN29zQ2V0SDlkZXQzdw?oc=5",
+     "via": "Googleニュース「アニメ」"
     },
     {
      "name": "コミックナタリー（Yahoo!ニュース エンタメ）",
@@ -40738,6 +40897,36 @@
      "sourceId": "yahoo-ent",
      "link": "https://news.yahoo.co.jp/articles/5a330e51922e4d3b159bad283787166afc6ae5f7?source=rss",
      "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "直木賞作家・小川哲氏の『屁理屈と哲学』がオーディオブックに！ 声優・梅原裕一郎氏の朗読で12月25日（金）配信開始。",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GU3Q3VlI5dENfRU1FaHlaZEc3anp4TkVnREVrMTQ3UDNDWnM2Zno4ZXJZeWpYajNlU2dWTTN5OGdMZWZYY0pGSktSeUlBcUFqN3Z5UGUyb1d3NU5VNHR0aHY4OGpCMHhKcFBJ?oc=5",
+   "pubDate": "2026-12-25T01:00:03.000Z",
+   "firstSeen": "2026-12-27T22:18:01.870Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "gnews-seiyu",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "broadcast",
+    "cast"
+   ],
+   "works": [
+    "屁理屈と哲学"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "gnews-seiyu",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GU3Q3VlI5dENfRU1FaHlaZEc3anp4TkVnREVrMTQ3UDNDWnM2Zno4ZXJZeWpYajNlU2dWTTN5OGdMZWZYY0pGSktSeUlBcUFqN3Z5UGUyb1d3NU5VNHR0aHY4OGpCMHhKcFBJ?oc=5",
+     "via": "Googleニュース「声優」"
     }
    ]
   },
@@ -197832,189 +198021,6 @@
      "name": "MEDIAMIXI",
      "sourceId": "gnews-anime",
      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0wRllGUDVwRlg0eU5kMDVrS0RLMjZQQ01sRGRYamtnc1hXcmpwZ1g0a3VSbXU4MU5WUk8ycU5RdmNuOVVfcklF?oc=5",
-     "via": "Googleニュース「アニメ」"
-    }
-   ]
-  },
-  {
-   "title": "さらさ、TVアニメ『茉莉花官吏伝』EDテーマとして新曲「諦めの悪い星」を書きおろし 新アーティスト写真公開",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Uc1VjdF9HNzc1ZVItN2JvSG9Kbzhkdk9OSHliZ0R2aThJOXJNYUMtZ0E0SXdzMzZHZDVZeGZFcEMxZ01mOEFIOW1fRmo2WEhJQlZaZTBaN18xY0taaEE?oc=5",
-   "pubDate": "2026-12-14T01:53:00.000Z",
-   "firstSeen": "2026-12-14T02:17:53.422Z",
-   "image": null,
-   "source": "CDJournal.com",
-   "sourceId": "gnews-anime",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 24,
-   "categories": [
-    "music"
-   ],
-   "works": [
-    "茉莉花官吏伝"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "CDJournal.com",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Uc1VjdF9HNzc1ZVItN2JvSG9Kbzhkdk9OSHliZ0R2aThJOXJNYUMtZ0E0SXdzMzZHZDVZeGZFcEMxZ01mOEFIOW1fRmo2WEhJQlZaZTBaN18xY0taaEE?oc=5",
-     "via": "Googleニュース「アニメ」"
-    },
-    {
-     "name": "CDJournal（Yahoo!ニュース）",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hSzYxblVRelFyOHI5emZRSlU5aXNQZ3VSQTNvclI0aWk0UHZtTG44QVpCX3F1NnM1RS1tVzE4R1BnTk0zOTBEN2xScVVJQzNueUM5V3pfUDFGMmpfYXZmTGllbGQxUURXNGxGYVpCb0JLOGd0QWg2LVdDNkZLYms?oc=5",
-     "via": "Googleニュース「アニメ」",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "バンダイナムコENT、新作ショートアニメ『パックマン ふわふわふれんず』を27年1月より公式YouTubeチャンネルで公開",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5UbXRpX3puQnhvaWJaZ0xSSUNDNkJRQUYzWVRrOHlROW9NNFRwenlHZlRwZFZBa3JWRHBpa0JTU1VfQmVu?oc=5",
-   "pubDate": "2026-12-14T01:41:15.000Z",
-   "firstSeen": "2026-12-14T02:17:53.422Z",
-   "image": null,
-   "source": "gamebiz【ゲームビズ】",
-   "sourceId": "gnews-anime",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "works": [
-    "パックマン ふわふわふれんず"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "gamebiz【ゲームビズ】",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5UbXRpX3puQnhvaWJaZ0xSSUNDNkJRQUYzWVRrOHlROW9NNFRwenlHZlRwZFZBa3JWRHBpa0JTU1VfQmVu?oc=5",
-     "via": "Googleニュース「アニメ」"
-    }
-   ]
-  },
-  {
-   "title": "アニメ「魔入りました！入間くん」の描き下ろし ぬいぐるみと一緒ver. トレーディングアクリルカードなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
-   "summary": "株式会社アルマビアンカはオリジナルグッズを展開する通販サイト、「AMNIBUS」にてアニメ「魔入りました！入間くん」の商品11種の受注を開始いたします。 株式会社アルマビアンカ（本社：東京都中野区、代表取...",
-   "link": "https://prtimes.jp/main/html/rd/p/000009939.000016064.html",
-   "pubDate": "2026-12-14T01:40:58.000Z",
-   "firstSeen": "2026-12-14T03:17:54.551Z",
-   "image": null,
-   "source": "PR TIMES",
-   "sourceId": "prtimes",
-   "syndicated": false,
-   "kind": "press",
-   "lang": "ja",
-   "score": 18,
-   "categories": [
-    "goods"
-   ],
-   "works": [
-    "魔入りました!入間くん",
-    "HUNTER×HUNTER"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PR TIMES",
-     "sourceId": "prtimes",
-     "link": "https://prtimes.jp/main/html/rd/p/000009939.000016064.html"
-    },
-    {
-     "name": "毎日新聞",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96R1VfZW1GRml5eDNTdS1uVFF1ZWdyaTFHRzhoUFlNMFJheTdjQnhrNk0xZTVGZG1TeWhaTDI4VzF2UUxSNDl1SlBtS0FwakxwaFhzNVVELVZzamhPY3UxVmZEcXc4V25Q?oc=5",
-     "via": "Googleニュース「アニメ」"
-    }
-   ]
-  },
-  {
-   "title": "ユニクロから「mofusand」の新作UTが4月上旬発売！「いちごとにゃんこ」にフィーチャーした全5種類",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/14/192628.html",
-   "pubDate": "2026-12-14T01:40:03.000Z",
-   "firstSeen": "2026-12-14T02:17:53.422Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "general",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/14/192628.html"
-    }
-   ]
-  },
-  {
-   "title": "山本裕典、恩師から「売れねえ」と言われた過去 コンプレックスを武器に15年ぶり声優挑戦",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ZNndfVWhQMS0zeTVfMFE5RnZxVnluTUUwLXczMXl0OWx0V3Vzdk5vR3VGTmF6dWlrbnNxajJBNUh1eE5SekF0NjVTZ3hMZGtS?oc=5",
-   "pubDate": "2026-12-14T01:40:00.000Z",
-   "firstSeen": "2026-12-14T02:17:53.422Z",
-   "image": null,
-   "source": "ENCOUNT",
-   "sourceId": "gnews-seiyu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "cast"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ENCOUNT",
-     "sourceId": "gnews-seiyu",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ZNndfVWhQMS0zeTVfMFE5RnZxVnluTUUwLXczMXl0OWx0V3Vzdk5vR3VGTmF6dWlrbnNxajJBNUh1eE5SekF0NjVTZ3hMZGtS?oc=5",
-     "via": "Googleニュース「声優」"
-    },
-    {
-     "name": "ENCOUNT（Yahoo!ニュース）",
-     "sourceId": "gnews-seiyu",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zeF9SVUo3WGtwMnVfel9HU2pTOUs3akcxbEU0d0Q3VGFBUHdrcXpSZUM4aUlJcFIyUlNlRWpRbXpkeG9JZjM1RTlwcEFOXzEtcXNLRGprTHlNU2NPZDNyMkI1ajFCbXdOcWpic09qY1dmRjhBaTRid1JSdTV3VTQ?oc=5",
-     "via": "Googleニュース「声優」",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "【今日は何の日？】バンダイ、アニメ「ドラゴンボール」シリーズの商品・サービスを欧州でファミリー層に展開すると発表（2018年12月14日）",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5qQXk1LXRtTVFhX2pwbnJnM3dqLXBqUWJVeDFCazc0VENzS0M2X3AxZmFmMEsxOGhvZUdiaEhvLVpsZmYx?oc=5",
-   "pubDate": "2026-12-14T01:35:18.000Z",
-   "firstSeen": "2026-12-14T02:17:53.422Z",
-   "image": null,
-   "source": "gamebiz【ゲームビズ】",
-   "sourceId": "gnews-anime",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 8,
-   "categories": [],
-   "works": [
-    "ドラゴンボール"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "gamebiz【ゲームビズ】",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5qQXk1LXRtTVFhX2pwbnJnM3dqLXBqUWJVeDFCazc0VENzS0M2X3AxZmFmMEsxOGhvZUdiaEhvLVpsZmYx?oc=5",
      "via": "Googleニュース「アニメ」"
     }
    ]
