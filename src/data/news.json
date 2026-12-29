@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-29T20:22:14.409Z",
+ "generatedAt": "2026-12-29T21:18:53.378Z",
  "count": 6000,
  "dedupe": {
-  "exact": 6755,
-  "syndicated": 758,
-  "similar": 953,
-  "syndicatedTotal": 7305,
-  "syndicatedLeft": 1153
+  "exact": 6761,
+  "syndicated": 759,
+  "similar": 954,
+  "syndicatedTotal": 7312,
+  "syndicatedLeft": 1155
  },
  "calendar": [
   {
@@ -4012,20 +4012,6 @@
    "title": "【2027冬アニメ】1月放送のアニメ一覧（放送開始日＆配信情報＆声優・スタッフ＆あらすじ）",
    "link": "https://animeanime.jp/article/2026/12/17/105699.html",
    "source": "アニメ！アニメ！",
-   "sources": 1,
-   "categories": [],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
-   "date": "2027-01",
-   "precision": "month",
-   "verb": "broadcast",
-   "label": "放送",
-   "work": null,
-   "title": "月蝕會議、エンドウ.（Gt）のコラム\"月蝕會議室24時\"第32回公開。千穐楽を迎えた\"HAPPEY MUSICAL「えぶりでいホスト」\"と、来年1月から放送のTVアニメ\"カリスマ\"について綴る",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PVGtudDBsM3VndjBGX2hzQ2ZXZG5sMjltZFlBNlYwLUY5cUNmVWxnOGNOWE1zdktROHoyelllN3ZMOGJGOXR4ZUtyVlF6ZnRiQVE1TG5qWUQ4OXJLcFQ0dnRCT2VhZw?oc=5",
-   "source": "Skream!",
    "sources": 1,
    "categories": [],
    "platforms": [],
@@ -8278,7 +8264,7 @@
    "title": "ポリゴン・ピクチュアズ、TVアニメ『重兵装型女子高生』を制作 2027年4月放送開始",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5xUUtlWEx3dnNxN3VhZXZZVms4YjNzY0VTZFI1UG9qZVlrYW1kbHlYYUt4MEF3MkM3aXlqV3JRZXNBaFJMNHdUSm9wS2dkVnViYUZlMi1fZm9GdWJEazVaeGUxTDRDek1qN1FWRWdjUlZvMm05aWxLVA?oc=5",
    "source": "アットエス",
-   "sources": 25,
+   "sources": 24,
    "categories": [
     "broadcast"
    ],
@@ -8698,22 +8684,6 @@
     "broadcast",
     "visual",
     "cast"
-   ],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
-   "date": "2027-04",
-   "precision": "month",
-   "verb": "broadcast",
-   "label": "放送",
-   "work": null,
-   "title": "「重兵装型女子高生」27年4月放送開始 主人公・壱役に水瀬いのり チームメイト役に藤代侑李、遠野ひかる、伊瀬茉莉也ら",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5HX0pfMU1oX0hEQjA1cGZhRDdncVhsRWRUNG1PS2pvcHgxQzJKc0xiZzFWdzJxczFnY3c3dTVsSndkLWMyNUpsa0RTVQ?oc=5",
-   "source": "アニメハック",
-   "sources": 2,
-   "categories": [
-    "broadcast"
    ],
    "platforms": [],
    "spoiler": false
@@ -9210,7 +9180,7 @@
    "title": "TVアニメ『デジモン アオノアカシ』2027年4月4日放送開始！デジモンシリーズ初の学園が舞台",
    "link": "https://nijimen.kusuguru.co.jp/topics/686470",
    "source": "にじめん",
-   "sources": 10,
+   "sources": 8,
    "categories": [
     "broadcast",
     "visual",
@@ -10338,9 +10308,9 @@
    "name": "コミックナタリー",
    "kind": "specialist",
    "lang": "ja",
-   "ok": false,
-   "error": "Status code 503",
-   "fetched": 0,
+   "ok": true,
+   "error": null,
+   "fetched": 100,
    "archived": 749,
    "accepted": 748
   },
@@ -10385,7 +10355,7 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 2028,
+   "archived": 2029,
    "accepted": 855
   },
   {
@@ -10393,20 +10363,20 @@
    "name": "Googleニュース「アニメ」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": false,
-   "error": "Status code 503",
-   "fetched": 0,
-   "archived": 4721,
-   "accepted": 4539
+   "ok": true,
+   "error": null,
+   "fetched": 100,
+   "archived": 4720,
+   "accepted": 4538
   },
   {
    "id": "gnews-tvanime",
    "name": "Googleニュース「TVアニメ 放送」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": false,
-   "error": "Status code 503",
-   "fetched": 0,
+   "ok": true,
+   "error": null,
+   "fetched": 100,
    "archived": 2320,
    "accepted": 2235
   },
@@ -10415,32 +10385,32 @@
    "name": "Googleニュース「劇場版 アニメ」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": false,
-   "error": "Status code 503",
-   "fetched": 0,
-   "archived": 1635,
-   "accepted": 1527
+   "ok": true,
+   "error": null,
+   "fetched": 100,
+   "archived": 1636,
+   "accepted": 1528
   },
   {
    "id": "gnews-seiyu",
    "name": "Googleニュース「声優」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": false,
-   "error": "Status code 503",
-   "fetched": 0,
-   "archived": 2908,
-   "accepted": 2673
+   "ok": true,
+   "error": null,
+   "fetched": 100,
+   "archived": 2916,
+   "accepted": 2681
   },
   {
    "id": "natalie-eiga",
    "name": "映画ナタリー",
    "kind": "general",
    "lang": "ja",
-   "ok": false,
-   "error": "Status code 503",
-   "fetched": 0,
-   "archived": 988,
+   "ok": true,
+   "error": null,
+   "fetched": 100,
+   "archived": 989,
    "accepted": 173
   },
   {
@@ -10451,8 +10421,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 2021,
-   "accepted": 933
+   "archived": 2022,
+   "accepted": 934
   },
   {
    "id": "4gamer",
@@ -10507,7 +10477,7 @@
    "error": null,
    "fetched": 50,
    "archived": 30230,
-   "accepted": 3459
+   "accepted": 3462
   },
   {
    "id": "prtimes",
@@ -10517,7 +10487,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 28623,
+   "archived": 28618,
    "accepted": 597
   },
   {
@@ -10528,8 +10498,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 698,
-   "accepted": 698
+   "archived": 699,
+   "accepted": 699
   },
   {
    "id": "mal",
@@ -10556,6 +10526,146 @@
  ],
  "items": [
   {
+   "title": "M!LK、紅白前日に本格コント挑戦 衝撃の“新衣装”で団体芸披露「M!LKしようぜ！」ソロキービジュアル＆企画詳細一挙公開【コメント】(モデルプレス)",
+   "summary": "【モデルプレス＝2026/12/30】12月30日（水）23時よりフジテレビにて放送される、5人組ダンスボーカルグループ・M!LKの冠総合バラエティー特番『M!LKしようぜ！』。放送を目前に控え、メン",
+   "link": "https://news.yahoo.co.jp/articles/2f37812beb79a123d4bb4bae00570ff457785fd7?source=rss",
+   "pubDate": "2026-12-29T21:00:05.000Z",
+   "firstSeen": "2026-12-29T21:17:59.095Z",
+   "image": null,
+   "source": "モデルプレス（Yahoo!ニュース エンタメ）",
+   "sourceId": "yahoo-ent",
+   "syndicated": true,
+   "kind": "general",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "visual"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "モデルプレス（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/2f37812beb79a123d4bb4bae00570ff457785fd7?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "『勝利の女神：NIKKE』ソーダが迫力満点の戦闘ポーズ！可愛らしいメイド姿と、背中を覆う武器のギャップに注目",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/30/193496.html",
+   "pubDate": "2026-12-29T21:00:02.000Z",
+   "firstSeen": "2026-12-29T21:17:59.095Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "general",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "goods"
+   ],
+   "works": [
+    "勝利の女神:NIKKE"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/30/193496.html"
+    },
+    {
+     "name": "インサイド（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/e14f8d966b9df2ead266af91bde4facde616c01a?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "『M!LKしようぜ！』ソロキービジュアル解禁 テレビ初の本格コント＆SPライブの詳細も【コメントあり】(TV LIFE web)",
+   "summary": "12月30日（水）に放送されるM!LKの冠総合バラエティー特番『M!LKしようぜ！』（フジテレビ系 午後11時～深夜0時）のソロキービジュアルと企画の詳細が解禁された。【写真】コント「明日の紅白は、最",
+   "link": "https://news.yahoo.co.jp/articles/b0de3d3bdd69ab4b20284aa4f404d616b68e5f9b?source=rss",
+   "pubDate": "2026-12-29T21:00:00.000Z",
+   "firstSeen": "2026-12-29T21:17:59.095Z",
+   "image": null,
+   "source": "TV LIFE web（Yahoo!ニュース エンタメ）",
+   "sourceId": "yahoo-ent",
+   "syndicated": true,
+   "kind": "general",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "visual"
+   ],
+   "works": [
+    "M!LKしようぜ!"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "TV LIFE web（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/b0de3d3bdd69ab4b20284aa4f404d616b68e5f9b?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "Toaru Anbu no Item Manga Ends",
+   "summary": "Manga launched in October 2023",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-29/toaru-anbu-no-item-manga-ends/.245293",
+   "pubDate": "2026-12-29T21:00:00.000Z",
+   "firstSeen": "2026-12-29T21:17:59.095Z",
+   "image": null,
+   "source": "Anime News Network",
+   "sourceId": "ann",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 4,
+   "categories": [
+    "media"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Anime News Network",
+     "sourceId": "ann",
+     "link": "https://www.animenewsnetwork.com/news/2026-12-29/toaru-anbu-no-item-manga-ends/.245293"
+    }
+   ]
+  },
+  {
+   "title": "Studio Ghibli Gives My Neighbor Totoro an Adorable New Release for Under $3",
+   "summary": "Studio Ghibli releases adorable new acorn canisters, perfect for My Neighbor Totoro fans, and under $3.",
+   "link": "https://www.cbr.com/studio-ghibli-my-neighbor-totoro-acorn-container-new-release/",
+   "pubDate": "2026-12-29T20:20:18.000Z",
+   "firstSeen": "2026-12-29T21:17:59.095Z",
+   "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2024/05/mei-scratching-totoro-s-nose-in-my-neighbor-totoro-1.jpg",
+   "source": "CBR Anime News",
+   "sourceId": "cbr-anime",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "CBR Anime News",
+     "sourceId": "cbr-anime",
+     "link": "https://www.cbr.com/studio-ghibli-my-neighbor-totoro-acorn-container-new-release/"
+    }
+   ]
+  },
+  {
    "title": "Ryōma Kitada Launches Yua-san wa (Kakko) Kawaii Manga",
    "summary": "Manga about cute boy that wants to be cool, along with his beautiful older neighbor",
    "link": "https://www.animenewsnetwork.com/news/2026-12-29/ryoma-kitada-launches-yua-san-wa-kawaii-manga/.245294",
@@ -10578,6 +10688,40 @@
      "name": "Anime News Network",
      "sourceId": "ann",
      "link": "https://www.animenewsnetwork.com/news/2026-12-29/ryoma-kitada-launches-yua-san-wa-kawaii-manga/.245294"
+    }
+   ]
+  },
+  {
+   "title": "人気声優、旧北國街道巡る 「ハイキュー‼」立花慎之介さん 先月、野々市訪問で企画動画配信へ｜地域｜石川のニュース",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB1c2JQSjRpOW95ZW10NlczWmgzdmx6M3JCSm0tcnJBSHJFdGtyWTRFNjZGd0Z0djBHWXNjMm1tVVY4Rk0wa2JFcl9XX2VMcUFtUVVSQm4zcw?oc=5",
+   "pubDate": "2026-12-29T20:00:00.000Z",
+   "firstSeen": "2026-12-29T21:17:59.095Z",
+   "image": null,
+   "source": "北國新聞",
+   "sourceId": "gnews-seiyu",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "cast"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "北國新聞",
+     "sourceId": "gnews-seiyu",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB1c2JQSjRpOW95ZW10NlczWmgzdmx6M3JCSm0tcnJBSHJFdGtyWTRFNjZGd0Z0djBHWXNjMm1tVVY4Rk0wa2JFcl9XX2VMcUFtUVVSQm4zcw?oc=5",
+     "via": "Googleニュース「声優」"
+    },
+    {
+     "name": "北國新聞社（Yahoo!ニュース）",
+     "sourceId": "gnews-seiyu",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81c1Nlek03XzQ1ZktKbTBFekVBbkdDY05nbHJNejlHVXFYU3JOTXNGb3pRaWNqNjAzRFMzZmRjby1Qbng4dVdzc1BtalJha0NwTFBndVhZNjNfUG1SbU5TXzV5VXhQa0REZzFLSmdkVjAwMUVBcThiaDJzNzhzblE?oc=5",
+     "via": "Googleニュース「声優」",
+     "syndicated": true
     }
    ]
   },
@@ -10902,7 +11046,7 @@
    ]
   },
   {
-   "title": "アニメと ～芹澤 優～ - www.tv-tokyo.co.jp",
+   "title": "アニメと ～芹澤 優～(テレ東、2027/1/5 26:35 OA)の番組情報ページ - www.tv-tokyo.co.jp",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNTZzMEZCdGZiYi1jRjFmYmVmUEttRWoyRXctTEt5ZlV3UndOT3dfSkI3eDBiUnZtZFJsLXhRd2tid1k5dTk3SEk5QkVEekRrZ1hGTlEyc0h3NnBwMmJjNlp0Ty1uUkZEdjFlNFhqSmxRSmdPTU1IZ2stbHdFTGs0OWVqci1XVTFJdmd6TGcwMA?oc=5",
    "pubDate": "2026-12-29T15:06:50.000Z",
@@ -11227,6 +11371,35 @@
      "name": "にじめん",
      "sourceId": "nijimen",
      "link": "https://nijimen.kusuguru.co.jp/articles/693506"
+    }
+   ]
+  },
+  {
+   "title": "声優イアン・カルドーニ、『リック・アンド・モーティ』リック役は「気づかれないこと」が仕事だった",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNVFhDOFAzXzBzYTg4LXlCa0hPUlVJUHZlU1Y2bE1PQVYwaHZHOExOSG9ULUR4MXR2cVNxSkpHREI0eVQxNmNYN0pudEtITUFZSExnbW9QZzlfNFQyQ0hfbEoyTWhLSFB5d04wT3hJcGljZTRUa2pBdGdYeFJWZ2F2UDZseDZ3b2FlelF6dE93cWg5akRZMVpJU21IS2FzQS1QM0ktTnNlak1sQndScDZ3RTNzY3hkMEpneTVmVm9LOERKOHNzcW1EcjR6SFBDWGZKYVI4QkhER2d4ZTlVMEcyazNGWFlnZFBxd05VU2djYmwydFRvaFFtdGlLSUQxYWZBN19LZjlNMVJMVktkUVZZTnYwdnMzdHFpUjlma2MxV1I2ZTdqS2FldGo2R0ljR3FtQzhkTUdPeWU?oc=5",
+   "pubDate": "2026-12-29T13:04:27.000Z",
+   "firstSeen": "2026-12-29T21:17:59.095Z",
+   "image": null,
+   "source": "Martin Cid Magazine",
+   "sourceId": "gnews-seiyu",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "cast"
+   ],
+   "works": [
+    "リック・アンド・モーティ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Martin Cid Magazine",
+     "sourceId": "gnews-seiyu",
+     "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNVFhDOFAzXzBzYTg4LXlCa0hPUlVJUHZlU1Y2bE1PQVYwaHZHOExOSG9ULUR4MXR2cVNxSkpHREI0eVQxNmNYN0pudEtITUFZSExnbW9QZzlfNFQyQ0hfbEoyTWhLSFB5d04wT3hJcGljZTRUa2pBdGdYeFJWZ2F2UDZseDZ3b2FlelF6dE93cWg5akRZMVpJU21IS2FzQS1QM0ktTnNlak1sQndScDZ3RTNzY3hkMEpneTVmVm9LOERKOHNzcW1EcjR6SFBDWGZKYVI4QkhER2d4ZTlVMEcyazNGWFlnZFBxd05VU2djYmwydFRvaFFtdGlLSUQxYWZBN19LZjlNMVJMVktkUVZZTnYwdnMzdHFpUjlma2MxV1I2ZTdqS2FldGo2R0ljR3FtQzhkTUdPeWU?oc=5",
+     "via": "Googleニュース「声優」"
     }
    ]
   },
@@ -33026,6 +33199,12 @@
      "via": "Googleニュース「アニメ」"
     },
     {
+     "name": "山陽新聞",
+     "sourceId": "gnews-seiyu",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HdHo5RUx2OVBBQ0pfMUxfV19CaDYyN2lEM0JEOVliVFQ0RnNWR2pfUU9mUHEzekN6Z2s5SzZaRjR0MzFQdHNkUXBRdkd5TUs5SEE?oc=5",
+     "via": "Googleニュース「声優」"
+    },
+    {
      "name": "オリコン（Yahoo!ニュース エンタメ）",
      "sourceId": "yahoo-ent",
      "link": "https://news.yahoo.co.jp/articles/52804ff08e848e56ec6626caf523803f8bc34622?source=rss",
@@ -34352,6 +34531,13 @@
      "name": "ライブドアニュース",
      "sourceId": "gnews-seiyu",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pOUl5M21VSFRpbHZZeGRBSk1Jam9fQ29QOHBfWjlrZXhGX3pQVC1CVXQtaHU2TXhPOHlNaGE0QmxkVXQ0UkhQcUZuUDdYNEZMOVVfOHFKQ2lnVG9EQ3NZ?oc=5",
+     "via": "Googleニュース「声優」",
+     "syndicated": true
+    },
+    {
+     "name": "Yahoo!ニュース",
+     "sourceId": "gnews-seiyu",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YdjZGSGtJM1JZOWVVNGZTRWdKOUNFVTAyaU9xYkhza2ZhelF5Z29zaHNSdXpZVlh1T2RPcS16aExBYnhDWk5LeXc5Q2JZSVRvTXJTSFhGRkdFUE1XTHNtdzA3RjFuMUJfT2M0WXZ1VFMwMm9zT1I3Y1VHakFiLUE?oc=5",
      "via": "Googleニュース「声優」",
      "syndicated": true
     }
@@ -197863,213 +198049,6 @@
      "name": "PR TIMES",
      "sourceId": "prtimes",
      "link": "https://prtimes.jp/main/html/rd/p/000001171.000069812.html"
-    }
-   ]
-  },
-  {
-   "title": "【アニメイトガールズフェスティバル2026 (AGF2026)】「大河幻想ラジオドラマ 魔道祖師」の事後通販スタート！",
-   "summary": "アニメイトガールズフェスティバル2026 (AGF2026)・有楽町マルイ 7Fにて開催しておりました「大河幻想ラジオドラマ 魔道祖師」の商品をTHEキャラ通販サイトにて事後通販受付中です！ ぜひこの機会をお見逃しなく...",
-   "link": "https://prtimes.jp/main/html/rd/p/000001170.000069812.html",
-   "pubDate": "2026-12-15T09:00:00.000Z",
-   "firstSeen": "2026-12-15T09:17:53.473Z",
-   "image": null,
-   "source": "PR TIMES",
-   "sourceId": "prtimes",
-   "syndicated": false,
-   "kind": "press",
-   "lang": "ja",
-   "score": 10,
-   "categories": [
-    "event"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PR TIMES",
-     "sourceId": "prtimes",
-     "link": "https://prtimes.jp/main/html/rd/p/000001170.000069812.html"
-    }
-   ]
-  },
-  {
-   "title": "新作アニメ『デジモンアオノアカシ』2027年4月4日あさ9時スタート。初めての“学園”舞台デジモンアニメ",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9saFNuQ0h4ZXBUMWgxZ3hocTF4Tk5HSV8taFp0RUlBcExWTzlfLWNweVdCdzljbDV3SDYybmIzeTAzcUNzX0I2eF81elM0NW1iVUJJVDdQUQ?oc=5",
-   "pubDate": "2026-12-15T09:00:00.000Z",
-   "firstSeen": "2026-12-15T10:17:58.965Z",
-   "image": null,
-   "source": "ファミ通",
-   "sourceId": "gnews-anime",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 16,
-   "categories": [
-    "new",
-    "stage"
-   ],
-   "works": [
-    "デジモンアオノアカシ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ファミ通",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9saFNuQ0h4ZXBUMWgxZ3hocTF4Tk5HSV8taFp0RUlBcExWTzlfLWNweVdCdzljbDV3SDYybmIzeTAzcUNzX0I2eF81elM0NW1iVUJJVDdQUQ?oc=5",
-     "via": "Googleニュース「アニメ」"
-    }
-   ]
-  },
-  {
-   "title": "「重兵装型女子高生」27年4月放送開始 主人公・壱役に水瀬いのり チームメイト役に藤代侑李、遠野ひかる、伊瀬茉莉也ら",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5HX0pfMU1oX0hEQjA1cGZhRDdncVhsRWRUNG1PS2pvcHgxQzJKc0xiZzFWdzJxczFnY3c3dTVsSndkLWMyNUpsa0RTVQ?oc=5",
-   "pubDate": "2026-12-15T09:00:00.000Z",
-   "firstSeen": "2026-12-15T10:17:58.965Z",
-   "image": null,
-   "source": "アニメハック",
-   "sourceId": "gnews-tvanime",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 6,
-   "categories": [
-    "broadcast"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "アニメハック",
-     "sourceId": "gnews-tvanime",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5HX0pfMU1oX0hEQjA1cGZhRDdncVhsRWRUNG1PS2pvcHgxQzJKc0xiZzFWdzJxczFnY3c3dTVsSndkLWMyNUpsa0RTVQ?oc=5",
-     "via": "Googleニュース「TVアニメ 放送」"
-    },
-    {
-     "name": "Yahoo!ニュース",
-     "sourceId": "gnews-tvanime",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9yM3ZDQVgxN0ozUVVwTUZrdlRISFRkanFHdmpRN3JSaElPNEFpX3RIQURhVXMxa0Y5cVB3QmZvX19mYnJyR0RFS3FxdW9jZ0pNY3h5Skoxb1Yxc3IybHdlY1VuSV9iLVllTDFkdEtWMWpNcV95T3ZIaG1uYXg5S1E?oc=5",
-     "via": "Googleニュース「TVアニメ 放送」",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "デジモン30周年記念の最新作は青春学園ストーリー！ TVアニメ『デジモンアオノアカシ』が2027年4月4日よりフジテレビほかにて放送開始",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IOVBVUjBOdE1jdFJWY29CQUc4WXlmVTVGS3JVZmVyeS1sOEtlNWhUZmdUakF0Yi02d3pHXzFUM0E0Z2UzVDF0Q0NLRGowZlhsV0pFOEpmMWlidjNaRF9Zc1Y3eXU2NDBMcDJpdA?oc=5",
-   "pubDate": "2026-12-15T09:00:00.000Z",
-   "firstSeen": "2026-12-15T10:17:58.965Z",
-   "image": null,
-   "source": "Excite エキサイト",
-   "sourceId": "gnews-tvanime",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 18,
-   "categories": [
-    "broadcast"
-   ],
-   "works": [
-    "デジモンアオノアカシ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Excite エキサイト",
-     "sourceId": "gnews-tvanime",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IOVBVUjBOdE1jdFJWY29CQUc4WXlmVTVGS3JVZmVyeS1sOEtlNWhUZmdUakF0Yi02d3pHXzFUM0E0Z2UzVDF0Q0NLRGowZlhsV0pFOEpmMWlidjNaRF9Zc1Y3eXU2NDBMcDJpdA?oc=5",
-     "via": "Googleニュース「TVアニメ 放送」"
-    },
-    {
-     "name": "PASH! PLUS",
-     "sourceId": "gnews-tvanime",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBjd24yN24wM2pjMF91TzJtNXdmcGJ1SE1ISHpQd1dUdjYzV1RjZFh2OVVuTU5za1NyOVgwTmRUZE1QSk1BSU1rVTc2NkNJQQ?oc=5",
-     "via": "Googleニュース「TVアニメ 放送」"
-    }
-   ]
-  },
-  {
-   "title": "アニメ『重兵装型女子高生』2027年4月放送｜水瀬いのりらメインキャスト解禁",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50dWZEWkJTOVN0eVA2UjFrYmQxS29Nd25tTE9weHJybDRYQkxFbHlZZWNXWXFaMHNKaU5reXBrUEoyQk9VRk50NGU2TkFQMTVJamh4RkpQMWxGVGlhUlZfUWRpVC1ZNVF3ejln?oc=5",
-   "pubDate": "2026-12-15T09:00:00.000Z",
-   "firstSeen": "2026-12-15T16:18:01.075Z",
-   "image": null,
-   "source": "アニメイトタイムズ",
-   "sourceId": "gnews-tvanime",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 16,
-   "categories": [
-    "cast"
-   ],
-   "works": [
-    "重兵装型女子高生"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "アニメイトタイムズ",
-     "sourceId": "gnews-tvanime",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50dWZEWkJTOVN0eVA2UjFrYmQxS29Nd25tTE9weHJybDRYQkxFbHlZZWNXWXFaMHNKaU5reXBrUEoyQk9VRk50NGU2TkFQMTVJamh4RkpQMWxGVGlhUlZfUWRpVC1ZNVF3ejln?oc=5",
-     "via": "Googleニュース「TVアニメ 放送」"
-    }
-   ]
-  },
-  {
-   "title": "\"バンドリ！\"のバンド Ave Mujicaや、アニメでは祐天寺にゃむ/アモーリス役の声優も務めるドラマー 米澤 茜、\"Black Pasta\" TOUR海外公演で着用したライヴ衣装デザインがゲキクロ・コラボ・アイテムとして好評予約受付中！メンズモデルカット公開！",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTEVvSWxOVnhhMGFqT3pnUTZ5TDRWdmo2TWFBaXZrTkVFNExnNXlfT0lpS00wdjN3Y3RoN2tzZDhfUTRzaUVTc1ZDNVhkZ29RNmpBZGV1dXJraGFaZWwwMEFBYmdMdVNody15aUxyOVpuaTdYaVZlTngyTUNWeUNhQWw4S3kyRjdKLXpZaEVrNm9GWmFMX1BkekhR?oc=5",
-   "pubDate": "2026-12-15T09:00:00.000Z",
-   "firstSeen": "2026-12-15T17:18:00.292Z",
-   "image": null,
-   "source": "激ロック",
-   "sourceId": "gnews-seiyu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 12,
-   "categories": [
-    "cast",
-    "goods"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "激ロック",
-     "sourceId": "gnews-seiyu",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTEVvSWxOVnhhMGFqT3pnUTZ5TDRWdmo2TWFBaXZrTkVFNExnNXlfT0lpS00wdjN3Y3RoN2tzZDhfUTRzaUVTc1ZDNVhkZ29RNmpBZGV1dXJraGFaZWwwMEFBYmdMdVNody15aUxyOVpuaTdYaVZlTngyTUNWeUNhQWw4S3kyRjdKLXpZaEVrNm9GWmFMX1BkekhR?oc=5",
-     "via": "Googleニュース「声優」"
-    }
-   ]
-  },
-  {
-   "title": "月蝕會議、エンドウ.（Gt）のコラム\"月蝕會議室24時\"第32回公開。千穐楽を迎えた\"HAPPEY MUSICAL「えぶりでいホスト」\"と、来年1月から放送のTVアニメ\"カリスマ\"について綴る",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PVGtudDBsM3VndjBGX2hzQ2ZXZG5sMjltZFlBNlYwLUY5cUNmVWxnOGNOWE1zdktROHoyelllN3ZMOGJGOXR4ZUtyVlF6ZnRiQVE1TG5qWUQ4OXJLcFQ0dnRCT2VhZw?oc=5",
-   "pubDate": "2026-12-15T09:00:00.000Z",
-   "firstSeen": "2026-12-16T09:18:00.977Z",
-   "image": null,
-   "source": "Skream!",
-   "sourceId": "gnews-tvanime",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 16,
-   "categories": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Skream!",
-     "sourceId": "gnews-tvanime",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PVGtudDBsM3VndjBGX2hzQ2ZXZG5sMjltZFlBNlYwLUY5cUNmVWxnOGNOWE1zdktROHoyelllN3ZMOGJGOXR4ZUtyVlF6ZnRiQVE1TG5qWUQ4OXJLcFQ0dnRCT2VhZw?oc=5",
-     "via": "Googleニュース「TVアニメ 放送」"
     }
    ]
   }
