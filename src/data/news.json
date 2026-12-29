@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-29T19:19:09.531Z",
+ "generatedAt": "2026-12-29T20:22:14.409Z",
  "count": 6000,
  "dedupe": {
-  "exact": 6757,
+  "exact": 6755,
   "syndicated": 758,
-  "similar": 954,
-  "syndicatedTotal": 7306,
-  "syndicatedLeft": 1154
+  "similar": 953,
+  "syndicatedTotal": 7305,
+  "syndicatedLeft": 1153
  },
  "calendar": [
   {
@@ -10338,9 +10338,9 @@
    "name": "コミックナタリー",
    "kind": "specialist",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
    "archived": 749,
    "accepted": 748
   },
@@ -10393,20 +10393,20 @@
    "name": "Googleニュース「アニメ」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
-   "archived": 4725,
-   "accepted": 4543
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
+   "archived": 4721,
+   "accepted": 4539
   },
   {
    "id": "gnews-tvanime",
    "name": "Googleニュース「TVアニメ 放送」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
    "archived": 2320,
    "accepted": 2235
   },
@@ -10415,9 +10415,9 @@
    "name": "Googleニュース「劇場版 アニメ」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
    "archived": 1635,
    "accepted": 1527
   },
@@ -10426,20 +10426,20 @@
    "name": "Googleニュース「声優」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
-   "archived": 2909,
-   "accepted": 2674
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
+   "archived": 2908,
+   "accepted": 2673
   },
   {
    "id": "natalie-eiga",
    "name": "映画ナタリー",
    "kind": "general",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
    "archived": 988,
    "accepted": 173
   },
@@ -10506,7 +10506,7 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 30245,
+   "archived": 30230,
    "accepted": 3459
   },
   {
@@ -10517,7 +10517,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 28625,
+   "archived": 28623,
    "accepted": 597
   },
   {
@@ -10528,8 +10528,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 696,
-   "accepted": 696
+   "archived": 698,
+   "accepted": 698
   },
   {
    "id": "mal",
@@ -10555,6 +10555,58 @@
   }
  ],
  "items": [
+  {
+   "title": "Ryōma Kitada Launches Yua-san wa (Kakko) Kawaii Manga",
+   "summary": "Manga about cute boy that wants to be cool, along with his beautiful older neighbor",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-29/ryoma-kitada-launches-yua-san-wa-kawaii-manga/.245294",
+   "pubDate": "2026-12-29T20:00:00.000Z",
+   "firstSeen": "2026-12-29T20:21:26.162Z",
+   "image": null,
+   "source": "Anime News Network",
+   "sourceId": "ann",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 4,
+   "categories": [
+    "media"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Anime News Network",
+     "sourceId": "ann",
+     "link": "https://www.animenewsnetwork.com/news/2026-12-29/ryoma-kitada-launches-yua-san-wa-kawaii-manga/.245294"
+    }
+   ]
+  },
+  {
+   "title": "Psyren ‒ Episode 10",
+   "summary": "The Psyren anime's only real merit as an adaptation, is as a stark reminder that anime isn't an inherently superior medium to manga.",
+   "link": "https://www.animenewsnetwork.com/review/psyren/episode-10/.245335",
+   "pubDate": "2026-12-29T19:30:00.000Z",
+   "firstSeen": "2026-12-29T20:21:26.162Z",
+   "image": null,
+   "source": "Anime News Network",
+   "sourceId": "ann",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 6,
+   "categories": [
+    "media"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Anime News Network",
+     "sourceId": "ann",
+     "link": "https://www.animenewsnetwork.com/review/psyren/episode-10/.245335"
+    }
+   ]
+  },
   {
    "title": "HANA「Cold Night」自身9曲目のストリーミング累計1億回再生突破【ビルボード】(Billboard JAPAN)",
    "summary": "HANA「Cold Night」が、Billboard JAPANのストリーミング累計再生回数1億回を突破した。 「Cold Night」は、TVアニメ『メダリスト』第2期オープニング・テーマに起用さ",
@@ -198018,61 +198070,6 @@
      "sourceId": "gnews-tvanime",
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PVGtudDBsM3VndjBGX2hzQ2ZXZG5sMjltZFlBNlYwLUY5cUNmVWxnOGNOWE1zdktROHoyelllN3ZMOGJGOXR4ZUtyVlF6ZnRiQVE1TG5qWUQ4OXJLcFQ0dnRCT2VhZw?oc=5",
      "via": "Googleニュース「TVアニメ 放送」"
-    }
-   ]
-  },
-  {
-   "title": "『クレヨンしんちゃん』公式チャンネルがABEMAに期間限定開設！映画33作品＆アニメ93話放送",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1JbWhZS3NmdWprenA4RVA4ZDVkc1dCN2RMRHVJc3A0OWR3ajhrcmJnTTJZRVQyaExfQURYb0tDdGhhdHlhbkNfLUdxYUJ5a1ZJb3Rnc01wUjR3QlRFRnFjekt2TEJmaDlsX0t1UXdoNmZBNWZzeFRCazV6VQ?oc=5",
-   "pubDate": "2026-12-15T08:54:09.000Z",
-   "firstSeen": "2026-12-15T09:17:53.473Z",
-   "image": null,
-   "source": "ニコニコニュース",
-   "sourceId": "gnews-movie",
-   "syndicated": true,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "broadcast",
-    "movie"
-   ],
-   "works": [
-    "クレヨンしんちゃん"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ニコニコニュース",
-     "sourceId": "gnews-movie",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1JbWhZS3NmdWprenA4RVA4ZDVkc1dCN2RMRHVJc3A0OWR3ajhrcmJnTTJZRVQyaExfQURYb0tDdGhhdHlhbkNfLUdxYUJ5a1ZJb3Rnc01wUjR3QlRFRnFjekt2TEJmaDlsX0t1UXdoNmZBNWZzeFRCazV6VQ?oc=5",
-     "via": "Googleニュース「劇場版 アニメ」",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "サンリオキャラクターズの新作焼き菓子が「堂島ロールCanvas」に登場！シナモロールやキティ、クロミなどをデザイン",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/15/192732.html",
-   "pubDate": "2026-12-15T08:45:02.000Z",
-   "firstSeen": "2026-12-15T09:17:53.473Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "general",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/15/192732.html"
     }
    ]
   }
