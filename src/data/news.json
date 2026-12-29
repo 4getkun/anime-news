@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-29T15:18:49.764Z",
+ "generatedAt": "2026-12-29T16:21:37.569Z",
  "count": 6000,
  "dedupe": {
-  "exact": 6757,
+  "exact": 6756,
   "syndicated": 758,
   "similar": 955,
-  "syndicatedTotal": 7306,
+  "syndicatedTotal": 7305,
   "syndicatedLeft": 1156
  },
  "calendar": [
@@ -10370,9 +10370,9 @@
    "name": "コミックナタリー",
    "kind": "specialist",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
    "archived": 744,
    "accepted": 743
   },
@@ -10425,9 +10425,9 @@
    "name": "Googleニュース「アニメ」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
    "archived": 4726,
    "accepted": 4544
   },
@@ -10436,9 +10436,9 @@
    "name": "Googleニュース「TVアニメ 放送」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
    "archived": 2323,
    "accepted": 2238
   },
@@ -10447,9 +10447,9 @@
    "name": "Googleニュース「劇場版 アニメ」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
    "archived": 1632,
    "accepted": 1525
   },
@@ -10458,9 +10458,9 @@
    "name": "Googleニュース「声優」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
    "archived": 2908,
    "accepted": 2674
   },
@@ -10469,9 +10469,9 @@
    "name": "映画ナタリー",
    "kind": "general",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
    "archived": 986,
    "accepted": 173
   },
@@ -10483,8 +10483,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 2022,
-   "accepted": 934
+   "archived": 2021,
+   "accepted": 933
   },
   {
    "id": "4gamer",
@@ -10516,7 +10516,7 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1174,
+   "archived": 1175,
    "accepted": 79
   },
   {
@@ -10538,8 +10538,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 30231,
-   "accepted": 3458
+   "archived": 30233,
+   "accepted": 3457
   },
   {
    "id": "prtimes",
@@ -10549,8 +10549,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 28628,
-   "accepted": 598
+   "archived": 28625,
+   "accepted": 597
   },
   {
    "id": "ann",
@@ -10587,6 +10587,34 @@
   }
  ],
  "items": [
+  {
+   "title": "New Konosuba Game Launches for Smartphones, PC on February 28",
+   "summary": "Trailer previews game's theme song by Machico",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-29/new-konosuba-game-launches-for-smartphones-pc-on-february-28/.245318",
+   "pubDate": "2026-12-29T16:00:00.000Z",
+   "firstSeen": "2026-12-29T16:20:48.124Z",
+   "image": null,
+   "source": "Anime News Network",
+   "sourceId": "ann",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [
+    "visual",
+    "music",
+    "game"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Anime News Network",
+     "sourceId": "ann",
+     "link": "https://www.animenewsnetwork.com/news/2026-12-29/new-konosuba-game-launches-for-smartphones-pc-on-february-28/.245318"
+    }
+   ]
+  },
   {
    "title": "アニメと ～芹澤 優～ - www.tv-tokyo.co.jp",
    "summary": "",
@@ -198155,40 +198183,6 @@
      "sourceId": "yahoo-ent",
      "link": "https://news.yahoo.co.jp/articles/bbaef5f32385d712237978c86a5ac07b90d7a190?source=rss",
      "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "灯白社、TVアニメ『東京喰種トーキョーグール』POP UP SHOPの会場の様子を公開",
-   "summary": "株式会社灯白社（本社：東京都渋谷区、代表取締役：小木曽一輝）は、ドン・キホーテ秋葉原店にて開催中のTVアニメ『東京喰種トーキョーグール』POP UP SHOPについて、会場の様子を公開いたしました。また、POP UP...",
-   "link": "https://prtimes.jp/main/html/rd/p/000000123.000074558.html",
-   "pubDate": "2026-12-15T08:00:56.000Z",
-   "firstSeen": "2026-12-15T08:17:52.951Z",
-   "image": null,
-   "source": "PR TIMES",
-   "sourceId": "prtimes",
-   "syndicated": false,
-   "kind": "press",
-   "lang": "ja",
-   "score": 12,
-   "categories": [
-    "event"
-   ],
-   "works": [
-    "東京喰種トーキョーグール"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PR TIMES",
-     "sourceId": "prtimes",
-     "link": "https://prtimes.jp/main/html/rd/p/000000123.000074558.html"
-    },
-    {
-     "name": "毎日新聞",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UeDJkU2lmSy1xNXFzUjVuQTBXdGNnYk9lS0hxeU4wODFGLWhjbE01UmlfSHlnLXpya1MxOE9qVEx2MEl6ei0tOVF2TV90ODB2N2ZVRmR4VWlTQ3E1QXEtSG0xbm1MZzhM?oc=5",
-     "via": "Googleニュース「アニメ」"
     }
    ]
   }
