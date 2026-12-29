@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-29T11:05:17.016Z",
+ "generatedAt": "2026-12-29T11:19:57.497Z",
  "count": 6000,
  "dedupe": {
-  "exact": 6745,
+  "exact": 6740,
   "syndicated": 757,
-  "similar": 947,
-  "syndicatedTotal": 7301,
-  "syndicatedLeft": 1156
+  "similar": 948,
+  "syndicatedTotal": 7299,
+  "syndicatedLeft": 1155
  },
  "calendar": [
   {
@@ -4855,24 +4855,6 @@
    "spoiler": false
   },
   {
-   "date": "2027-01-05",
-   "precision": "day",
-   "verb": "broadcast",
-   "label": "放送",
-   "work": "鍋に弾丸を受けながら",
-   "title": "TVアニメ『鍋に弾丸を受けながら』2027年1月5日より放送開始！ メインキービジュアル、追加キャラクター＆キャストも解禁に",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1SNnVZeDE4U2g1ODdQeENYbWFLekpJWVJBLTQ5NmV1Z0pkQ3lFaU1ORUt4RHF0Y01NaGdvdEdFVzFmN0t2THNZSGUzNEZTUjFNWVJTdQ?oc=5",
-   "source": "eeo",
-   "sources": 1,
-   "categories": [
-    "broadcast",
-    "visual",
-    "cast"
-   ],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
    "date": "2027-01-06",
    "precision": "day",
    "verb": "broadcast",
@@ -6419,22 +6401,6 @@
    "sources": 1,
    "categories": [
     "stage"
-   ],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
-   "date": "2027-01-15",
-   "precision": "day",
-   "verb": "event",
-   "label": "開催",
-   "work": null,
-   "title": "「ガンダムSEED」シリーズを振り返る記念イベント「機動戦士ガンダムSEED WORLD」が横浜で2027年1月15日から開催(GAME Watch)",
-   "link": "https://news.yahoo.co.jp/articles/5c622df6d63e28a5747e9624dc6fdc8c0f4d9ee9?source=rss",
-   "source": "GAME Watch（Yahoo!ニュース エンタメ）",
-   "sources": 1,
-   "categories": [
-    "event"
    ],
    "platforms": [],
    "spoiler": false
@@ -10393,8 +10359,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 743,
-   "accepted": 742
+   "archived": 744,
+   "accepted": 743
   },
   {
    "id": "lisani",
@@ -10412,9 +10378,9 @@
    "name": "声優グランプリ",
    "kind": "specialist",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 10,
+   "ok": false,
+   "error": "Request timed out after 30000ms",
+   "fetched": 0,
    "archived": 55,
    "accepted": 54
   },
@@ -10423,9 +10389,9 @@
    "name": "アニメーションビジネス・ジャーナル",
    "kind": "specialist",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 10,
+   "ok": false,
+   "error": "Request timed out after 30000ms",
+   "fetched": 0,
    "archived": 4,
    "accepted": 4
   },
@@ -10437,8 +10403,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 2014,
-   "accepted": 843
+   "archived": 2013,
+   "accepted": 842
   },
   {
    "id": "gnews-anime",
@@ -10448,8 +10414,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 4724,
-   "accepted": 4538
+   "archived": 4720,
+   "accepted": 4534
   },
   {
    "id": "gnews-tvanime",
@@ -10459,8 +10425,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 2317,
-   "accepted": 2232
+   "archived": 2316,
+   "accepted": 2231
   },
   {
    "id": "gnews-movie",
@@ -10470,8 +10436,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1620,
-   "accepted": 1513
+   "archived": 1622,
+   "accepted": 1515
   },
   {
    "id": "gnews-seiyu",
@@ -10503,7 +10469,7 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 2019,
+   "archived": 2020,
    "accepted": 937
   },
   {
@@ -10525,8 +10491,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1212,
-   "accepted": 303
+   "archived": 1211,
+   "accepted": 302
   },
   {
    "id": "gamespark",
@@ -10558,7 +10524,7 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 30252,
+   "archived": 30257,
    "accepted": 3460
   },
   {
@@ -10569,7 +10535,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 28651,
+   "archived": 28648,
    "accepted": 600
   },
   {
@@ -10580,8 +10546,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 692,
-   "accepted": 692
+   "archived": 695,
+   "accepted": 695
   },
   {
    "id": "mal",
@@ -10607,6 +10573,63 @@
   }
  ],
  "items": [
+  {
+   "title": "新たな「グリッドマン」が始まる！前作の“特撮発リブート”の成功受け異なるアプローチで完全新作アニメ制作(オタク総研)",
+   "summary": "円谷プロは18日、完全新作アニメーションプロジェクト「NEXT GRIDMAN PROJECT」の制作を発表した。コンセプトビジュアルと制作決定PVが公開され、アニメーション制作はTriFスタジオ、監",
+   "link": "https://news.yahoo.co.jp/articles/5e303870ee55fad1ec09d9bf21fde8f9dbe019be?source=rss",
+   "pubDate": "2026-12-29T11:16:00.000Z",
+   "firstSeen": "2026-12-29T11:19:09.097Z",
+   "image": null,
+   "source": "オタク総研（Yahoo!ニュース エンタメ）",
+   "sourceId": "yahoo-ent",
+   "syndicated": true,
+   "kind": "general",
+   "lang": "ja",
+   "score": 24,
+   "categories": [
+    "new",
+    "visual"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "オタク総研（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/5e303870ee55fad1ec09d9bf21fde8f9dbe019be?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "忍たま乱太郎：劇場版「ドクタケ忍者隊最強の軍師」 NHK総合で明日朝テレビ初放送 シリーズ最高興収のヒット作",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oYjJKVFhvM3RheTdkX0hydjZjSy1HXzgyX1hjT2pXSThsSEx6WjZwcm9YNFRzaG1oS01mNFpqaFpJczU5eWVZQzdHTHlOU2IxZmY2TTNJNlV4Vnk4UEZyY0Vod3I0THduQ3lJ?oc=5",
+   "pubDate": "2026-12-29T11:11:00.000Z",
+   "firstSeen": "2026-12-29T11:19:09.097Z",
+   "image": null,
+   "source": "MANTAN WEB",
+   "sourceId": "gnews-movie",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "movie"
+   ],
+   "works": [
+    "ドクタケ忍者隊最強の軍師"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "MANTAN WEB",
+     "sourceId": "gnews-movie",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oYjJKVFhvM3RheTdkX0hydjZjSy1HXzgyX1hjT2pXSThsSEx6WjZwcm9YNFRzaG1oS01mNFpqaFpJczU5eWVZQzdHTHlOU2IxZmY2TTNJNlV4Vnk4UEZyY0Vod3I0THduQ3lJ?oc=5",
+     "via": "Googleニュース「劇場版 アニメ」"
+    }
+   ]
+  },
   {
    "title": "藍井エイルからファンへの最高のクリスマスプレゼント！ツアー＜EIR AOI LIVE TOUR 2026-2027 “UNBOUND”＞ 国内ファイナルとなる東京・Zepp DiverCity(TOKYO)公演をレポート",
    "summary": "藍井エイルがファン待望のニューアルバム『UNBOUND』を引っ提げ、10月より熊本、福岡、大阪、...",
@@ -10750,6 +10773,36 @@
      "sourceId": "yahoo-ent",
      "link": "https://news.yahoo.co.jp/articles/3688da8d35fb7f70bf7d50d6cafaf1e02a048b06?source=rss",
      "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "劇場版アニメ『忍たま乱太郎 ドクタケ忍者隊最強の軍師』の体験型イベント、広島で開催中 謎解きながら会場巡る【～11／7】",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12eTZUbEFEYWt3RHdPZW5UOWNKd29tWk5MY0lNUUE1WVBDSUVsRjF1cjNvUXByTGN4NVppOVJfUkF0Q1FMVVViczhOZ2R0ejYtUDFWcTBBcld2QQ?oc=5",
+   "pubDate": "2026-12-29T11:00:00.000Z",
+   "firstSeen": "2026-12-29T11:19:09.097Z",
+   "image": null,
+   "source": "Jタウンネット",
+   "sourceId": "gnews-movie",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 20,
+   "categories": [
+    "movie",
+    "event"
+   ],
+   "works": [
+    "忍たま乱太郎 ドクタケ忍者隊最強の軍師"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Jタウンネット",
+     "sourceId": "gnews-movie",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12eTZUbEFEYWt3RHdPZW5UOWNKd29tWk5MY0lNUUE1WVBDSUVsRjF1cjNvUXByTGN4NVppOVJfUkF0Q1FMVVViczhOZ2R0ejYtUDFWcTBBcld2QQ?oc=5",
+     "via": "Googleニュース「劇場版 アニメ」"
     }
    ]
   },
@@ -10954,6 +11007,60 @@
    ]
   },
   {
+   "title": "'Ippon' Again! Creator Yu Muraoka Launches Lacrosse Manga",
+   "summary": "Hoshikuzu Cross launches on January 10",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-29/ippon-again-creator-yu-muraoka-launches-lacrosse-manga/.245328",
+   "pubDate": "2026-12-29T10:12:23.000Z",
+   "firstSeen": "2026-12-29T11:19:09.097Z",
+   "image": null,
+   "source": "Anime News Network",
+   "sourceId": "ann",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 4,
+   "categories": [
+    "media"
+   ],
+   "works": [
+    "Ippon"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Anime News Network",
+     "sourceId": "ann",
+     "link": "https://www.animenewsnetwork.com/news/2026-12-29/ippon-again-creator-yu-muraoka-launches-lacrosse-manga/.245328"
+    }
+   ]
+  },
+  {
+   "title": "Nia Liston: The Merciless Maiden Anime's New Video Reveals More Cast, New Theme Songs",
+   "summary": "Ryōta Ōsaka, Jun Kasama, Mariya Ise, Daisuke Hirakawa join cast in 2nd part",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-29/nia-liston-the-merciless-maiden-anime-new-video-reveals-more-cast-new-theme-songs/.245329",
+   "pubDate": "2026-12-29T10:10:53.000Z",
+   "firstSeen": "2026-12-29T11:19:09.097Z",
+   "image": null,
+   "source": "Anime News Network",
+   "sourceId": "ann",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 8,
+   "categories": [
+    "cast"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Anime News Network",
+     "sourceId": "ann",
+     "link": "https://www.animenewsnetwork.com/news/2026-12-29/nia-liston-the-merciless-maiden-anime-new-video-reveals-more-cast-new-theme-songs/.245329"
+    }
+   ]
+  },
+  {
    "title": "【2026年少年・青年漫画BEST5】編集者・島田一志編 1位は浅野いにおの「スペリオールμ」掲載作に(リアルサウンド)",
    "summary": "日ごろからなるべく広いジャンルの漫画を読むように心がけてはいるのだが、どうしても、少年漫画と青年漫画に偏ってしまうため、今年は、それらのジャンルに限って選ばせていただいた。【画像】『ぴうぱ』■2026",
    "link": "https://news.yahoo.co.jp/articles/86abf76dea88d4fd3b9f6cf44017689f681e58f8?source=rss",
@@ -10975,6 +11082,32 @@
      "sourceId": "yahoo-ent",
      "link": "https://news.yahoo.co.jp/articles/86abf76dea88d4fd3b9f6cf44017689f681e58f8?source=rss",
      "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "Yū Ōhashi, Teito Yuzuriha to Launch Topman Manga on January 12",
+   "summary": "Manga about legendary hitman forced to topple corrupt government",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-29/yu-ohashi-teito-yuzuriha-to-launch-topman-manga-on-january-12/.245327",
+   "pubDate": "2026-12-29T10:01:46.000Z",
+   "firstSeen": "2026-12-29T11:19:09.097Z",
+   "image": null,
+   "source": "Anime News Network",
+   "sourceId": "ann",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 4,
+   "categories": [
+    "media"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Anime News Network",
+     "sourceId": "ann",
+     "link": "https://www.animenewsnetwork.com/news/2026-12-29/yu-ohashi-teito-yuzuriha-to-launch-topman-manga-on-january-12/.245327"
     }
    ]
   },
@@ -11071,7 +11204,7 @@
    "title": "アニメ『PUI PUI モルカー』シリーズ2作品の期間限定一挙配信がYouTubeにて12月30日0時よりスタート！2027年1月10日放送の特別エピソードに向けた復習にピッタリ",
    "summary": "公式YouTubeチャンネル等で2027年1月3日まで配信。2027年1月10日の特別エピソード放送を記念して",
    "link": "https://news.denfaminicogamer.jp/news/261229u",
-   "pubDate": "2026-12-29T09:57:57.000Z",
+   "pubDate": "2026-12-29T09:57:00.000Z",
    "firstSeen": "2026-12-29T10:18:13.277Z",
    "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Hanu4aRzaoAApOrz.jpg",
    "source": "電ファミニコゲーマー",
@@ -15602,6 +15735,12 @@
      "via": "Googleニュース「劇場版 アニメ」"
     },
     {
+     "name": "アニメージュプラス",
+     "sourceId": "gnews-tvanime",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9NeUdhaUNyNWRMdzNmZmphZF9aaGRNcUFVMDdoZXVvZ3dSdF9sQ3o5UTJPZndqSVduMTVVQ3YwRDA2V19oLTFRX09pQWdHeTVYNnVZQTBSRQ?oc=5",
+     "via": "Googleニュース「TVアニメ 放送」"
+    },
+    {
      "name": "アニメージュプラス（Yahoo!ニュース エンタメ）",
      "sourceId": "yahoo-ent",
      "link": "https://news.yahoo.co.jp/articles/abeca7e4a7df6b54d19d47a518277772e027d32e?source=rss",
@@ -15609,9 +15748,9 @@
     },
     {
      "name": "アニメージュプラス（Yahoo!ニュース）",
-     "sourceId": "gnews-tvanime",
+     "sourceId": "gnews-anime",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxUlE3ZHhzOGtuQ01USWZrRjhxSUZNMjViWmUzd1FKbWV3WWdwVFVDVnpPbkdIZEczaGhnZXd6d0NhblA0TkpFa3ZENkhmVHRPWUluMHVIY0RwZk9aTUJlRG0zNVMwWmNhNlN0ZW5YRVVrRE84XzRnNWp2TU9JQlE?oc=5",
-     "via": "Googleニュース「TVアニメ 放送」",
+     "via": "Googleニュース「アニメ」",
      "syndicated": true
     },
     {
@@ -19740,6 +19879,38 @@
      "name": "アニメ！アニメ！（Yahoo!ニュース エンタメ）",
      "sourceId": "yahoo-ent",
      "link": "https://news.yahoo.co.jp/articles/5a236c459eb3b1d8895f30f34462ebdab2a1fecc?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "資本がすべての学園へ、入学を目指せ「ビリオネア・プログラム」1巻",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBXQUd0Q3NOTVBWMk5mVHVyd055aW5HV2RfLXdjWjFHa1QzSmZOOVlQeHB2N2k3LUpYNFkyYV9EYTE4cUlXX1hDZlhEejA?oc=5",
+   "pubDate": "2026-12-28T11:10:00.000Z",
+   "firstSeen": "2026-12-28T11:18:06.912Z",
+   "image": null,
+   "source": "コミックナタリー",
+   "sourceId": "natalie-comic",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 7,
+   "categories": [],
+   "works": [
+    "ビリオネア・プログラム"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "コミックナタリー",
+     "sourceId": "natalie-comic",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBXQUd0Q3NOTVBWMk5mVHVyd055aW5HV2RfLXdjWjFHa1QzSmZOOVlQeHB2N2k3LUpYNFkyYV9EYTE4cUlXX1hDZlhEejA?oc=5"
+    },
+    {
+     "name": "コミックナタリー（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/d3b7174f11c589cb1a0df5e32302f9e0e2504706?source=rss",
      "syndicated": true
     }
    ]
@@ -69253,7 +69424,7 @@
    "firstSeen": "2026-12-27T10:18:17.726Z",
    "image": null,
    "source": "アニメイトタイムズ",
-   "sourceId": "gnews-tvanime",
+   "sourceId": "gnews-anime",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -69266,9 +69437,9 @@
    "sources": [
     {
      "name": "アニメイトタイムズ",
-     "sourceId": "gnews-tvanime",
+     "sourceId": "gnews-anime",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50U092LXdWOGpGd3ZfMXRZY1V2bTFQNUJYZ29sdElBNlhlM0JOVjJVTXJUdFVPbzVRSEhhZ1ZVWUJkdFkxbTMwWXRjQllNWFRjWWRsbk1LZUh6SjJpazRkNU5iclE1aDVNM3ZV?oc=5",
-     "via": "Googleニュース「TVアニメ 放送」"
+     "via": "Googleニュース「アニメ」"
     }
    ]
   },
@@ -197848,203 +198019,6 @@
      "sourceId": "gnews-tvanime",
      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QNjhWUXVBS1A5TnhLRktNMERBVEpzMllxOVFhQ24zTklobi1NeGVmVy1WVXY0SnVpS3RkSkFsX1V2emkwUl9BZ2ZheWpRNnFzWGxMcXpVTm52bjBqdjZ2QndCTl9qX0ttbi1wTk5UNVZsYXQ1bDJsbGN3WQ?oc=5",
      "via": "Googleニュース「TVアニメ 放送」",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "Bimi（ビミ） YouTubeトーク企画『Bimiのフタリノミ』第3弾公開！ ゲストに声優・葉山翔太が登場！",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zdF9ueVlhY2xoSWdqZjhyUTdtbmpPUkUzaXIzelV0dW0xVDZrWkItWVVzbkFoVHZ2TjVacllzYmJMc2tNRS1INm1jLWZ4LUJKb0Npdi1TZVdmYVhQVWZieGpDYmstSjRKb1Br?oc=5",
-   "pubDate": "2026-12-15T06:20:10.000Z",
-   "firstSeen": "2026-12-15T10:17:58.965Z",
-   "image": null,
-   "source": "USENの音楽情報サイト",
-   "sourceId": "gnews-seiyu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "cast"
-   ],
-   "works": [
-    "Bimiのフタリノミ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "USENの音楽情報サイト",
-     "sourceId": "gnews-seiyu",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zdF9ueVlhY2xoSWdqZjhyUTdtbmpPUkUzaXIzelV0dW0xVDZrWkItWVVzbkFoVHZ2TjVacllzYmJMc2tNRS1INm1jLWZ4LUJKb0Npdi1TZVdmYVhQVWZieGpDYmstSjRKb1Br?oc=5",
-     "via": "Googleニュース「声優」"
-    }
-   ]
-  },
-  {
-   "title": "ハローキティはゴールド、クロミはブラック！普段のお出かけにも使いたい「サンリオ」ふわふわで可愛い保冷ランチバッグ",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/15/192716.html",
-   "pubDate": "2026-12-15T06:20:03.000Z",
-   "firstSeen": "2026-12-15T07:17:56.421Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "general",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/15/192716.html"
-    }
-   ]
-  },
-  {
-   "title": "「はたらく細胞」を通じて再生医療を伝える、描き下ろしマンガを使った動画（コメントあり）",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE04V0lzM1RMWElrR0h2UHU4YnNGWndIVTgzaXlCS1M2a0NlaGdhWmQyWEx3N3hVdjVRS0NSRkVjaTVxX2FrS3ByOXBhb24?oc=5",
-   "pubDate": "2026-12-15T06:18:00.000Z",
-   "firstSeen": "2026-12-15T13:17:55.095Z",
-   "image": null,
-   "source": "コミックナタリー",
-   "sourceId": "natalie-comic",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 6,
-   "categories": [],
-   "works": [
-    "はたらく細胞"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "コミックナタリー",
-     "sourceId": "natalie-comic",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE04V0lzM1RMWElrR0h2UHU4YnNGWndIVTgzaXlCS1M2a0NlaGdhWmQyWEx3N3hVdjVRS0NSRkVjaTVxX2FrS3ByOXBhb24?oc=5"
-    }
-   ]
-  },
-  {
-   "title": "TVアニメ『鍋に弾丸を受けながら』OP＆ED主題歌はりりあ。、tayoriが担当！ 楽曲を使用したメインPV、アーティストコメントも公開に",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZTE5JcHZNRlhrci0ycktpMnF3V0wwOHM0T19uaXlaY2RKLVRpeUtLQVI5SDdoUEQ0Wk1MTkNlMl9sbmN0anQtVWpBQU1lMDZZbDNsTQ?oc=5",
-   "pubDate": "2026-12-15T06:11:56.000Z",
-   "firstSeen": "2026-12-15T06:17:53.507Z",
-   "image": null,
-   "source": "eeo",
-   "sourceId": "gnews-tvanime",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 18,
-   "categories": [
-    "visual",
-    "music"
-   ],
-   "works": [
-    "鍋に弾丸を受けながら"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "eeo",
-     "sourceId": "gnews-tvanime",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZTE5JcHZNRlhrci0ycktpMnF3V0wwOHM0T19uaXlaY2RKLVRpeUtLQVI5SDdoUEQ0Wk1MTkNlMl9sbmN0anQtVWpBQU1lMDZZbDNsTQ?oc=5",
-     "via": "Googleニュース「TVアニメ 放送」"
-    }
-   ]
-  },
-  {
-   "title": "TVアニメ『鍋に弾丸を受けながら』2027年1月5日より放送開始！ メインキービジュアル、追加キャラクター＆キャストも解禁に",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1SNnVZeDE4U2g1ODdQeENYbWFLekpJWVJBLTQ5NmV1Z0pkQ3lFaU1ORUt4RHF0Y01NaGdvdEdFVzFmN0t2THNZSGUzNEZTUjFNWVJTdQ?oc=5",
-   "pubDate": "2026-12-15T06:11:15.000Z",
-   "firstSeen": "2026-12-15T06:17:53.507Z",
-   "image": null,
-   "source": "eeo",
-   "sourceId": "gnews-tvanime",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 26,
-   "categories": [
-    "broadcast",
-    "visual",
-    "cast"
-   ],
-   "works": [
-    "鍋に弾丸を受けながら"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "eeo",
-     "sourceId": "gnews-tvanime",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1SNnVZeDE4U2g1ODdQeENYbWFLekpJWVJBLTQ5NmV1Z0pkQ3lFaU1ORUt4RHF0Y01NaGdvdEdFVzFmN0t2THNZSGUzNEZTUjFNWVJTdQ?oc=5",
-     "via": "Googleニュース「TVアニメ 放送」"
-    }
-   ]
-  },
-  {
-   "title": "ゴジラ＆キングギドラの死闘をその手に！ 『ゴジラ-0.0』入場者特典でアートボード配布決定(クランクイン！)",
-   "summary": "山崎貴監督『ゴジラ-0.0』より、入場者プレゼント第2弾として、VFXチーム・白組が本特典のために特別に描き下ろした「GvsKGアートボード」の配布が決定。19日より、上映館にて本作鑑賞1回につきひと",
-   "link": "https://news.yahoo.co.jp/articles/e7397d7d3ea749df40daff59355c5f4976b45530?source=rss",
-   "pubDate": "2026-12-15T06:10:00.000Z",
-   "firstSeen": "2026-12-15T06:17:53.507Z",
-   "image": null,
-   "source": "クランクイン！（Yahoo!ニュース エンタメ）",
-   "sourceId": "yahoo-ent",
-   "syndicated": true,
-   "kind": "general",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "cast",
-    "movie"
-   ],
-   "works": [
-    "ゴジラ-0.0"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "クランクイン！（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/e7397d7d3ea749df40daff59355c5f4976b45530?source=rss",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "「ガンダムSEED」シリーズを振り返る記念イベント「機動戦士ガンダムSEED WORLD」が横浜で2027年1月15日から開催(GAME Watch)",
-   "summary": "バンダイナムコエクスペリエンスは、「機動戦士ガンダムSEED」シリーズを横断したイベント「機動戦士ガンダムSEED WORLD」を神奈川県横浜市の「バンダイナムコ Cross Store 横浜」にて、",
-   "link": "https://news.yahoo.co.jp/articles/5c622df6d63e28a5747e9624dc6fdc8c0f4d9ee9?source=rss",
-   "pubDate": "2026-12-15T06:07:00.000Z",
-   "firstSeen": "2026-12-15T06:17:53.507Z",
-   "image": null,
-   "source": "GAME Watch（Yahoo!ニュース エンタメ）",
-   "sourceId": "yahoo-ent",
-   "syndicated": true,
-   "kind": "general",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "event"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GAME Watch（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/5c622df6d63e28a5747e9624dc6fdc8c0f4d9ee9?source=rss",
      "syndicated": true
     }
    ]
