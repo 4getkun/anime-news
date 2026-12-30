@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-30T12:18:47.939Z",
+ "generatedAt": "2026-12-30T13:18:57.369Z",
  "count": 6000,
  "dedupe": {
-  "exact": 6740,
-  "syndicated": 752,
-  "similar": 934,
+  "exact": 6736,
+  "syndicated": 754,
+  "similar": 935,
   "syndicatedTotal": 7250,
-  "syndicatedLeft": 1158
+  "syndicatedLeft": 1155
  },
  "calendar": [
   {
@@ -113,6 +113,22 @@
    "sources": 3,
    "categories": [
     "broadcast"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-16",
+   "precision": "day",
+   "verb": "event",
+   "label": "開催",
+   "work": "ハリー・ポッター",
+   "title": "『ハリー・ポッター』原作者J・K・ローリングの反トランス論争、10人のスターはどう反応？ダニエル・ラドクリフからペドロ・パスカルまで(The Hollywood Reporter Japan)",
+   "link": "https://news.yahoo.co.jp/articles/d10afcb2e5ba259bc935ae6845a7ab4dae314119?source=rss",
+   "source": "The Hollywood Reporter Japan（Yahoo!ニュース エンタメ）",
+   "sources": 1,
+   "categories": [
+    "event"
    ],
    "platforms": [],
    "spoiler": false
@@ -4448,6 +4464,23 @@
   {
    "date": "2027-01-02",
    "precision": "day",
+   "verb": "broadcast",
+   "label": "放送",
+   "work": "ラブライブ!蓮ノ空",
+   "title": "『ラブライブ！蓮ノ空』映画が1月2日に地上波初放送！本編後にはTVアニメ冒頭の特別公開も",
+   "link": "https://nijimen.kusuguru.co.jp/articles/693572",
+   "source": "にじめん",
+   "sources": 2,
+   "categories": [
+    "broadcast",
+    "movie"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2027-01-02",
+   "precision": "day",
    "verb": "release",
    "label": "発売",
    "work": null,
@@ -4642,46 +4675,28 @@
    "precision": "day",
    "verb": "broadcast",
    "label": "放送",
+   "work": "キミとアイドルプリキュア♪",
+   "title": "「映画キミとアイドルプリキュア♪」1月3日にTOKYO MXで地上波初放送",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBXaU0tN2R0MDdTUVpuTllxUlJPQWYzWkl5ZVI3d3hRcGdWeUJqYW9sYWJlU05xLTQ2OHd4Zk5FZmY4YmZaZEdzSXNJVkw?oc=5",
+   "source": "コミックナタリー",
+   "sources": 4,
+   "categories": [
+    "movie"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2027-01-03",
+   "precision": "day",
+   "verb": "broadcast",
+   "label": "放送",
    "work": "彼方から",
    "title": "「彼方から」2027年1月3日放送より第2クールに突入 イザークをノリコが救い出す（動画あり）",
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9OUmtOMUtKMHNtRDVKdDBpNC15SzN3UU02SXFuQUtsazFuY25zaWhpalJpX3UtSEdpVXdYMWdIWVhaU3VvVG1BSlZBb3A?oc=5",
    "source": "コミックナタリー",
    "sources": 3,
    "categories": [],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
-   "date": "2027-01-03",
-   "precision": "day",
-   "verb": "broadcast",
-   "label": "放送",
-   "work": "キミとアイドルプリキュア♪",
-   "title": "『映画キミとアイドルプリキュア♪』TOKYO MXで1月3日に地上波初放送！3作品のプリキュアが集うアイドルフェス",
-   "link": "https://nijimen.kusuguru.co.jp/topics/691813",
-   "source": "にじめん",
-   "sources": 2,
-   "categories": [
-    "broadcast",
-    "movie",
-    "event"
-   ],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
-   "date": "2027-01-03",
-   "precision": "day",
-   "verb": "broadcast",
-   "label": "放送",
-   "work": null,
-   "title": "「映画キミとアイドルプリキュア♪」1月3日にTOKYO MXで地上波初放送(コミックナタリー)",
-   "link": "https://news.yahoo.co.jp/articles/109af41f412d55848cb167ddc1a311ba8ebc9650?source=rss",
-   "source": "コミックナタリー（Yahoo!ニュース エンタメ）",
-   "sources": 1,
-   "categories": [
-    "movie"
-   ],
    "platforms": [],
    "spoiler": false
   },
@@ -10430,8 +10445,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 728,
-   "accepted": 727
+   "archived": 729,
+   "accepted": 728
   },
   {
    "id": "lisani",
@@ -10474,8 +10489,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 2030,
-   "accepted": 867
+   "archived": 2029,
+   "accepted": 868
   },
   {
    "id": "gnews-anime",
@@ -10485,8 +10500,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 4646,
-   "accepted": 4466
+   "archived": 4650,
+   "accepted": 4470
   },
   {
    "id": "gnews-tvanime",
@@ -10496,8 +10511,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 2311,
-   "accepted": 2225
+   "archived": 2310,
+   "accepted": 2224
   },
   {
    "id": "gnews-movie",
@@ -10507,8 +10522,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1600,
-   "accepted": 1497
+   "archived": 1598,
+   "accepted": 1495
   },
   {
    "id": "gnews-seiyu",
@@ -10518,8 +10533,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 2888,
-   "accepted": 2658
+   "archived": 2885,
+   "accepted": 2656
   },
   {
    "id": "natalie-eiga",
@@ -10540,8 +10555,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 2026,
-   "accepted": 940
+   "archived": 2025,
+   "accepted": 938
   },
   {
    "id": "4gamer",
@@ -10551,7 +10566,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1233,
+   "archived": 1232,
    "accepted": 115
   },
   {
@@ -10573,7 +10588,7 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1157,
+   "archived": 1154,
    "accepted": 79
   },
   {
@@ -10595,8 +10610,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 30227,
-   "accepted": 3437
+   "archived": 30226,
+   "accepted": 3435
   },
   {
    "id": "prtimes",
@@ -10606,7 +10621,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 27893,
+   "archived": 27862,
    "accepted": 586
   },
   {
@@ -10617,8 +10632,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 703,
-   "accepted": 703
+   "archived": 699,
+   "accepted": 699
   },
   {
    "id": "mal",
@@ -10644,6 +10659,184 @@
   }
  ],
  "items": [
+  {
+   "title": "歴代「ゴジラ」の背びれ“だけ”1個400円でフィギュアになる！初代から-1.0まで…世代の違いを細かく再現(オタク総研)",
+   "summary": "ベネリックは、歴代「ゴジラ」の背びれを手のひらサイズで立体化したカプセルトイ新商品「ゴジラ パーツコレクション 背びれ」を、2026年12月下旬より全国のカプセルトイ自販機にて順次発売する。全6種で、",
+   "link": "https://news.yahoo.co.jp/articles/80192d6b3baf8d105e25e6a9915037111bb20e30?source=rss",
+   "pubDate": "2026-12-30T13:16:00.000Z",
+   "firstSeen": "2026-12-30T13:18:01.408Z",
+   "image": null,
+   "source": "オタク総研（Yahoo!ニュース エンタメ）",
+   "sourceId": "yahoo-ent",
+   "syndicated": true,
+   "kind": "general",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "goods"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "オタク総研（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/80192d6b3baf8d105e25e6a9915037111bb20e30?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "『ラブライブ！蓮ノ空』映画が1月2日に地上波初放送！本編後にはTVアニメ冒頭の特別公開も",
+   "summary": "『映画 ラブライブ！蓮ノ空女学院スクールアイドルクラブ Bloom Garden Party』が、2027年1月2日（土）19時よりTOKYO MXで地上波初放送されます。放送と同時にYouTube・ABEMA・ニコニコ…",
+   "link": "https://nijimen.kusuguru.co.jp/articles/693572",
+   "pubDate": "2026-12-30T13:02:41.000Z",
+   "firstSeen": "2026-12-30T13:18:01.408Z",
+   "image": "https://nijimen.kusuguru.co.jp/uploads/01MB3GMWV1FS0XVRNZZ3JTZJ0A.jpg",
+   "source": "にじめん",
+   "sourceId": "nijimen",
+   "syndicated": false,
+   "kind": "general",
+   "lang": "ja",
+   "score": 12,
+   "categories": [
+    "broadcast",
+    "movie"
+   ],
+   "works": [
+    "ラブライブ!蓮ノ空"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "にじめん",
+     "sourceId": "nijimen",
+     "link": "https://nijimen.kusuguru.co.jp/articles/693572"
+    },
+    {
+     "name": "ニコニコニュース",
+     "sourceId": "gnews-tvanime",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xNk9nTHdEaC1xNktON0tucFhXUWg5UTQ3THE3RG44M3l5MVN4a1F4Q2syQUhxakp2VjJjZld2RC1hbHp3WXJOR1RZd0hKMV9KOU42Ng?oc=5",
+     "via": "Googleニュース「TVアニメ 放送」",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "白上フブキ、初のソロアニメタイアップ決定！Fear, and Loathing in Las Vegas書き下ろし新曲「White Dawn」が『凶乱令嬢ニア・リストン』第2クールOP主題歌に",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJVTBrMnlnOW16SzBFMW5yeGE5WDhnRUh0czVVVy1rdHVKT3IyU1loTWF5ckx0NjdLQTNvUW9RMWx6NVdDVUV1VEtaNA?oc=5",
+   "pubDate": "2026-12-30T13:00:53.000Z",
+   "firstSeen": "2026-12-30T13:18:01.408Z",
+   "image": null,
+   "source": "日刊エンタメクリップ",
+   "sourceId": "gnews-anime",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 16,
+   "categories": [
+    "music"
+   ],
+   "works": [
+    "凶乱令嬢ニア・リストン"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "日刊エンタメクリップ",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJVTBrMnlnOW16SzBFMW5yeGE5WDhnRUh0czVVVy1rdHVKT3IyU1loTWF5ckx0NjdLQTNvUW9RMWx6NVdDVUV1VEtaNA?oc=5",
+     "via": "Googleニュース「アニメ」"
+    }
+   ]
+  },
+  {
+   "title": "米業界誌の批評家4人が選ぶ2026年ベスト映画 「急に具合が悪くなる」「ゴジラ－0.0」がランクイン(映画.com)",
+   "summary": "米ハリウッド・リポーターが、映画批評家4人がそれぞれ選んだ2026年の映画ベスト10を発表した。濱口竜介監督の「急に具合が悪くなる」をデビッド・ルーニーが2位、ジョン・フロッシュが5位に選んだ。山崎貴",
+   "link": "https://news.yahoo.co.jp/articles/cd72fbe156c349589e2112bf198d241ac87b281a?source=rss",
+   "pubDate": "2026-12-30T13:00:00.000Z",
+   "firstSeen": "2026-12-30T13:18:01.408Z",
+   "image": null,
+   "source": "映画.com（Yahoo!ニュース エンタメ）",
+   "sourceId": "yahoo-ent",
+   "syndicated": true,
+   "kind": "general",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "cast",
+    "movie",
+    "business"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "映画.com（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/cd72fbe156c349589e2112bf198d241ac87b281a?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "『ハリー・ポッター』原作者J・K・ローリングの反トランス論争、10人のスターはどう反応？ダニエル・ラドクリフからペドロ・パスカルまで(The Hollywood Reporter Japan)",
+   "summary": "2026年12月16日（現地時間）、英ロンドンで開催されたドラマ版『ハリー・ポッターと賢者の石』のワールドプレミア。華やかなイベントの裏で、会場の外にはトランスジェンダーの権利擁護を訴える抗議者たちが",
+   "link": "https://news.yahoo.co.jp/articles/d10afcb2e5ba259bc935ae6845a7ab4dae314119?source=rss",
+   "pubDate": "2026-12-30T12:55:44.000Z",
+   "firstSeen": "2026-12-30T13:18:01.408Z",
+   "image": null,
+   "source": "The Hollywood Reporter Japan（Yahoo!ニュース エンタメ）",
+   "sourceId": "yahoo-ent",
+   "syndicated": true,
+   "kind": "general",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "event"
+   ],
+   "works": [
+    "ハリー・ポッター"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "The Hollywood Reporter Japan（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/d10afcb2e5ba259bc935ae6845a7ab4dae314119?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "映画「ハリー・ポッター」全8作がグラフィックTシャツに！ 3人組からヴォルデモートまで作品ごとの“顔”をデザイン",
+   "summary": "WOWOWの公式ECサイト「WOWOW百貨店」に、映画「ハリー・ポッター」シリーズ全8作のグラフィックTシャツが登場しました！",
+   "link": "https://nijimen.kusuguru.co.jp/articles/693571",
+   "pubDate": "2026-12-30T12:26:02.000Z",
+   "firstSeen": "2026-12-30T13:18:01.408Z",
+   "image": "https://nijimen.kusuguru.co.jp/uploads/01MB3EGHJPF26DE0QCNDV8XTD9.jpg",
+   "source": "にじめん",
+   "sourceId": "nijimen",
+   "syndicated": false,
+   "kind": "general",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "movie"
+   ],
+   "works": [
+    "ハリー・ポッター"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "にじめん",
+     "sourceId": "nijimen",
+     "link": "https://nijimen.kusuguru.co.jp/articles/693571"
+    }
+   ]
+  },
   {
    "title": "お正月は“リコリコ”三昧！元日から『リコリス・リコイル』全13話無料…千束＆たきなの活躍を一気見(オタク総研)",
    "summary": "動画配信サービスねABEMAは元日におたる1月1日（金・祝）より、TVアニメ『リコリス・リコイル』全13話の無料一挙放送を実施する。午後4時、夜10時、翌2日朝4時から計3回放送し、放送後1週間は全話",
@@ -11050,6 +11243,34 @@
      "name": "WEBザテレビジョン（Yahoo!ニュース エンタメ）",
      "sourceId": "yahoo-ent",
      "link": "https://news.yahoo.co.jp/articles/c9e7765ccb9af9cb01f2b6d890aa2e93f65ca56d?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "声優は”声だけ”じゃない。先輩声優の圧倒的な演技を目の当たりにし、自分の未熟さを思い知る／夢なし先生の進路指導（第1話）③ (2026年12月30日掲載)",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE40dHNnZ211Y2hrTlBuZE05eVpYT3lfbk82YlVNTW5CM1htMzBSbGpYQ3ZOMDE0ZmZhUmVKZ1p6RmI0anBZOXhkVUZmQWl1cVlZY1d1cjJGWXotLXZtVGc?oc=5",
+   "pubDate": "2026-12-30T11:00:00.000Z",
+   "firstSeen": "2026-12-30T13:18:01.408Z",
+   "image": null,
+   "source": "2026年12月30日掲載（ライブドアニュース）",
+   "sourceId": "gnews-seiyu",
+   "syndicated": true,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "cast"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "2026年12月30日掲載（ライブドアニュース）",
+     "sourceId": "gnews-seiyu",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE40dHNnZ211Y2hrTlBuZE05eVpYT3lfbk82YlVNTW5CM1htMzBSbGpYQ3ZOMDE0ZmZhUmVKZ1p6RmI0anBZOXhkVUZmQWl1cVlZY1d1cjJGWXotLXZtVGc?oc=5",
+     "via": "Googleニュース「声優」",
      "syndicated": true
     }
    ]
@@ -12024,24 +12245,30 @@
    ]
   },
   {
-   "title": "＜大みそかだよ！ドラえもん＞大みそか朝放送 藤子・F・不二雄さんの“ひみつ道具メモ”初アニメ化 「出入口チョーク」カット公開",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xbmtpVWFjdzFOWFJ2MUR2RFp5c2owLV8xVVBRYTdGblg5Zjgyd1lHLTJNNDc4Z3FRUEpHUVNqUFVZRWpXZEFVaUhtN05YYTJTSlV4RmhFNXJBQXRnOWFybEhGUUZtUzRCOGxXNjVQdnY5Tlc0dlpBeE5KcnNJV3c?oc=5",
+   "title": "＜大みそかだよ！ドラえもん＞藤子・F・不二雄の“ひみつ道具メモ”から初アニメ化 「出入口チョーク」で世界中を大冒険(WEBザテレビジョン)",
+   "summary": "12月31日(木)に「大みそかだよ！ドラえもん 1時間スペシャル」(朝8:00-9:00、テレビ朝日系)が放送される。今回は、原作者の藤子・F・不二雄が書き残した“ひみつ道具メモ”をもとにしたオリジナ",
+   "link": "https://news.yahoo.co.jp/articles/4138489203e23bee69a4defecbe012410cd82a63?source=rss",
    "pubDate": "2026-12-30T09:00:00.000Z",
    "firstSeen": "2026-12-30T09:18:17.127Z",
    "image": null,
-   "source": "Yahoo!ニュース",
-   "sourceId": "gnews-anime",
+   "source": "WEBザテレビジョン（Yahoo!ニュース エンタメ）",
+   "sourceId": "yahoo-ent",
    "syndicated": true,
-   "kind": "aggregator",
+   "kind": "general",
    "lang": "ja",
-   "score": 16,
+   "score": 17,
    "categories": [
     "new"
    ],
    "works": [],
    "spoiler": false,
    "sources": [
+    {
+     "name": "WEBザテレビジョン（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/4138489203e23bee69a4defecbe012410cd82a63?source=rss",
+     "syndicated": true
+    },
     {
      "name": "Yahoo!ニュース",
      "sourceId": "gnews-anime",
@@ -12222,6 +12449,33 @@
      "name": "映画ナタリー",
      "sourceId": "natalie-eiga",
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1XLTFyMVhtMEprUFdyajFqeDZiYWpqSFRCeFZFeEgwS1hHNVF2TGxhMFRVMWNqNW8zZmRFQlNBOUZad3BzdnBmX2sxRE1pdEE4VkxQVXV3X2U?oc=5"
+    }
+   ]
+  },
+  {
+   "title": "【リコリコ】お正月は千束＆たきなの活躍をプレイバック！ 大人気ガンアクションアニメ『リコリス・リコイル』全話無料一挙放送が元日の1月1日より実施",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE54dHJCbVNaRll1QXdEQkZtOEdSTms1X2tCRnlWeHpNTU1BLWV5VFBVZ2czV014XzJLREhxZ0JKVVVkQ3BnTnh1WENKTkJnQQ?oc=5",
+   "pubDate": "2026-12-30T08:33:48.000Z",
+   "firstSeen": "2026-12-30T13:18:01.408Z",
+   "image": null,
+   "source": "PASH! PLUS",
+   "sourceId": "gnews-anime",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "works": [
+    "リコリス・リコイル"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PASH! PLUS",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE54dHJCbVNaRll1QXdEQkZtOEdSTms1X2tCRnlWeHpNTU1BLWV5VFBVZ2czV014XzJLREhxZ0JKVVVkQ3BnTnh1WENKTkJnQQ?oc=5",
+     "via": "Googleニュース「アニメ」"
     }
    ]
   },
@@ -12466,6 +12720,36 @@
      "sourceId": "yahoo-ent",
      "link": "https://news.yahoo.co.jp/articles/35fa7251892eb74923b9d69903f0f958cdb9c00d?source=rss",
      "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "『ベルサイユのばら』と宝塚神社がコラボ 境内には等身大パネル、お守り・絵馬・御朱印も劇場版ビジュアルで【1／1正午～】",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vYUlDcHRFV1AtLU9iWll1UXpnYTlHa1YyVDRxTXJNaW9YWU1MNmZ2Y2xsYWlZeWU4WEdnR05LUTVDcUczV0cwNjdzOURlajVXWGdMUHNZcXJvZw?oc=5",
+   "pubDate": "2026-12-30T08:00:00.000Z",
+   "firstSeen": "2026-12-30T13:18:01.408Z",
+   "image": null,
+   "source": "Jタウンネット",
+   "sourceId": "gnews-movie",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "movie",
+    "goods"
+   ],
+   "works": [
+    "ベルサイユのばら"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Jタウンネット",
+     "sourceId": "gnews-movie",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vYUlDcHRFV1AtLU9iWll1UXpnYTlHa1YyVDRxTXJNaW9YWU1MNmZ2Y2xsYWlZeWU4WEdnR05LUTVDcUczV0cwNjdzOURlajVXWGdMUHNZcXJvZw?oc=5",
+     "via": "Googleニュース「劇場版 アニメ」"
     }
    ]
   },
@@ -13254,24 +13538,31 @@
    ]
   },
   {
-   "title": "「映画キミとアイドルプリキュア♪」1月3日にTOKYO MXで地上波初放送(コミックナタリー)",
-   "summary": "「映画キミとアイドルプリキュア♪ お待たせ！キミに届けるキラッキライブ！」が、2027年1月3日10時からTOKYO MXで放送される。同作の地上波放送はこれが初だ。【画像】「映画キミとアイドルプリキ",
-   "link": "https://news.yahoo.co.jp/articles/109af41f412d55848cb167ddc1a311ba8ebc9650?source=rss",
-   "pubDate": "2026-12-30T05:14:11.000Z",
+   "title": "「映画キミとアイドルプリキュア♪」1月3日にTOKYO MXで地上波初放送",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBXaU0tN2R0MDdTUVpuTllxUlJPQWYzWkl5ZVI3d3hRcGdWeUJqYW9sYWJlU05xLTQ2OHd4Zk5FZmY4YmZaZEdzSXNJVkw?oc=5",
+   "pubDate": "2026-12-30T05:14:00.000Z",
    "firstSeen": "2026-12-30T05:17:59.126Z",
    "image": null,
-   "source": "コミックナタリー（Yahoo!ニュース エンタメ）",
-   "sourceId": "yahoo-ent",
-   "syndicated": true,
-   "kind": "general",
+   "source": "コミックナタリー",
+   "sourceId": "natalie-comic",
+   "syndicated": false,
+   "kind": "specialist",
    "lang": "ja",
    "score": 4,
    "categories": [
     "movie"
    ],
-   "works": [],
+   "works": [
+    "キミとアイドルプリキュア♪"
+   ],
    "spoiler": false,
    "sources": [
+    {
+     "name": "コミックナタリー",
+     "sourceId": "natalie-comic",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBXaU0tN2R0MDdTUVpuTllxUlJPQWYzWkl5ZVI3d3hRcGdWeUJqYW9sYWJlU05xLTQ2OHd4Zk5FZmY4YmZaZEdzSXNJVkw?oc=5"
+    },
     {
      "name": "コミックナタリー（Yahoo!ニュース エンタメ）",
      "sourceId": "yahoo-ent",
@@ -197738,283 +198029,6 @@
      "name": "Anime News Network",
      "sourceId": "ann",
      "link": "https://www.animenewsnetwork.com/review/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion/episode-11/.244821"
-    }
-   ]
-  },
-  {
-   "title": "『劇場版ハイキュー!! VS 小さな巨人』ティザービジュアル解禁！日向と星海を中心に烏野・鴎台が集結",
-   "summary": "『劇場版ハイキュー!! VS 小さな巨人』ティザービジュアルの見どころ ビジュアルは、解禁特番「ハイキュー!! RECEPTION #4」で公開されました。春高 準々決勝でぶつかる烏野高校と鴎台高校の対決を描いた一枚です。タイトルにもある二…",
-   "link": "https://nijimen.kusuguru.co.jp/topics/687260",
-   "pubDate": "2026-12-16T00:18:17.000Z",
-   "firstSeen": "2026-12-16T01:17:53.889Z",
-   "image": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/12/fc3f280ff409436a9a0aea37fcbdaf2d.jpg",
-   "source": "にじめん",
-   "sourceId": "nijimen",
-   "syndicated": false,
-   "kind": "general",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "visual",
-    "movie"
-   ],
-   "works": [
-    "ハイキュー!! VS 小さな巨人"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "にじめん",
-     "sourceId": "nijimen",
-     "link": "https://nijimen.kusuguru.co.jp/topics/687260"
-    },
-    {
-     "name": "マイナビニュース",
-     "sourceId": "gnews-movie",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QTFlGQmJ2NTZqMGhUdE56OHJMbHZRSGNJTUlXby1qN1hxYVdMZjlCSHhiU3VxZ0NRaUwzZlc0Z1Jka1czSW82X0RSYURBM1ZiMjNXTDRCZmdqWUQ0?oc=5",
-     "via": "Googleニュース「劇場版 アニメ」"
-    },
-    {
-     "name": "Excite エキサイト",
-     "sourceId": "gnews-movie",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5RdDdzOWNzV0VDTzNWLWlqcG8zbGwtVXotQTNTTnhIX1ZlckhKV1JvNzlOTG8yV09Xal84M2ZsaHNBeHI5T3NEY3BHSFotZnNHaFpZTDRnNmpnNVFjSGpNcmZVODZnNmRyNXptZVIyMA?oc=5",
-     "via": "Googleニュース「劇場版 アニメ」"
-    },
-    {
-     "name": "コラボカフェ",
-     "sourceId": "gnews-movie",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbXJjcFFkZ3dmdHVJcXNRVjd2Yk02YkFLLVJkbkswakM3aXJOYTdyRzd4VWY4c1ZZRnRHMWdFZzZwUkhieFVhdzRZUERmRDgxaWlkTTN3S3pqMmpteEJPTTdLVGZiSFRUdDZZSk9rLU41S3RwTHNrcUdaS3NfUFR6c3FXN090b0pzdmxsOTltZWY?oc=5",
-     "via": "Googleニュース「劇場版 アニメ」"
-    },
-    {
-     "name": "ニコニコニュース",
-     "sourceId": "gnews-movie",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tbmZnQndpZ29NUFFlR0lHQ1BsSGV0Snp0OEVzRVhnSmlvd0MtNmtTU0xOekx1OTdOQTdhVnJIZXJPdkdBbnRlck51RDhiSHN1ZnFxMG1iNEs3MWZfRXZTN0h2VXFjMTNYcWZlS094cmg3WXc?oc=5",
-     "via": "Googleニュース「劇場版 アニメ」",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "声優アイドルグループ・i☆Risの14周年ライブ、観客1万人を魅了 (2026年12月15日掲載)",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDN0Z6Uk1lSDFmOVhfRFZSb2VWSXc5M3JTcTJ3dDNGMWhJaDRlbGxmdXBfaUxpQWRFSkhpT01RSGJZVllPR1VBSHYzQkRxRDJ6YXVQSjFEbWZiWWtPN2c?oc=5",
-   "pubDate": "2026-12-16T00:11:13.000Z",
-   "firstSeen": "2026-12-16T03:17:57.836Z",
-   "image": null,
-   "source": "2026年12月15日掲載（ライブドアニュース）",
-   "sourceId": "gnews-seiyu",
-   "syndicated": true,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "cast"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "2026年12月15日掲載（ライブドアニュース）",
-     "sourceId": "gnews-seiyu",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDN0Z6Uk1lSDFmOVhfRFZSb2VWSXc5M3JTcTJ3dDNGMWhJaDRlbGxmdXBfaUxpQWRFSkhpT01RSGJZVllPR1VBSHYzQkRxRDJ6YXVQSjFEbWZiWWtPN2c?oc=5",
-     "via": "Googleニュース「声優」",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "Viz Media Licenses Oreco Tachibana's The Warrior Maiden and the Thunder Emperor Manga (Updated)",
-   "summary": "First 2 chapters available in English",
-   "link": "https://www.animenewsnetwork.com/news/2026-12-15/viz-media-licenses-oreco-tachibana-the-warrior-maiden-and-the-thunder-emperor-manga/.244787",
-   "pubDate": "2026-12-16T00:00:00.000Z",
-   "firstSeen": "2026-12-16T00:17:55.048Z",
-   "image": null,
-   "source": "Anime News Network",
-   "sourceId": "ann",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 4,
-   "categories": [
-    "media"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Anime News Network",
-     "sourceId": "ann",
-     "link": "https://www.animenewsnetwork.com/news/2026-12-15/viz-media-licenses-oreco-tachibana-the-warrior-maiden-and-the-thunder-emperor-manga/.244787"
-    }
-   ]
-  },
-  {
-   "title": "米津玄師「春が灯り」MVがYouTube急上昇1位・141万再生突破 『劇場版 薬屋のひとりごと』主題歌",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11T0gtdDNpYnI5czVXQW9EVWFaSlFIUjVIbk9PcC1kRURWVy1YOGpXQnIxZVJXOTBBRnVjeDdCS285ZUdpYU90VGRsX1d5Y3ZJVlZ3Rmlma3FGc2dpRU5ZY2ZMZENXXzdP?oc=5",
-   "pubDate": "2026-12-15T23:57:25.000Z",
-   "firstSeen": "2026-12-16T03:17:57.836Z",
-   "image": null,
-   "source": "ニコニコニュース",
-   "sourceId": "gnews-movie",
-   "syndicated": true,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 10,
-   "categories": [
-    "movie",
-    "music"
-   ],
-   "works": [
-    "薬屋のひとりごと"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ニコニコニュース",
-     "sourceId": "gnews-movie",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11T0gtdDNpYnI5czVXQW9EVWFaSlFIUjVIbk9PcC1kRURWVy1YOGpXQnIxZVJXOTBBRnVjeDdCS285ZUdpYU90VGRsX1d5Y3ZJVlZ3Rmlma3FGc2dpRU5ZY2ZMZENXXzdP?oc=5",
-     "via": "Googleニュース「劇場版 アニメ」",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "濱口竜介監督「急に具合が悪くなる」米アカデミー賞２部門ショートリスト 「ゴジラ－0.0」も(日刊スポーツ)",
-   "summary": "米アカデミー賞を主催する映画芸術科学アカデミーは15日（日本時間16日）、第99回米アカデミー賞の12部門のノミネート候補・ショートリストを発表した。邦画からは、国際長編映画賞の日本代表に選ばれていた",
-   "link": "https://news.yahoo.co.jp/articles/7fbff38c88b0a8024e05f3872fcd06ddf734b7f2?source=rss",
-   "pubDate": "2026-12-15T23:54:30.000Z",
-   "firstSeen": "2026-12-16T00:17:55.048Z",
-   "image": null,
-   "source": "日刊スポーツ（Yahoo!ニュース エンタメ）",
-   "sourceId": "yahoo-ent",
-   "syndicated": true,
-   "kind": "general",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "cast",
-    "movie"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "日刊スポーツ（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/7fbff38c88b0a8024e05f3872fcd06ddf734b7f2?source=rss",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "グウィネス・パルトロウも困惑するMCUの世界観、『アベンジャーズ／ドゥームズデイ』出演者たちが新作を解説(The Hollywood Reporter Japan)",
-   "summary": "『アベンジャーズ／ドゥームズデイ』の出演者たちが、複雑になったマーベル・シネマティック・ユニバース（MCU）の世界観について説明した。ロサンゼルスで開催されたプレミアでは、ジョー・ルッソ監督をはじめ、",
-   "link": "https://news.yahoo.co.jp/articles/d8880ff155be328c74d51913a4e31631d04bbb04?source=rss",
-   "pubDate": "2026-12-15T23:52:53.000Z",
-   "firstSeen": "2026-12-16T00:17:55.048Z",
-   "image": null,
-   "source": "The Hollywood Reporter Japan（Yahoo!ニュース エンタメ）",
-   "sourceId": "yahoo-ent",
-   "syndicated": true,
-   "kind": "general",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "cast"
-   ],
-   "works": [
-    "アベンジャーズ/ドゥームズデイ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "The Hollywood Reporter Japan（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/d8880ff155be328c74d51913a4e31631d04bbb04?source=rss",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "奴隷商人に虐げられ、利用され続けた少年…癒しの力を持つ彼の再生ストーリーに「ガチで、好きです」と反響【漫画】(WEBザテレビジョン)",
-   "summary": "コミックの映像化や、ドラマのコミカライズなどが多い今、エンタメ好きとしてチェックしておきたいホットなマンガ情報をお届けする「ザテレビジョン マンガ部」。今回は、めめっぽさんがX(旧Twitter)に投",
-   "link": "https://news.yahoo.co.jp/articles/4182ca748bab18a7d84a049a0d9c97a3d2018dec?source=rss",
-   "pubDate": "2026-12-15T23:30:00.000Z",
-   "firstSeen": "2026-12-16T00:17:55.048Z",
-   "image": null,
-   "source": "WEBザテレビジョン（Yahoo!ニュース エンタメ）",
-   "sourceId": "yahoo-ent",
-   "syndicated": true,
-   "kind": "general",
-   "lang": "ja",
-   "score": 5,
-   "categories": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "WEBザテレビジョン（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/4182ca748bab18a7d84a049a0d9c97a3d2018dec?source=rss",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "From Far Away ‒ Episode 11",
-   "summary": "The Sky Demon is feared as the dark, and for many, the Awakening is merely that which will make the darkness deeper. But the light can also…",
-   "link": "https://www.animenewsnetwork.com/review/from-far-away/episode-11/.244817",
-   "pubDate": "2026-12-15T23:30:00.000Z",
-   "firstSeen": "2026-12-16T00:17:55.048Z",
-   "image": null,
-   "source": "Anime News Network",
-   "sourceId": "ann",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Anime News Network",
-     "sourceId": "ann",
-     "link": "https://www.animenewsnetwork.com/review/from-far-away/episode-11/.244817"
-    }
-   ]
-  },
-  {
-   "title": "日向坂46四期生 総出演! 日本中を駆け巡るドタバタ青春ロードムービー 『ゼンブ・オブ・ワールド』 予告映像公開(otocoto)",
-   "summary": "『ゼンブ・オブ・トーキョー』(2024年公開)に続き、人気アイドルグループ・日向坂46の四期生全員が出演する映画『ゼンブ・オブ・ワールド』。このたび本作の追加キャストと主題歌アーティストが発表され、あ",
-   "link": "https://news.yahoo.co.jp/articles/0ae44654152c39c6186f97af3dd528eae396562b?source=rss",
-   "pubDate": "2026-12-15T23:08:09.000Z",
-   "firstSeen": "2026-12-15T23:17:57.278Z",
-   "image": null,
-   "source": "otocoto（Yahoo!ニュース エンタメ）",
-   "sourceId": "yahoo-ent",
-   "syndicated": true,
-   "kind": "general",
-   "lang": "ja",
-   "score": 5,
-   "categories": [
-    "visual",
-    "cast",
-    "movie",
-    "music"
-   ],
-   "works": [
-    "ゼンブ・オブ・ワールド"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "otocoto（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/0ae44654152c39c6186f97af3dd528eae396562b?source=rss",
-     "syndicated": true
     }
    ]
   }
