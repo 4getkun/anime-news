@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-30T13:18:57.369Z",
+ "generatedAt": "2026-12-30T14:19:55.123Z",
  "count": 6000,
  "dedupe": {
-  "exact": 6736,
+  "exact": 6734,
   "syndicated": 754,
-  "similar": 935,
-  "syndicatedTotal": 7250,
-  "syndicatedLeft": 1155
+  "similar": 934,
+  "syndicatedTotal": 7248,
+  "syndicatedLeft": 1156
  },
  "calendar": [
   {
@@ -1179,24 +1179,6 @@
     "broadcast",
     "movie",
     "stage",
-    "game"
-   ],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
-   "date": "2026-12-22",
-   "precision": "day",
-   "verb": "release",
-   "label": "発売",
-   "work": null,
-   "title": "グラニフ×「トイ・ストーリー」コラボグッズが12月22日発売！ウッディやバズのアパレル、エイリアン柄ルームウェアなど豊富なデザイン",
-   "link": "https://www.inside-games.jp/article/2026/12/16/192766.html",
-   "source": "インサイド",
-   "sources": 2,
-   "categories": [
-    "goods",
-    "movie",
     "game"
    ],
    "platforms": [],
@@ -5984,6 +5966,22 @@
    "verb": "broadcast",
    "label": "放送",
    "work": null,
+   "title": "にこにこず TVアニメ化決定! 1月10日よりテレビ愛知で放送",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA2Q25jdHFEb2RXMG5oUDhYVkV3RUNiWTdwME0wOE9COFlFaTBSNnBIbGs2UnJCakJRZFpjZ1lYSlFXRGMxdzZMaTA1SVNER01qdmtxRWVOa2lQcy1mTnItTzExeVhHTHlqR21ZVkVLeHRCWFhWRzlkWVZn?oc=5",
+   "source": "コラボカフェ",
+   "sources": 1,
+   "categories": [
+    "new"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2027-01-10",
+   "precision": "day",
+   "verb": "broadcast",
+   "label": "放送",
+   "work": null,
    "title": "「にこにこず」アニメ化、27年1月10日から放送開始 DLEのAI映像スタジオが制作、「Palette Project」がメインキャスト担当",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5hX3NjZ1NuOHBNU2JMNFdFbjFJTXlQdm9XWlY4Szl3eHNrYXB5RzRKdzhhWGRWZ2dWMWFKMmVJd0l4ZW5JSmtwZGlsaw?oc=5",
    "source": "アニメハック",
@@ -10445,8 +10443,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 729,
-   "accepted": 728
+   "archived": 730,
+   "accepted": 729
   },
   {
    "id": "lisani",
@@ -10464,9 +10462,9 @@
    "name": "声優グランプリ",
    "kind": "specialist",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 10,
+   "ok": false,
+   "error": "Request timed out after 30000ms",
+   "fetched": 0,
    "archived": 56,
    "accepted": 55
   },
@@ -10475,9 +10473,9 @@
    "name": "アニメーションビジネス・ジャーナル",
    "kind": "specialist",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 10,
+   "ok": false,
+   "error": "Request timed out after 30000ms",
+   "fetched": 0,
    "archived": 4,
    "accepted": 4
   },
@@ -10489,8 +10487,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 2029,
-   "accepted": 868
+   "archived": 2025,
+   "accepted": 867
   },
   {
    "id": "gnews-anime",
@@ -10500,7 +10498,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 4650,
+   "archived": 4651,
    "accepted": 4470
   },
   {
@@ -10511,8 +10509,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 2310,
-   "accepted": 2224
+   "archived": 2313,
+   "accepted": 2227
   },
   {
    "id": "gnews-movie",
@@ -10522,8 +10520,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1598,
-   "accepted": 1495
+   "archived": 1595,
+   "accepted": 1492
   },
   {
    "id": "gnews-seiyu",
@@ -10533,8 +10531,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 2885,
-   "accepted": 2656
+   "archived": 2886,
+   "accepted": 2657
   },
   {
    "id": "natalie-eiga",
@@ -10544,7 +10542,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 999,
+   "archived": 1000,
    "accepted": 171
   },
   {
@@ -10556,7 +10554,7 @@
    "error": null,
    "fetched": 50,
    "archived": 2025,
-   "accepted": 938
+   "accepted": 937
   },
   {
    "id": "4gamer",
@@ -10577,8 +10575,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1200,
-   "accepted": 305
+   "archived": 1198,
+   "accepted": 303
   },
   {
    "id": "gamespark",
@@ -10588,7 +10586,7 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1154,
+   "archived": 1155,
    "accepted": 79
   },
   {
@@ -10610,8 +10608,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 30226,
-   "accepted": 3435
+   "archived": 30227,
+   "accepted": 3433
   },
   {
    "id": "prtimes",
@@ -10621,8 +10619,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 27862,
-   "accepted": 586
+   "archived": 27788,
+   "accepted": 583
   },
   {
    "id": "ann",
@@ -10632,8 +10630,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 699,
-   "accepted": 699
+   "archived": 697,
+   "accepted": 697
   },
   {
    "id": "mal",
@@ -10643,8 +10641,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 142,
-   "accepted": 142
+   "archived": 141,
+   "accepted": 141
   },
   {
    "id": "cbr-anime",
@@ -10659,6 +10657,138 @@
   }
  ],
  "items": [
+  {
+   "title": "Interview: Director Atsushi Nishigori on Making Something Truly \"GROTESQQQUE\"",
+   "summary": "\"Structure-wise and style-wise, I think that the word 'grotesque' really expresses the whole film. And as for adding the Qs, I like the shap…",
+   "link": "https://www.animenewsnetwork.com/interview/2026-12-27/director-atsushi-nishigori-on-making-something-truly-grotesqqque/.245286",
+   "pubDate": "2026-12-30T14:00:00.000Z",
+   "firstSeen": "2026-12-30T14:19:07.234Z",
+   "image": null,
+   "source": "Anime News Network",
+   "sourceId": "ann",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [
+    "cast",
+    "movie"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Anime News Network",
+     "sourceId": "ann",
+     "link": "https://www.animenewsnetwork.com/interview/2026-12-27/director-atsushi-nishigori-on-making-something-truly-grotesqqque/.245286"
+    }
+   ]
+  },
+  {
+   "title": "Snow Manメンバー出演【注目アニメ】放送前から「待ちきれない」「震える」話題騒然！制作陣の“手腕”に期待",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBza0s3X1NibDJoNkFmRHZ4OGZfVWhBemVnLW9xbmFIRFBEM1B0MXFfX2phMEhiblN0SUVxalhRTm9hYlctOVFZclN6R3E1Z3M?oc=5",
+   "pubDate": "2026-12-30T13:35:00.000Z",
+   "firstSeen": "2026-12-30T14:19:07.234Z",
+   "image": null,
+   "source": "TRILL",
+   "sourceId": "gnews-tvanime",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "cast"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "TRILL",
+     "sourceId": "gnews-tvanime",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBza0s3X1NibDJoNkFmRHZ4OGZfVWhBemVnLW9xbmFIRFBEM1B0MXFfX2phMEhiblN0SUVxalhRTm9hYlctOVFZclN6R3E1Z3M?oc=5",
+     "via": "Googleニュース「TVアニメ 放送」"
+    }
+   ]
+  },
+  {
+   "title": "「なかよし」を書店で探した体験の投稿に、似た体験談といつも買う子を気づかう声",
+   "summary": "お目当ての雑誌を買いに書店へ行ったのに、棚に見当たらない。そんな経験はありませんか？ 雑誌「なかよし」を書店で探したときの出来事をつづった投稿をきっかけに、Xでは似た体験談や、いつも買っている子どもたちを気づかう声が寄せ…",
+   "link": "https://nijimen.kusuguru.co.jp/articles/693574",
+   "pubDate": "2026-12-30T13:29:20.000Z",
+   "firstSeen": "2026-12-30T14:19:07.234Z",
+   "image": "https://nijimen.kusuguru.co.jp/uploads/01MB3J68TB721TBFY5DP4RGRWY.png",
+   "source": "にじめん",
+   "sourceId": "nijimen",
+   "syndicated": false,
+   "kind": "general",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "にじめん",
+     "sourceId": "nijimen",
+     "link": "https://nijimen.kusuguru.co.jp/articles/693574"
+    }
+   ]
+  },
+  {
+   "title": "にこにこず TVアニメ化決定! 1月10日よりテレビ愛知で放送",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA2Q25jdHFEb2RXMG5oUDhYVkV3RUNiWTdwME0wOE9COFlFaTBSNnBIbGs2UnJCakJRZFpjZ1lYSlFXRGMxdzZMaTA1SVNER01qdmtxRWVOa2lQcy1mTnItTzExeVhHTHlqR21ZVkVLeHRCWFhWRzlkWVZn?oc=5",
+   "pubDate": "2026-12-30T13:27:20.000Z",
+   "firstSeen": "2026-12-30T14:19:07.234Z",
+   "image": null,
+   "source": "コラボカフェ",
+   "sourceId": "gnews-tvanime",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 20,
+   "categories": [
+    "new"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "コラボカフェ",
+     "sourceId": "gnews-tvanime",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA2Q25jdHFEb2RXMG5oUDhYVkV3RUNiWTdwME0wOE9COFlFaTBSNnBIbGs2UnJCakJRZFpjZ1lYSlFXRGMxdzZMaTA1SVNER01qdmtxRWVOa2lQcy1mTnItTzExeVhHTHlqR21ZVkVLeHRCWFhWRzlkWVZn?oc=5",
+     "via": "Googleニュース「TVアニメ 放送」"
+    }
+   ]
+  },
+  {
+   "title": "『紅白歌合戦』タイムテーブル最終版【一覧】22時台に吉田拓郎、稲葉浩志、玉置浩二 制作統括「いわゆる最後の発表となります」(マイナビニュース)",
+   "summary": "「こちらが紅白からのいわゆる最後の発表となります」――本番前日に32年ぶりとなる吉田拓郎の出場が発表された『第77回NHK紅白歌合戦』(31日19:20～23:45 ※中断ニュースあり)。玉置浩二を含",
+   "link": "https://news.yahoo.co.jp/articles/a21803bf0f96b0e33ade6273a84d5324bd4a37d6?source=rss",
+   "pubDate": "2026-12-30T13:19:50.000Z",
+   "firstSeen": "2026-12-30T14:19:07.234Z",
+   "image": null,
+   "source": "マイナビニュース（Yahoo!ニュース エンタメ）",
+   "sourceId": "yahoo-ent",
+   "syndicated": true,
+   "kind": "general",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "works": [
+    "紅白歌合戦"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "マイナビニュース（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/a21803bf0f96b0e33ade6273a84d5324bd4a37d6?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
   {
    "title": "歴代「ゴジラ」の背びれ“だけ”1個400円でフィギュアになる！初代から-1.0まで…世代の違いを細かく再現(オタク総研)",
    "summary": "ベネリックは、歴代「ゴジラ」の背びれを手のひらサイズで立体化したカプセルトイ新商品「ゴジラ パーツコレクション 背びれ」を、2026年12月下旬より全国のカプセルトイ自販機にて順次発売する。全6種で、",
@@ -11329,6 +11459,35 @@
      "name": "千葉テレビ放送株式会社",
      "sourceId": "gnews-anime",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5odnFiWHVMeUlKdHRZTzJvYUZDVUhBMlRoRlF1cTRtWnE4N184cWhCN0VwS1B2aTFWRWFpbE9lVllZQUpHd2luUjN2emFHN1JNY1ZoR1B3LUF1YUFyb3A0?oc=5",
+     "via": "Googleニュース「アニメ」"
+    }
+   ]
+  },
+  {
+   "title": "『ラジオ深夜便』年末に「70年代80年代アニソン尽くし！」約6時間生放送 堀江美都子からメッセージ",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xajkzZ1VPUzdkUVFiVUhDSURvLVBSY0ZfaFU1UWxMX2Q1bVVHaV81V1FMWk4yVjhJYzNKXzFocHFKazdlNDFLUjlfWmh4NVludTdQUlI2V0QwZ196?oc=5",
+   "pubDate": "2026-12-30T10:43:15.000Z",
+   "firstSeen": "2026-12-30T14:19:07.234Z",
+   "image": null,
+   "source": "朝日新聞",
+   "sourceId": "gnews-anime",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 12,
+   "categories": [
+    "music"
+   ],
+   "works": [
+    "ラジオ深夜便"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "朝日新聞",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xajkzZ1VPUzdkUVFiVUhDSURvLVBSY0ZfaFU1UWxMX2Q1bVVHaV81V1FMWk4yVjhJYzNKXzFocHFKazdlNDFLUjlfWmh4NVludTdQUlI2V0QwZ196?oc=5",
      "via": "Googleニュース「アニメ」"
     }
    ]
@@ -18187,10 +18346,10 @@
    "pubDate": "2026-12-29T11:25:00.000Z",
    "firstSeen": "2026-12-29T12:18:10.732Z",
    "image": null,
-   "source": "ナタリー",
-   "sourceId": "gnews-anime",
+   "source": "コミックナタリー",
+   "sourceId": "natalie-comic",
    "syndicated": false,
-   "kind": "aggregator",
+   "kind": "specialist",
    "lang": "ja",
    "score": 8,
    "categories": [],
@@ -18200,10 +18359,9 @@
    "spoiler": false,
    "sources": [
     {
-     "name": "ナタリー",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9mR0wxNXU0LWlTYXQwa05sQ0t5Q19mNzFpWWRSXzZ6YkhjM182NE9BTnBiWkU0S19YQzFTOERVWDNpanl5Q2xqMDI5S3M?oc=5",
-     "via": "Googleニュース「アニメ」"
+     "name": "コミックナタリー",
+     "sourceId": "natalie-comic",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9mR0wxNXU0LWlTYXQwa05sQ0t5Q19mNzFpWWRSXzZ6YkhjM182NE9BTnBiWkU0S19YQzFTOERVWDNpanl5Q2xqMDI5S3M?oc=5"
     },
     {
      "name": "コミックナタリー（Yahoo!ニュース）",
@@ -20548,7 +20706,7 @@
    "firstSeen": "2026-12-29T06:18:15.307Z",
    "image": null,
    "source": "オリコンニュース",
-   "sourceId": "gnews-anime",
+   "sourceId": "gnews-tvanime",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -20564,9 +20722,9 @@
    "sources": [
     {
      "name": "オリコンニュース",
-     "sourceId": "gnews-anime",
+     "sourceId": "gnews-tvanime",
      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9fUW9yVHRvOUtoRG9sSjFnV0g4cVpSaDM5QWF6a2hLOWRacTRpVktzek54S2U1TGVMVXh6MEdVVFhQeHNFTjlfVklmZ1U?oc=5",
-     "via": "Googleニュース「アニメ」"
+     "via": "Googleニュース「TVアニメ 放送」"
     }
    ]
   },
@@ -197866,169 +198024,6 @@
      "sourceId": "gnews-tvanime",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBEajROMXU1TXprMjQtTU43ZlR5ZnZiNXFTRDR1SlZjUE85ZW9rYWoxdFl3bXk3Z0k3UHZiSXE0eXBVMTltZGlFdGRXYUFXNnhoUG5rLXZOQXZaUFhLZ1JvazZ1WWRNZHIzdEI4Mlc2dEZ4UQ?oc=5",
      "via": "Googleニュース「TVアニメ 放送」"
-    }
-   ]
-  },
-  {
-   "title": "「日本三國」が二次創作ガイドライン公開 有償頒布には個別許諾、性的描写などにも言及",
-   "summary": "漫画「日本三國」の連載再開にあわせ、漫画版とTVアニメ版の二次創作ガイドラインが公開されました。個人による非営利活動を原則とし、有償頒布や収益化、性的描写などについて具体的な方針が示されています。 おたくま経済新聞 | Edited By おたくま編集部 | 記事元URL",
-   "link": "https://otakuma.net/archives/2026121601.html",
-   "pubDate": "2026-12-16T00:48:05.000Z",
-   "firstSeen": "2026-12-16T01:17:53.889Z",
-   "image": "https://otakuma.net/wp/wp-content/uploads/2026/12/nipponsangoku_fanwork_guideline_x.jpg",
-   "source": "おたくま経済新聞",
-   "sourceId": "otakuma",
-   "syndicated": false,
-   "kind": "general",
-   "lang": "ja",
-   "score": 11,
-   "categories": [
-    "media"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "おたくま経済新聞",
-     "sourceId": "otakuma",
-     "link": "https://otakuma.net/archives/2026121601.html"
-    }
-   ]
-  },
-  {
-   "title": "『呪術廻戦』30巻分をほぼそらんじられるという投稿に、続きを問うやりとりと百人一首にたとえる声が集まる",
-   "summary": "きっかけは『呪術廻戦』をほぼ暗唱できるという投稿 話題の発端となったのは、こちらの投稿です。 呪術廻戦は何も見ないでも30巻全てナレーション含めてほぼ暗唱できるレベルでしゃぶり尽くしてるから — サウザンドワイド (@Maste…",
-   "link": "https://nijimen.kusuguru.co.jp/topics/686741",
-   "pubDate": "2026-12-16T00:47:25.000Z",
-   "firstSeen": "2026-12-16T01:17:53.889Z",
-   "image": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/12/578901d596114068bb231b2d8866227b.png",
-   "source": "にじめん",
-   "sourceId": "nijimen",
-   "syndicated": false,
-   "kind": "general",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "works": [
-    "呪術廻戦"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "にじめん",
-     "sourceId": "nijimen",
-     "link": "https://nijimen.kusuguru.co.jp/topics/686741"
-    }
-   ]
-  },
-  {
-   "title": "グラニフ×「トイ・ストーリー」コラボグッズが12月22日発売！ウッディやバズのアパレル、エイリアン柄ルームウェアなど豊富なデザイン",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/16/192766.html",
-   "pubDate": "2026-12-16T00:45:02.000Z",
-   "firstSeen": "2026-12-16T01:17:53.889Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "general",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "goods",
-    "movie",
-    "game"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/16/192766.html"
-    },
-    {
-     "name": "インサイド（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/614c34434ea2c7023b5568b976c9211a30b8d048?source=rss",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "『SAKAMOTO DAYS』第2期がABEMAで放送！クール期間中は最新話まで全話配信",
-   "summary": "",
-   "link": "https://animeanime.jp/article/2026/12/16/105663.html",
-   "pubDate": "2026-12-16T00:38:11.000Z",
-   "firstSeen": "2026-12-16T01:17:53.889Z",
-   "image": null,
-   "source": "アニメ！アニメ！",
-   "sourceId": "animeanime",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "new",
-    "broadcast"
-   ],
-   "works": [
-    "SAKAMOTO DAYS"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "アニメ！アニメ！",
-     "sourceId": "animeanime",
-     "link": "https://animeanime.jp/article/2026/12/16/105663.html"
-    }
-   ]
-  },
-  {
-   "title": "「サンリオキャラクターズ」\"誕生石\"イメージのオリジナル描き下ろしイラスト！ファンシーな缶「すらいどきゃん」に、ハローキティやクロミなど全12種",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/16/192765.html",
-   "pubDate": "2026-12-16T00:30:02.000Z",
-   "firstSeen": "2026-12-16T01:17:53.889Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "general",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/16/192765.html"
-    }
-   ]
-  },
-  {
-   "title": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion! ‒ Episode 11",
-   "summary": "You pierce my soul.",
-   "link": "https://www.animenewsnetwork.com/review/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion/episode-11/.244821",
-   "pubDate": "2026-12-16T00:30:00.000Z",
-   "firstSeen": "2026-12-16T01:17:53.889Z",
-   "image": null,
-   "source": "Anime News Network",
-   "sourceId": "ann",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Anime News Network",
-     "sourceId": "ann",
-     "link": "https://www.animenewsnetwork.com/review/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion/episode-11/.244821"
     }
    ]
   }
