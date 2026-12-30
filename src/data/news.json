@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-30T22:09:39.776Z",
+ "generatedAt": "2026-12-30T22:18:55.523Z",
  "count": 6000,
  "dedupe": {
-  "exact": 6737,
+  "exact": 6735,
   "syndicated": 755,
   "similar": 934,
-  "syndicatedTotal": 7246,
+  "syndicatedTotal": 7243,
   "syndicatedLeft": 1159
  },
  "calendar": [
@@ -10448,8 +10448,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 4646,
-   "accepted": 4466
+   "archived": 4643,
+   "accepted": 4463
   },
   {
    "id": "gnews-tvanime",
@@ -10459,8 +10459,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 2312,
-   "accepted": 2225
+   "archived": 2313,
+   "accepted": 2226
   },
   {
    "id": "gnews-movie",
@@ -10470,8 +10470,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1604,
-   "accepted": 1502
+   "archived": 1603,
+   "accepted": 1501
   },
   {
    "id": "gnews-seiyu",
@@ -10481,8 +10481,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 2875,
-   "accepted": 2645
+   "archived": 2876,
+   "accepted": 2646
   },
   {
    "id": "natalie-eiga",
@@ -10558,8 +10558,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 30155,
-   "accepted": 3432
+   "archived": 30152,
+   "accepted": 3430
   },
   {
    "id": "prtimes",
@@ -20084,7 +20084,7 @@
    "firstSeen": "2026-12-29T10:18:13.277Z",
    "image": null,
    "source": "アニメハック",
-   "sourceId": "gnews-anime",
+   "sourceId": "gnews-tvanime",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -20097,9 +20097,9 @@
    "sources": [
     {
      "name": "アニメハック",
-     "sourceId": "gnews-anime",
+     "sourceId": "gnews-tvanime",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlRDhjNWVNRlRBOS1wUS1YNkNHTGVwajJFVFJjZ1hvQ09vY3k4dGRRTlpFSDh5S2NPQ0dPdWxLdWZGcHExSnp2cFN3TXdHQjljM1dTRkVJcGZJRlducFB5dVZlNW04QnNWcjNmbQ?oc=5",
-     "via": "Googleニュース「アニメ」"
+     "via": "Googleニュース「TVアニメ 放送」"
     }
    ]
   },
@@ -37353,6 +37353,34 @@
      "sourceId": "gnews-anime",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wMXhway1tMmF2Qmg0bVpXa3VUNVZsRmhYYjNnWGFwaDBZeDAtdW85YldJYVBCNkc3UEtMekltekFjeU9lRTZMTTRFZlc4M1Q5TFVwQTVPYlpMdTg5Zkw1UUEwZUNlemE1?oc=5",
      "via": "Googleニュース「アニメ」"
+    }
+   ]
+  },
+  {
+   "title": "シング・フォー・ミー、ライルの配信はどこ？吹替声優と原作",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zSWIzVk5OZVRjRkJKY19sZ2FPS2VCQU1adl8zWXBtSGZSQ1llUEFiSFA3MWxrNGZZNXZvaFJUTFl0NnphVjRuc043QnE1UTJydkdLOTdGdGVIOEwxM0lBblFoS2RIUQ?oc=5",
+   "pubDate": "2026-12-28T00:21:53.000Z",
+   "firstSeen": "2026-12-30T22:18:07.931Z",
+   "image": null,
+   "source": "アットエス",
+   "sourceId": "gnews-seiyu",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 10,
+   "categories": [
+    "cast",
+    "movie"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "アットエス",
+     "sourceId": "gnews-seiyu",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zSWIzVk5OZVRjRkJKY19sZ2FPS2VCQU1adl8zWXBtSGZSQ1llUEFiSFA3MWxrNGZZNXZvaFJUTFl0NnphVjRuc043QnE1UTJydkdLOTdGdGVIOEwxM0lBblFoS2RIUQ?oc=5",
+     "via": "Googleニュース「声優」"
     }
    ]
   },
@@ -197973,35 +198001,6 @@
      "name": "映画ナタリー",
      "sourceId": "natalie-eiga",
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9rUGRrT0hDYVpGaXVZTURlSkx0Wk9VLXo4dTllb2l4V2k2MWhZTjVXSW11dmVUaGJ0Ums1YU1OOGhtTlUtR0JjTkVrYw?oc=5"
-    }
-   ]
-  },
-  {
-   "title": "『ストレンジャー ザン ヘヴン』Adoさんが歌う劇中歌「Love of our life」の楽曲映像が公開。Adoさんは歌手・白井恵子役としてゲーム声優初挑戦、キャストインタビューも公開中",
-   "summary": "YouTubeではAdoさんをはじめ、主人公・大東真役の城田優さん、八島平吾役の大塚明夫さんら8名のキャストインタビューも公開中",
-   "link": "https://news.denfaminicogamer.jp/news/261216t",
-   "pubDate": "2026-12-16T02:44:04.000Z",
-   "firstSeen": "2026-12-16T03:17:57.836Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/05-7-1024x576.jpg",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "general",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "cast",
-    "game"
-   ],
-   "works": [
-    "ストレンジャー ザン ヘヴン"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/261216t"
     }
    ]
   }
