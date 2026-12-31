@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-31T04:18:39.271Z",
+ "generatedAt": "2026-12-31T05:19:00.480Z",
  "count": 6000,
  "dedupe": {
-  "exact": 6713,
-  "syndicated": 751,
-  "similar": 927,
-  "syndicatedTotal": 7218,
-  "syndicatedLeft": 1164
+  "exact": 6711,
+  "syndicated": 754,
+  "similar": 928,
+  "syndicatedTotal": 7212,
+  "syndicatedLeft": 1162
  },
  "calendar": [
   {
@@ -262,23 +262,6 @@
    "spoiler": false
   },
   {
-   "date": "2026-12-17",
-   "precision": "day",
-   "verb": "stream",
-   "label": "配信",
-   "work": "名探偵プリキュア!",
-   "title": "『名探偵プリキュア！』×『ストリートファイター6』春麗とキュアアンサーが「なぜ？謎？！ANSWER」を一緒にダンス！コラボは12月17日配信開始",
-   "link": "https://nijimen.kusuguru.co.jp/topics/686980",
-   "source": "にじめん",
-   "sources": 1,
-   "categories": [
-    "broadcast",
-    "goods"
-   ],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
    "date": "2026-12-18",
    "precision": "day",
    "verb": "movie",
@@ -287,7 +270,7 @@
    "title": "映画『アベンジャーズ／ドゥームズデイ』が本日公開。『エンドゲーム』から7年ぶりのアベンジャーズ最新作で、ロバート・ダウニー・Jr.氏がヴィランのドクター・ドゥームとしてMCUに復帰。X-MENやファンタスティック・フォーも集結",
    "link": "https://news.denfaminicogamer.jp/news/2612172v",
    "source": "電ファミニコゲーマー",
-   "sources": 4,
+   "sources": 3,
    "categories": [
     "movie"
    ],
@@ -6135,6 +6118,22 @@
   {
    "date": "2027-01-14",
    "precision": "day",
+   "verb": "stream",
+   "label": "配信",
+   "work": null,
+   "title": "REAL AKIBA BOYZの新曲「トゥエニー」1月14日配信決定！メンバー全員で歌う結成20周年の人生讃歌",
+   "link": "https://nijimen.kusuguru.co.jp/articles/693590",
+   "source": "にじめん",
+   "sources": 1,
+   "categories": [
+    "broadcast"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2027-01-14",
+   "precision": "day",
    "verb": "event",
    "label": "開催",
    "work": "桃源暗鬼",
@@ -10314,8 +10313,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 2010,
-   "accepted": 853
+   "archived": 2008,
+   "accepted": 854
   },
   {
    "id": "gnews-anime",
@@ -10325,8 +10324,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 4603,
-   "accepted": 4431
+   "archived": 4598,
+   "accepted": 4426
   },
   {
    "id": "gnews-tvanime",
@@ -10347,8 +10346,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1580,
-   "accepted": 1482
+   "archived": 1582,
+   "accepted": 1484
   },
   {
    "id": "gnews-seiyu",
@@ -10358,8 +10357,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 2830,
-   "accepted": 2602
+   "archived": 2828,
+   "accepted": 2599
   },
   {
    "id": "natalie-eiga",
@@ -10369,8 +10368,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 989,
-   "accepted": 170
+   "archived": 988,
+   "accepted": 171
   },
   {
    "id": "inside-games",
@@ -10380,8 +10379,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 2038,
-   "accepted": 946
+   "archived": 2033,
+   "accepted": 945
   },
   {
    "id": "4gamer",
@@ -10391,8 +10390,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1216,
-   "accepted": 114
+   "archived": 1212,
+   "accepted": 113
   },
   {
    "id": "denfaminico",
@@ -10402,8 +10401,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1186,
-   "accepted": 301
+   "archived": 1185,
+   "accepted": 300
   },
   {
    "id": "gamespark",
@@ -10413,8 +10412,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1142,
-   "accepted": 78
+   "archived": 1141,
+   "accepted": 77
   },
   {
    "id": "otakuma",
@@ -10436,7 +10435,7 @@
    "error": null,
    "fetched": 50,
    "archived": 30138,
-   "accepted": 3430
+   "accepted": 3429
   },
   {
    "id": "prtimes",
@@ -10446,8 +10445,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 27078,
-   "accepted": 571
+   "archived": 26935,
+   "accepted": 569
   },
   {
    "id": "ann",
@@ -10457,8 +10456,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 690,
-   "accepted": 690
+   "archived": 688,
+   "accepted": 688
   },
   {
    "id": "mal",
@@ -10484,6 +10483,210 @@
   }
  ],
  "items": [
+  {
+   "title": "『孤独のグルメ』年末スペシャル、きょう放送【出演者一覧】(オリコン)",
+   "summary": "テレビ東京で31日午後10時から『孤独のグルメ2026大晦日スペシャル 大晦日拝命10周年、邪馬台国からタイ国へ』（後10：00～11：30）が放送される。【場面写真】えっ出るの！？！？『孤独のグルメ",
+   "link": "https://news.yahoo.co.jp/articles/59420b9c68e339eaf663a015d9bd243a60250487?source=rss",
+   "pubDate": "2026-12-31T05:10:00.000Z",
+   "firstSeen": "2026-12-31T05:17:58.951Z",
+   "image": null,
+   "source": "オリコン（Yahoo!ニュース エンタメ）",
+   "sourceId": "yahoo-ent",
+   "syndicated": true,
+   "kind": "general",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "cast"
+   ],
+   "works": [
+    "孤独のグルメ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "オリコン（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/59420b9c68e339eaf663a015d9bd243a60250487?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "【きょう放送】大みそかに『孤独のグルメ』なぜ？ 他局は大型特番乱立の中、今年で10年連続固定… テレ東に聞いた(オリコン)",
+   "summary": "テレビ東京は31日午後10時から、『孤独のグルメ2026大晦日スペシャル 大晦日拝命10周年、邪馬台国からタイ国へ』（後10：00～11：30）を放送する。同作を大みそかに放送するのは今年で10年連続",
+   "link": "https://news.yahoo.co.jp/articles/291ed37f93adfc4c60585fc6dd00dd3d47b3904a?source=rss",
+   "pubDate": "2026-12-31T05:05:00.000Z",
+   "firstSeen": "2026-12-31T05:17:58.951Z",
+   "image": null,
+   "source": "オリコン（Yahoo!ニュース エンタメ）",
+   "sourceId": "yahoo-ent",
+   "syndicated": true,
+   "kind": "general",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "works": [
+    "孤独のグルメ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "オリコン（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/291ed37f93adfc4c60585fc6dd00dd3d47b3904a?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "しまむら・アベイルで「シナモロール」グッズが元日発売！25周年デザインや限定アートのアパレル、雑貨など豊富なラインナップ",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/31/193557.html",
+   "pubDate": "2026-12-31T05:00:03.000Z",
+   "firstSeen": "2026-12-31T05:17:58.951Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "general",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "goods"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/31/193557.html"
+    },
+    {
+     "name": "インサイド（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/173f3182e4695b958f4d7f9d7cdaf43da4a1a674?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "声優・川島零士がマイク前で身振り手振りを使って演じる理由【『雑用付与術師』インタビュー】 | 声優 | アニメフリークス",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ubXRyam1uSl9ZOE1lQlE3WmxxRmNoRElRUzFlbWVjWkQwX3E3WVA0WkdXUENUemoyXzBKNHJsWG9tSHdNbHViZENZT2xVNVZCS3dWbw?oc=5",
+   "pubDate": "2026-12-31T05:00:00.000Z",
+   "firstSeen": "2026-12-31T05:17:58.951Z",
+   "image": null,
+   "source": "ABEMA TIMES",
+   "sourceId": "gnews-seiyu",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 18,
+   "categories": [
+    "cast"
+   ],
+   "works": [
+    "雑用付与術師"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ABEMA TIMES",
+     "sourceId": "gnews-seiyu",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ubXRyam1uSl9ZOE1lQlE3WmxxRmNoRElRUzFlbWVjWkQwX3E3WVA0WkdXUENUemoyXzBKNHJsWG9tSHdNbHViZENZT2xVNVZCS3dWbw?oc=5",
+     "via": "Googleニュース「声優」"
+    },
+    {
+     "name": "ABEMA TIMES（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/2d8f0327bd74fc46f156b5ff6e580edf2798445e?source=rss",
+     "syndicated": true
+    },
+    {
+     "name": "ABEMA TIMES（Yahoo!ニュース）",
+     "sourceId": "gnews-seiyu",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RSkYzODE5M0ZreTh1anFwUUdqeXlkVEpfVXhiRmNOeWpNcUZXZ21ZR1FQblJQOVZrdHRtc1pWaEF3cklLcTFpQWhmRF9POHB2OGVYTWF2UkxIUEFkSlNjSVRsRUVTX29nZlJtS3UxdjJhWGZiSmh3clRVVTZ3Y00?oc=5",
+     "via": "Googleニュース「声優」",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "REAL AKIBA BOYZの新曲「トゥエニー」1月14日配信決定！メンバー全員で歌う結成20周年の人生讃歌",
+   "summary": "REAL AKIBA BOYZ（RAB）の新曲「トゥエニー」が、2027年1月14日（木）0時より配信リリースされます。結成20周年にちなんだ、メンバー全員で歌う一曲です。配信に先駆けて、2026年12月31日（木）21…",
+   "link": "https://nijimen.kusuguru.co.jp/articles/693590",
+   "pubDate": "2026-12-31T04:49:39.000Z",
+   "firstSeen": "2026-12-31T05:17:58.951Z",
+   "image": "https://nijimen.kusuguru.co.jp/uploads/01MB56VDXHFR4PNDTH7XCWCQGY.jpg",
+   "source": "にじめん",
+   "sourceId": "nijimen",
+   "syndicated": false,
+   "kind": "general",
+   "lang": "ja",
+   "score": 2,
+   "categories": [
+    "broadcast"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "にじめん",
+     "sourceId": "nijimen",
+     "link": "https://nijimen.kusuguru.co.jp/articles/693590"
+    }
+   ]
+  },
+  {
+   "title": "漫画サイト「キミコミ」ほぼ全作品の無料話が大増量！ 大晦日から元日まで48時間限定で開催中",
+   "summary": "漫画サイト「キミコミ」で、ほぼ全作品の無料話が大増量するキャンペーンがスタート！ 期間は2026年12月31日（木）から2027年1月1日（金）まで、大晦日と元日の48時間限定です。",
+   "link": "https://nijimen.kusuguru.co.jp/articles/693589",
+   "pubDate": "2026-12-31T04:26:02.000Z",
+   "firstSeen": "2026-12-31T05:17:58.951Z",
+   "image": "https://nijimen.kusuguru.co.jp/uploads/01MB55F7PHVZ607K919RPJXA1T.jpg",
+   "source": "にじめん",
+   "sourceId": "nijimen",
+   "syndicated": false,
+   "kind": "general",
+   "lang": "ja",
+   "score": 2,
+   "categories": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "にじめん",
+     "sourceId": "nijimen",
+     "link": "https://nijimen.kusuguru.co.jp/articles/693589"
+    }
+   ]
+  },
+  {
+   "title": "NHK夜ドラ「税金で買った本」正月に3夜連続で全話一挙放送、奥平大兼・西野七瀬らが共演",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xOWNHVk9fNkUwSHQ1WW1wTWpheG85Y1BiQU9VaWtuMnFzQXplQ0xmVzBaSW91TmVQM3haTW53c0ZnemItODJqTjUtNA?oc=5",
+   "pubDate": "2026-12-31T04:20:00.000Z",
+   "firstSeen": "2026-12-31T05:17:58.951Z",
+   "image": null,
+   "source": "映画ナタリー",
+   "sourceId": "natalie-eiga",
+   "syndicated": false,
+   "kind": "general",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "映画ナタリー",
+     "sourceId": "natalie-eiga",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xOWNHVk9fNkUwSHQ1WW1wTWpheG85Y1BiQU9VaWtuMnFzQXplQ0xmVzBaSW91TmVQM3haTW53c0ZnemItODJqTjUtNA?oc=5"
+    }
+   ]
+  },
   {
    "title": "One Piece's Gear 5 Luffy Gets New Los Angeles Lakers Release in Official NBA Crossover",
    "summary": "One Piece's Luffy prepares to hit the court as Wilson unveils a brand-new basketball design inspired by the Straw Hats and the Los Angeles L…",
@@ -10623,19 +10826,26 @@
      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWDEwZ2o0WHpQazMwSk52c2tjdzZZVVZ1VHk3SXRkY3dib1JnYVh0ZFF0MEViS05zNFRDX0Q1ZlpPS285RnpKX2RtUW1GdXBKcUFLWW93cTBwVF9VVU9MZUNPV0RYZTJUSS0tNFB6eDZfZ1d3b3hxNXI4VkFOWnk2dGhLM3RwcTVmRllRWXgxV1JkM281WW1kYlREc0dTdFZaSjd3d2NtYmx0TG1BbUFWZnNqSjFHU3RGZnM4RW9NYklIN3Fqck4yek80SnA2MHM1YnFQenF30gGGAUFVX3lxTE01OHBaekdpUWtVLUgyU1hTSktmMjM5ZVZhTC1pcWVoa0cxWUhTY0NQc0RMZnpYclNQMXl1RGd4VWp1dWpCN0l3cTU5NzVidjJ1R09ib18zcllud2ZnSlp3MnZJczE1RDhfdXBxYTRUQzdYSzFpUmcyRVF4NXVtaFFUQ1ZkTWxR?oc=5",
      "via": "Googleニュース「声優」",
      "syndicated": true
+    },
+    {
+     "name": "2026年12月31日掲載（ライブドアニュース）",
+     "sourceId": "gnews-seiyu",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1qSmVYN0pUck5OYkw5VmVoRGJ2Q2g5ejdxRmFhM3hvTS1LTDlIWWt4N2NtNWdXNF9vakM2UDBVdlB0TGV1aU5DQndKZzM0SGRpeTVndmxwOXdvV0NGd1E?oc=5",
+     "via": "Googleニュース「声優」",
+     "syndicated": true
     }
    ]
   },
   {
    "title": "強く輝くヒロイン登場の人気アニメ３作品を元旦よりABEMAで無料放送",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5td1NCSUtBUThWaVhaTk51alh5SWtxNTd5eFk3LWFDUDNPSUMtRi05ZERURkMwNmJ5dnRiLXZjTmhDd3JNRVBxN1A5ZkFueTcxV2NTNzlwY0F2ZHpJdTN6YmpRVzhIbnpLQmg3X0ZR?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05TkgzbEZQN2RXWDdldDIwYy1rN2RLUHlBbk9BbVE2QmNya0UtdUc3TU5OOHpfUkJMWnBPNnpUZkxCQkZsc3FNNkJtV1hLaEtMZlJWNXFSOVlsdENlT1Jj?oc=5",
    "pubDate": "2026-12-31T03:56:25.000Z",
    "firstSeen": "2026-12-31T04:18:00.089Z",
    "image": null,
-   "source": "au Webポータル",
-   "sourceId": "gnews-tvanime",
-   "syndicated": true,
+   "source": "千葉テレビ放送株式会社",
+   "sourceId": "gnews-anime",
+   "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
    "score": 4,
@@ -10645,6 +10855,12 @@
    "works": [],
    "spoiler": false,
    "sources": [
+    {
+     "name": "千葉テレビ放送株式会社",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05TkgzbEZQN2RXWDdldDIwYy1rN2RLUHlBbk9BbVE2QmNya0UtdUc3TU5OOHpfUkJMWnBPNnpUZkxCQkZsc3FNNkJtV1hLaEtMZlJWNXFSOVlsdENlT1Jj?oc=5",
+     "via": "Googleニュース「アニメ」"
+    },
     {
      "name": "au Webポータル",
      "sourceId": "gnews-tvanime",
@@ -10867,6 +11083,12 @@
      "via": "Googleニュース「アニメ」"
     },
     {
+     "name": "AGARA 紀伊民報",
+     "sourceId": "gnews-movie",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjSVBkNVNMbWZ4TmNwWXE1RVd6UkRSTnlZTkVsdHFid1pCMEJLdTVqeVV4bENpVVVfNi0zWU9TNzg4MTc5dFFDVU9aakdfaXIxS256SFFCUzRtVjEzOHc?oc=5",
+     "via": "Googleニュース「劇場版 アニメ」"
+    },
+    {
      "name": "ORICON NEWS（ｄメニューニュース）",
      "sourceId": "gnews-anime",
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSEhrU2Fwb0hUM0NOUmgxRWtQMDd0QlAwTHBjeU50RVdMZHQzakpjTWdTNFllVmFFQ0hoZkJtd3FVNER4QUZWekFfb3RLRXctTlBGWmlMWkxWSmk5ZXBLRFM3Tk96M0haM0dmT2FGZ05wWlJQaWFzLWpMWDJOQXFrNQ?oc=5",
@@ -10901,19 +11123,25 @@
      "name": "PR TIMES",
      "sourceId": "prtimes",
      "link": "https://prtimes.jp/main/html/rd/p/000001763.000099047.html"
+    },
+    {
+     "name": "調布経済新聞",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqNEZsNFJsVEtkZDZ2MTFfenU4cHFUbEdxYVZCMFJNM0JZYmx3Y3VoS1F0blhGVEtRb0dtcTNET2pxMGFJZG4zRDBEOE1KcmZ4WlE?oc=5",
+     "via": "Googleニュース「アニメ」"
     }
    ]
   },
   {
-   "title": "年末年始に『ルックバック』が全編無料で観られる！今年は実写映画化も実現、読切原作の創作で通じるストーリー（オタク総研）",
+   "title": "年末年始に『ルックバック』が全編無料で観られる！今年は実写映画化も実現、読切原作の創作で通じるストーリー",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12UFlqZkNpbEpSek50Y3JiWkxmSnp3bHptQnB1Vm81X1JhQ2xNNEhkekRfY0RoTXlsM1JDMnZDMWdpMmt6R09DcGhINTltUVR0TGhxSmFOYl92c01CUkxvUjNCSWVXQkpCak40cVhwWElRTGZudHhmNl9jX1l4OEU?oc=5",
-   "pubDate": "2026-12-31T03:24:00.000Z",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBHUFlyUHF3b0NVWTV5ZkhSYzBxck8yVFJFSFFfOVZTVUZDRzFzRjlieFA3dUlOdzVNSERyNzhUY2k1STlJSXZZWDdYZw?oc=5",
+   "pubDate": "2026-12-31T03:22:53.000Z",
    "firstSeen": "2026-12-31T04:18:00.089Z",
    "image": null,
-   "source": "オタク総研（Yahoo!ニュース）",
+   "source": "オタク総研",
    "sourceId": "gnews-movie",
-   "syndicated": true,
+   "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
    "score": 2,
@@ -10926,6 +11154,12 @@
    ],
    "spoiler": false,
    "sources": [
+    {
+     "name": "オタク総研",
+     "sourceId": "gnews-movie",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBHUFlyUHF3b0NVWTV5ZkhSYzBxck8yVFJFSFFfOVZTVUZDRzFzRjlieFA3dUlOdzVNSERyNzhUY2k1STlJSXZZWDdYZw?oc=5",
+     "via": "Googleニュース「劇場版 アニメ」"
+    },
     {
      "name": "オタク総研（Yahoo!ニュース）",
      "sourceId": "gnews-movie",
@@ -12187,6 +12421,13 @@
      "sourceId": "gnews-anime",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BemQyMW44MUlnd0tkaUFjcnRob2xMbklaaDE4c0phZVA4cnRSXzd2QnlLdmdRU0s0RmYtMUVINllSazRVbFA3YlpJbG1BVTBOM3A5Q0t5LXFVckdTa2pYcXJXMXZrd01qU0FB?oc=5",
      "via": "Googleニュース「アニメ」"
+    },
+    {
+     "name": "Yahoo!ニュース",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IYnlLSnZUa0VQQmZRckV2ZzZsMWoyS2pVa2VzZ2dLZ2hVeGl5aUpVMnd6d0xSZFlKT2NfNHdrdUE5ZU9HWWMxTUk4YmxkYWo1dHdFYzQ3RkRLMWcyVVo4MDBJRjFBdDlmNjdJMm5JY21hM0VTRkFOMzRxYWxUR1U?oc=5",
+     "via": "Googleニュース「アニメ」",
+     "syndicated": true
     }
    ]
   },
@@ -29419,6 +29660,12 @@
      "via": "Googleニュース「劇場版 アニメ」"
     },
     {
+     "name": "千葉テレビ放送株式会社",
+     "sourceId": "gnews-movie",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FRmtqOVFNWkdIRGJubXRFS0FJUUhIbWVnMlY1UzVhclBLNDNRYTJzMGYyU2trZ2ZMdUlOanJRTW1HWndIbXNRRzgwU1c5eTRUTzBWd05pcXo5aEJsVnBr?oc=5",
+     "via": "Googleニュース「劇場版 アニメ」"
+    },
+    {
      "name": "GAME Watch（Yahoo!ニュース エンタメ）",
      "sourceId": "yahoo-ent",
      "link": "https://news.yahoo.co.jp/articles/b350af43abd2cc8f80ed5a7a375b5e8ecb4f9187?source=rss",
@@ -35803,6 +36050,12 @@
      "name": "アニメ！アニメ！",
      "sourceId": "animeanime",
      "link": "https://animeanime.jp/article/2026/12/28/106023.html"
+    },
+    {
+     "name": "超！アニメディア",
+     "sourceId": "gnews-seiyu",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBLYVY4X29raTBVam91OHVCZndReXlGeTdtSXNRQjZtLVU4Tm5YYnN0MnJYRVFjcWRpOEtYY1VlQWNLaXRRbFVfY2E3R3JYbGsyemhBWVNZd1VFWUM1X3lJNjU3TQ?oc=5",
+     "via": "Googleニュース「声優」"
     },
     {
      "name": "Yahoo!ニュース",
@@ -85823,16 +86076,16 @@
    ]
   },
   {
-   "title": "「二次利用をしてなにが悪い!!!」格闘マンガ「刃牙」シリーズの二次利用ガイドラインが公開！名シーンの切り抜き動画や収益化が解禁",
+   "title": "「刃牙」シリーズの二次利用ガイドライン公開、切り抜き動画の作成や収益化が可能に",
    "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/24/193261.html",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9OXzJ0Ynh6aGdVWk45Zm9lRDFlWFVTbURVblQ0eUk2bVRuQmZHcDVrNnllbTdxYXFaR0pZenVfNW0ySzd1V2RTNzdfd2c?oc=5",
    "pubDate": "2026-12-24T01:45:03.000Z",
    "firstSeen": "2026-12-24T02:18:00.249Z",
    "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
+   "source": "コミックナタリー",
+   "sourceId": "natalie-comic",
    "syndicated": false,
-   "kind": "general",
+   "kind": "specialist",
    "lang": "ja",
    "score": 6,
    "categories": [],
@@ -85841,6 +86094,11 @@
    ],
    "spoiler": false,
    "sources": [
+    {
+     "name": "コミックナタリー",
+     "sourceId": "natalie-comic",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9OXzJ0Ynh6aGdVWk45Zm9lRDFlWFVTbURVblQ0eUk2bVRuQmZHcDVrNnllbTdxYXFaR0pZenVfNW0ySzd1V2RTNzdfd2c?oc=5"
+    },
     {
      "name": "インサイド",
      "sourceId": "inside-games",
@@ -197732,224 +197990,6 @@
      "sourceId": "gnews-movie",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xUkNBNFpuVURaUU9jeGM4UF9JNTBkXzQ2b0dKaUV0VXR2QVZlS1FDbGZxTkdyZkE2TmRFNnc0RmYzeG9ZQXJyVWhRWEZUY1Fab043NWhzWUU3TG56U051SnNwQm5VV1VYUXFNcDZBcDhzS3IxX0E?oc=5",
      "via": "Googleニュース「劇場版 アニメ」",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "遠藤璃菜・小倉唯ら参加、＜声優グランプリ32周年記念セール＞全144タイトル最大70%OFF開催！",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jWU1zNWpENFJIX2ZyMFlVX0l4emZsQUU4RGRCTXNQRndtRldEdVpDRWM0QVdNR25iOVlKTHNtcjlwVEhGUFhkd3gwOVRoaXp1SmFkVEdjRVo1ekp3dEhJ?oc=5",
-   "pubDate": "2026-12-16T05:02:57.000Z",
-   "firstSeen": "2026-12-16T06:17:56.952Z",
-   "image": null,
-   "source": "千葉テレビ放送株式会社",
-   "sourceId": "gnews-seiyu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "cast"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "千葉テレビ放送株式会社",
-     "sourceId": "gnews-seiyu",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jWU1zNWpENFJIX2ZyMFlVX0l4emZsQUU4RGRCTXNQRndtRldEdVpDRWM0QVdNR25iOVlKTHNtcjlwVEhGUFhkd3gwOVRoaXp1SmFkVEdjRVo1ekp3dEhJ?oc=5",
-     "via": "Googleニュース「声優」"
-    }
-   ]
-  },
-  {
-   "title": "「ウォーキング・デッド」が日本でアニメ化！ 舞台は東京、シーズン2まで製作決定",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TQVhfMkljQldTSGRrdFh2R1BNakM2d2RCM0hiTTBOTU5mYkxjcmZvMlFnSmh3TzhTbDNMZHNlUnJEMHNwUGJWQkdkMlRQLU93Nm5FVU05Y1ZPZ2Ny?oc=5",
-   "pubDate": "2026-12-16T05:00:03.000Z",
-   "firstSeen": "2026-12-16T05:18:06.418Z",
-   "image": null,
-   "source": "朝日新聞",
-   "sourceId": "gnews-anime",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 12,
-   "categories": [
-    "new",
-    "stage"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "朝日新聞",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TQVhfMkljQldTSGRrdFh2R1BNakM2d2RCM0hiTTBOTU5mYkxjcmZvMlFnSmh3TzhTbDNMZHNlUnJEMHNwUGJWQkdkMlRQLU93Nm5FVU05Y1ZPZ2Ny?oc=5",
-     "via": "Googleニュース「アニメ」"
-    },
-    {
-     "name": "Infoseek",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oc3RVdUgxUUpYOUZVdWMxTENsZGZGMGtZY3huRDJBY093QlZEcGFIdTRidmZFbEpuUFdvU1V4dUpucnI5UTZ2T0x3NUE1bVdzLTBMMXpIWkFHQzEzT0xsWnFjbDBXX3k0?oc=5",
-     "via": "Googleニュース「アニメ」",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "Kenshi Yonezu Posts Music Video for Apothecary Diaries Film's Theme",
-   "summary": "Video features clips from The Apothecary Diaries: The Late Lady's Treasure film",
-   "link": "https://www.animenewsnetwork.com/interest/2026-12-15/kenshi-yonezu-posts-music-video-for-apothecary-diaries-film-theme/.244811",
-   "pubDate": "2026-12-16T04:59:00.000Z",
-   "firstSeen": "2026-12-16T05:18:06.418Z",
-   "image": null,
-   "source": "Anime News Network",
-   "sourceId": "ann",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "movie"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Anime News Network",
-     "sourceId": "ann",
-     "link": "https://www.animenewsnetwork.com/interest/2026-12-15/kenshi-yonezu-posts-music-video-for-apothecary-diaries-film-theme/.244811"
-    }
-   ]
-  },
-  {
-   "title": "『名探偵プリキュア！』×『ストリートファイター6』春麗とキュアアンサーが「なぜ？謎？！ANSWER」を一緒にダンス！コラボは12月17日配信開始",
-   "summary": "『名探偵プリキュア！』×『ストリートファイター6』春麗とキュアアンサーのダンス映像が公開 映像は、プリキュアのTVアニメ公式Xと『ストリートファイター6』の公式Xの両方で公開されました。春麗とキュアアンサーが踊っているのは、『名探偵プリキュ…",
-   "link": "https://nijimen.kusuguru.co.jp/topics/686980",
-   "pubDate": "2026-12-16T04:58:03.000Z",
-   "firstSeen": "2026-12-16T05:18:06.418Z",
-   "image": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/12/2f2f02f58ebb43cfbf6ca0597f1125b0.webp",
-   "source": "にじめん",
-   "sourceId": "nijimen",
-   "syndicated": false,
-   "kind": "general",
-   "lang": "ja",
-   "score": 6,
-   "categories": [
-    "broadcast",
-    "goods"
-   ],
-   "works": [
-    "名探偵プリキュア!",
-    "ストリートファイター6"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "にじめん",
-     "sourceId": "nijimen",
-     "link": "https://nijimen.kusuguru.co.jp/topics/686980"
-    }
-   ]
-  },
-  {
-   "title": "ロバート・ダウニー・Jr.やクリス・エヴァンスら豪華キャスト陣がLAに集結『アベンジャーズ／ドゥームズデイ』ワールドプレミア！山田裕貴も参加！(MOVIE WALKER PRESS)",
-   "summary": "7年ぶりの「アベンジャーズ」シリーズ劇場映画最新作『アベンジャーズ／ドゥームズデイ』が12月18日(金)より日米同時公開となる。それに先立ち、現地時間12月14日(※日本時間12月15日)にアメリカ・",
-   "link": "https://news.yahoo.co.jp/articles/34e2585f565220e162b8ab274fc66df23f69803d?source=rss",
-   "pubDate": "2026-12-16T04:56:09.000Z",
-   "firstSeen": "2026-12-16T05:18:06.418Z",
-   "image": null,
-   "source": "MOVIE WALKER PRESS（Yahoo!ニュース エンタメ）",
-   "sourceId": "yahoo-ent",
-   "syndicated": true,
-   "kind": "general",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "cast",
-    "movie"
-   ],
-   "works": [
-    "アベンジャーズ/ドゥームズデイ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "MOVIE WALKER PRESS（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/34e2585f565220e162b8ab274fc66df23f69803d?source=rss",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "いちご100％＞ABEMAで4年ぶり一挙配信 人気ラブコメが原作のテレビアニメ（MANTANWEB）",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14SjFTel9peXJRci1laTF1SlREaG9vT1N6U245dHh6YzBRMWxzTGVXX2NMTnpQSU80alRNU1EyOWtsUmVBaEhWNkZIcThTWkFWQ0JacUIzck9CYVF2cXVqc2VTVm10ekl4OVdsU1hkNlR0cU9yeXFjVzFKN0FMenM?oc=5",
-   "pubDate": "2026-12-16T04:47:00.000Z",
-   "firstSeen": "2026-12-16T05:18:06.418Z",
-   "image": null,
-   "source": "MANTANWEB（Yahoo!ニュース）",
-   "sourceId": "gnews-tvanime",
-   "syndicated": true,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 14,
-   "categories": [
-    "broadcast"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "MANTANWEB（Yahoo!ニュース）",
-     "sourceId": "gnews-tvanime",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14SjFTel9peXJRci1laTF1SlREaG9vT1N6U245dHh6YzBRMWxzTGVXX2NMTnpQSU80alRNU1EyOWtsUmVBaEhWNkZIcThTWkFWQ0JacUIzck9CYVF2cXVqc2VTVm10ekl4OVdsU1hkNlR0cU9yeXFjVzFKN0FMenM?oc=5",
-     "via": "Googleニュース「TVアニメ 放送」",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "ABEMA、学園ラブコメアニメ「いちご100％」の全話無料一挙放送を12月16日16時から実施 放送後1週間の無料配信も実施",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OWjA4ajUwZGZDX3Fqd2ZXUVhfenJPd0Q4ZmpHdU1iZHIwdEZsY3ZZck05MlA5OTk1aU1IVUtBNUZHTzVCRXI0dHZuSGlEeGFlTDBPcnBuZk1tSVNDeVNLaHBON3lVdw?oc=5",
-   "pubDate": "2026-12-16T04:43:00.000Z",
-   "firstSeen": "2026-12-16T05:18:06.418Z",
-   "image": null,
-   "source": "GAME Watch",
-   "sourceId": "gnews-anime",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "broadcast"
-   ],
-   "works": [
-    "いちご100%"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GAME Watch",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OWjA4ajUwZGZDX3Fqd2ZXUVhfenJPd0Q4ZmpHdU1iZHIwdEZsY3ZZck05MlA5OTk1aU1IVUtBNUZHTzVCRXI0dHZuSGlEeGFlTDBPcnBuZk1tSVNDeVNLaHBON3lVdw?oc=5",
-     "via": "Googleニュース「アニメ」"
-    },
-    {
-     "name": "Excite エキサイト",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9mSmY3UC1UQXdlRmtpYW9TWnduUXdoMV81LXBZMThEQlJEMW5LTmNyS1NqNktwZzFJNE1hbHpJWDh4OWpFLVBJa1I1aDlWS0Q0YWoyRHNwSnB6VVJTSWlDcE5DbTN0RTNBNHpaWDVBWWtVU0dVLXdF?oc=5",
-     "via": "Googleニュース「アニメ」"
-    },
-    {
-     "name": "GAME Watch（Yahoo!ニュース）",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BOGlDYXoxZk1rLUVBUmZFeFFsVlE5bFVVNWVsRWNpbGZiTE5IUWd0TElzRWdLeDhKY25LWXNNTGxBQXJrX0pDWE5kSGJMSk83eFRobDZrNU5kNHRUb21RdkRJajdEUzU3Rm5FWlQxYy1xTzlCX0FjUkRESVBobWs?oc=5",
-     "via": "Googleニュース「アニメ」",
      "syndicated": true
     }
    ]
