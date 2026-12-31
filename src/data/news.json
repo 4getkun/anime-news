@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-31T17:18:44.238Z",
+ "generatedAt": "2026-12-31T18:21:50.650Z",
  "count": 6000,
  "dedupe": {
   "exact": 6716,
   "syndicated": 745,
-  "similar": 922,
-  "syndicatedTotal": 7236,
-  "syndicatedLeft": 1184
+  "similar": 923,
+  "syndicatedTotal": 7234,
+  "syndicatedLeft": 1183
  },
  "calendar": [
   {
@@ -10193,9 +10193,9 @@
    "name": "コミックナタリー",
    "kind": "specialist",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
    "archived": 719,
    "accepted": 718
   },
@@ -10248,20 +10248,20 @@
    "name": "Googleニュース「アニメ」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
-   "archived": 4590,
-   "accepted": 4416
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
+   "archived": 4589,
+   "accepted": 4415
   },
   {
    "id": "gnews-tvanime",
    "name": "Googleニュース「TVアニメ 放送」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
    "archived": 2306,
    "accepted": 2217
   },
@@ -10270,9 +10270,9 @@
    "name": "Googleニュース「劇場版 アニメ」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
    "archived": 1575,
    "accepted": 1476
   },
@@ -10281,20 +10281,20 @@
    "name": "Googleニュース「声優」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
-   "archived": 2821,
-   "accepted": 2599
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
+   "archived": 2820,
+   "accepted": 2598
   },
   {
    "id": "natalie-eiga",
    "name": "映画ナタリー",
    "kind": "general",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
    "archived": 1007,
    "accepted": 170
   },
@@ -10317,8 +10317,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1167,
-   "accepted": 111
+   "archived": 1168,
+   "accepted": 112
   },
   {
    "id": "denfaminico",
@@ -10361,7 +10361,7 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 30252,
+   "archived": 30256,
    "accepted": 3453
   },
   {
@@ -10372,7 +10372,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 26288,
+   "archived": 26253,
    "accepted": 561
   },
   {
@@ -10383,8 +10383,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 682,
-   "accepted": 682
+   "archived": 681,
+   "accepted": 681
   },
   {
    "id": "mal",
@@ -10394,8 +10394,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 136,
-   "accepted": 136
+   "archived": 137,
+   "accepted": 137
   },
   {
    "id": "cbr-anime",
@@ -10410,6 +10410,32 @@
   }
  ],
  "items": [
+  {
+   "title": "「MELTY BLOOD: TWI-LUMINA」，オープニングアニメと「弓塚さつき」のバトルトレイラーを公開。新作でも夢を追い，電車をまるごと投げつける",
+   "summary": "TYPE-MOONは2026年12月31日，2D対戦格闘ゲーム「MELTYBLOOD:TWI-LUMINA」に参戦する「弓塚さつき」のバトルトレイラーと，本作のオープニングアニメーションを公開した。それに合わせて，4都市（東京，福岡，大阪，名古屋）で店頭体験会の開催も発表された。",
+   "link": "https://www.4gamer.net/games/019/G101928/20270101002/",
+   "pubDate": "2026-12-31T17:17:59.000Z",
+   "firstSeen": "2026-12-31T18:21:03.082Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "general",
+   "lang": "ja",
+   "score": 5,
+   "categories": [
+    "game"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/019/G101928/20270101002/"
+    }
+   ]
+  },
   {
    "title": "CHIMNEY TOWN: Frozen in Time Anime Film Review",
    "summary": "I’m not ashamed to say I spent the last twenty minutes of this supposed children’s movie sobbing my heart out.",
@@ -10437,22 +10463,29 @@
    ]
   },
   {
-   "title": "Rock Band Unison Square Garden Returns From Hiatus With March Concerts",
-   "summary": "Vocalist/guitarist Kosuke Saito, bass guitarist Tomoya Tabuchi perform without drummer Takao Suzuki",
-   "link": "https://www.animenewsnetwork.com/news/2026-12-31/rock-band-unison-square-garden-returns-from-hiatus-with-march-concerts/.245362",
+   "title": "Rock Band Unison Square Garden Returns from Hiatus",
+   "summary": "The official website of Japanese rock band Unison Square Garden announced on Friday that the band will resume activities with Kousuke Saitou…",
+   "link": "https://myanimelist.net/news/75117957?_location=rss",
    "pubDate": "2026-12-31T16:56:36.000Z",
    "firstSeen": "2026-12-31T17:17:58.962Z",
    "image": null,
-   "source": "Anime News Network",
-   "sourceId": "ann",
+   "source": "MyAnimeList News",
+   "sourceId": "mal",
    "syndicated": false,
    "kind": "specialist",
    "lang": "en",
    "score": 0,
-   "categories": [],
+   "categories": [
+    "new"
+   ],
    "works": [],
    "spoiler": false,
    "sources": [
+    {
+     "name": "MyAnimeList News",
+     "sourceId": "mal",
+     "link": "https://myanimelist.net/news/75117957?_location=rss"
+    },
     {
      "name": "Anime News Network",
      "sourceId": "ann",
@@ -197875,31 +197908,6 @@
      "sourceId": "gnews-anime",
      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1qR2h2YW9rNi1VNDMwRjF6WHRkVWVTVUVNcXd0T3JTZnpKNWxxNE9LMl9vYmJtZElvbzR4YnFYd1drWElkZmN3UmdweHQ4dw?oc=5",
      "via": "Googleニュース「アニメ」"
-    }
-   ]
-  },
-  {
-   "title": "AIがいじめを認定し加害者の脳を改変…“正義”が問われる世界に「あり得る未来」【ダーク・サスペンス漫画3選】(WEBザテレビジョン)",
-   "summary": "コミックの映像化や、ドラマのコミカライズなどが多い今、エンタメ好きとしてチェックしておきたいホットなマンガ情報をお届けする「ザテレビジョンマンガ部」。【漫画】『いじめ撲滅プログラム』を読む今回は、世界",
-   "link": "https://news.yahoo.co.jp/articles/30f489f44e0d0d880f44e457c9a4b89a578a8ba6?source=rss",
-   "pubDate": "2026-12-16T12:05:00.000Z",
-   "firstSeen": "2026-12-16T12:17:57.470Z",
-   "image": null,
-   "source": "WEBザテレビジョン（Yahoo!ニュース エンタメ）",
-   "sourceId": "yahoo-ent",
-   "syndicated": true,
-   "kind": "general",
-   "lang": "ja",
-   "score": 5,
-   "categories": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "WEBザテレビジョン（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/30f489f44e0d0d880f44e457c9a4b89a578a8ba6?source=rss",
-     "syndicated": true
     }
    ]
   }
