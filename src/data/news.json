@@ -1,12 +1,12 @@
 {
- "generatedAt": "2027-01-01T14:18:58.906Z",
+ "generatedAt": "2027-01-01T15:18:49.762Z",
  "count": 6000,
  "dedupe": {
-  "exact": 6873,
-  "syndicated": 751,
-  "similar": 938,
-  "syndicatedTotal": 7357,
-  "syndicatedLeft": 1202
+  "exact": 6857,
+  "syndicated": 746,
+  "similar": 939,
+  "syndicatedTotal": 7345,
+  "syndicatedLeft": 1204
  },
  "calendar": [
   {
@@ -4247,6 +4247,22 @@
   {
    "date": "2027-01-02",
    "precision": "day",
+   "verb": "event",
+   "label": "開催",
+   "work": "ジョジョの奇妙な冒険",
+   "title": "アニメ「ジョジョの奇妙な冒険」とコラボした冬の大型セール「PARCO GRAND BAZAR」が本日1月2日から開催(GAME Watch)",
+   "link": "https://news.yahoo.co.jp/articles/7ac28b6d448876687c04c188d13baefda1231ec1?source=rss",
+   "source": "GAME Watch（Yahoo!ニュース エンタメ）",
+   "sources": 2,
+   "categories": [
+    "goods"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2027-01-02",
+   "precision": "day",
    "verb": "broadcast",
    "label": "放送",
    "work": "ラブライブ!蓮ノ空",
@@ -4404,20 +4420,6 @@
    "categories": [
     "new"
    ],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
-   "date": "2027-01-02",
-   "precision": "day",
-   "verb": "movie",
-   "label": "公開",
-   "work": "らんま1/2",
-   "title": "TVアニメ『らんま1/2』3期12話のあらすじ公開！ シャンプーが猫飯店の新製品という肉まんを手に現れ…",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GOUFBYW1NY19WN3hjcUFWblRwQkc2ei1UYk1tc1B6SWpEbFd0YmdRQWFwbzk4MDNyU1JwTkJZSVZMMWNSU2VqWXg2clQzZXRTYW1KeA?oc=5",
-   "source": "eeo",
-   "sources": 1,
-   "categories": [],
    "platforms": [],
    "spoiler": false
   },
@@ -5178,6 +5180,23 @@
    "source": "アニメ！アニメ！",
    "sources": 3,
    "categories": [],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2027-01-08",
+   "precision": "day",
+   "verb": "event",
+   "label": "開催",
+   "work": "ブルーロック",
+   "title": "『ブルーロック』潔世一たちが冬服でひつじと大集合♪ 描き下ろしグッズのPOP UP SHOPが1月8日より渋谷・なんばで順次開催",
+   "link": "https://nijimen.kusuguru.co.jp/articles/693672",
+   "source": "にじめん",
+   "sources": 1,
+   "categories": [
+    "event",
+    "goods"
+   ],
    "platforms": [],
    "spoiler": false
   },
@@ -6158,6 +6177,22 @@
    "sources": 2,
    "categories": [
     "movie"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2027-01-15",
+   "precision": "day",
+   "verb": "event",
+   "label": "開催",
+   "work": "新テニスの王子様",
+   "title": "イオン×『新テニスの王子様』コラボが2027年1月15日開幕！ リョーマや跡部たち10人の限定描き下ろしが登場",
+   "link": "https://nijimen.kusuguru.co.jp/articles/693673",
+   "source": "にじめん",
+   "sources": 1,
+   "categories": [
+    "goods"
    ],
    "platforms": [],
    "spoiler": false
@@ -10401,8 +10436,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 732,
-   "accepted": 731
+   "archived": 733,
+   "accepted": 732
   },
   {
    "id": "lisani",
@@ -10445,8 +10480,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 1974,
-   "accepted": 855
+   "archived": 1976,
+   "accepted": 857
   },
   {
    "id": "gnews-anime",
@@ -10456,8 +10491,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 4529,
-   "accepted": 4355
+   "archived": 4513,
+   "accepted": 4339
   },
   {
    "id": "gnews-tvanime",
@@ -10467,8 +10502,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 2314,
-   "accepted": 2218
+   "archived": 2310,
+   "accepted": 2215
   },
   {
    "id": "gnews-movie",
@@ -10478,8 +10513,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1572,
-   "accepted": 1474
+   "archived": 1571,
+   "accepted": 1473
   },
   {
    "id": "gnews-seiyu",
@@ -10489,8 +10524,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 2897,
-   "accepted": 2686
+   "archived": 2896,
+   "accepted": 2685
   },
   {
    "id": "natalie-eiga",
@@ -10500,8 +10535,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 995,
-   "accepted": 173
+   "archived": 996,
+   "accepted": 172
   },
   {
    "id": "inside-games",
@@ -10522,7 +10557,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1123,
+   "archived": 1122,
    "accepted": 112
   },
   {
@@ -10533,7 +10568,7 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1128,
+   "archived": 1126,
    "accepted": 313
   },
   {
@@ -10544,8 +10579,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1074,
-   "accepted": 81
+   "archived": 1071,
+   "accepted": 80
   },
   {
    "id": "otakuma",
@@ -10566,8 +10601,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 30136,
-   "accepted": 3522
+   "archived": 30102,
+   "accepted": 3516
   },
   {
    "id": "prtimes",
@@ -10577,8 +10612,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 25215,
-   "accepted": 557
+   "archived": 25153,
+   "accepted": 556
   },
   {
    "id": "ann",
@@ -10588,8 +10623,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 685,
-   "accepted": 685
+   "archived": 684,
+   "accepted": 684
   },
   {
    "id": "mal",
@@ -10599,8 +10634,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 133,
-   "accepted": 133
+   "archived": 132,
+   "accepted": 132
   },
   {
    "id": "cbr-anime",
@@ -10610,11 +10645,225 @@
    "ok": true,
    "error": null,
    "fetched": 10,
-   "archived": 225,
-   "accepted": 225
+   "archived": 224,
+   "accepted": 224
   }
  ],
  "items": [
+  {
+   "title": "アニメ「ジョジョの奇妙な冒険」とコラボした冬の大型セール「PARCO GRAND BAZAR」が本日1月2日から開催(GAME Watch)",
+   "summary": "パルコは、2027年に15周年を迎えるアニメシリーズ「ジョジョの奇妙な冒険」とタッグを組んだ、冬の大型セール「PARCO GRAND BAZAR（パルコグランバザール）」を本日1月2日から開催する。【",
+   "link": "https://news.yahoo.co.jp/articles/7ac28b6d448876687c04c188d13baefda1231ec1?source=rss",
+   "pubDate": "2027-01-01T15:00:00.000Z",
+   "firstSeen": "2027-01-01T15:17:54.560Z",
+   "image": null,
+   "source": "GAME Watch（Yahoo!ニュース エンタメ）",
+   "sourceId": "yahoo-ent",
+   "syndicated": true,
+   "kind": "general",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "goods"
+   ],
+   "works": [
+    "ジョジョの奇妙な冒険"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GAME Watch（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/7ac28b6d448876687c04c188d13baefda1231ec1?source=rss",
+     "syndicated": true
+    },
+    {
+     "name": "GAME Watch（Yahoo!ニュース）",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOblQtM2pYVnZQeExhTXNmNTRMNDRtd1dRSTdCSWlLd2JWY2lKQnB4T1NBNVZHbWFXWnhNQm9JcldNUHRNZGs0MXJlRTRlUzVoUGZrRG9MX09HSzhHcVFVYk9OR2h0VEZlU0JTZlJQTHBZQnhqLWx5cExkOXA0R1FEX2VlMnRMd09udWRyWHN3?oc=5",
+     "via": "Googleニュース「アニメ」",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "This Week in Games - An Ultra-Hiatus, and Interview with the Digimon Alysion Team",
+   "summary": "The wait is almost over - White Album 2's remaster is coming!",
+   "link": "https://www.animenewsnetwork.com/this-week-in-games/2026-12-31/an-ultra-hiatus-and-interview-with-the-digimon-alysion-team/.245324",
+   "pubDate": "2027-01-01T15:00:00.000Z",
+   "firstSeen": "2027-01-01T15:17:54.560Z",
+   "image": null,
+   "source": "Anime News Network",
+   "sourceId": "ann",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Anime News Network",
+     "sourceId": "ann",
+     "link": "https://www.animenewsnetwork.com/this-week-in-games/2026-12-31/an-ultra-hiatus-and-interview-with-the-digimon-alysion-team/.245324"
+    }
+   ]
+  },
+  {
+   "title": "イオン×『新テニスの王子様』コラボが2027年1月15日開幕！ リョーマや跡部たち10人の限定描き下ろしが登場",
+   "summary": "イオンと『新テニスの王子様』のコラボ企画が、2027年1月15日（金）より全国のイオンで開催されます。第1弾「Make a Wish!」と第2弾「Because of You!」の2回にわたり、限定描き下ろしイラストのコ…",
+   "link": "https://nijimen.kusuguru.co.jp/articles/693673",
+   "pubDate": "2027-01-01T14:55:35.000Z",
+   "firstSeen": "2027-01-01T15:17:54.560Z",
+   "image": "https://nijimen.kusuguru.co.jp/uploads/01MB8VWPD2PQKPD0YYWGGX7SSS.jpg",
+   "source": "にじめん",
+   "sourceId": "nijimen",
+   "syndicated": false,
+   "kind": "general",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "goods"
+   ],
+   "works": [
+    "新テニスの王子様"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "にじめん",
+     "sourceId": "nijimen",
+     "link": "https://nijimen.kusuguru.co.jp/articles/693673"
+    }
+   ]
+  },
+  {
+   "title": "『ブルーロック』潔世一たちが冬服でひつじと大集合♪ 描き下ろしグッズのPOP UP SHOPが1月8日より渋谷・なんばで順次開催",
+   "summary": "『ブルーロック』のPOP UP SHOP「ブルーロック CARAVAN 2027 -MOKOMOKO SHEEP TRAIL-」が、2027年1月8日（金）より渋谷モディ、1月29日（金）よりなんばマルイで開催されます。",
+   "link": "https://nijimen.kusuguru.co.jp/articles/693672",
+   "pubDate": "2027-01-01T14:49:26.000Z",
+   "firstSeen": "2027-01-01T15:17:54.560Z",
+   "image": "https://nijimen.kusuguru.co.jp/uploads/01MB8VH83YR9SDHSM2YQKG5G5A.jpg",
+   "source": "にじめん",
+   "sourceId": "nijimen",
+   "syndicated": false,
+   "kind": "general",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "event",
+    "goods"
+   ],
+   "works": [
+    "ブルーロック"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "にじめん",
+     "sourceId": "nijimen",
+     "link": "https://nijimen.kusuguru.co.jp/articles/693672"
+    }
+   ]
+  },
+  {
+   "title": "「スター・ウォーズ」50周年イヤー開幕 14作品で紡ぐ特別映像公開、日本語版ナレーションは森川智之(オリコン)",
+   "summary": "1977年に米国で劇場映画第1作が公開されてから、今年で50周年を迎える「スター・ウォーズ」。2027年の幕開けとなるきょう1月1日、シリーズの50年の軌跡を振り返る特別映像が全世界で公開された。ナレ",
+   "link": "https://news.yahoo.co.jp/articles/cb4b26072c2201ce5a2ae3b900df8f0ad02978ba?source=rss",
+   "pubDate": "2027-01-01T14:35:17.000Z",
+   "firstSeen": "2027-01-01T15:17:54.560Z",
+   "image": null,
+   "source": "オリコン（Yahoo!ニュース エンタメ）",
+   "sourceId": "yahoo-ent",
+   "syndicated": true,
+   "kind": "general",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "movie"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "オリコン（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/cb4b26072c2201ce5a2ae3b900df8f0ad02978ba?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "『スター・ウォーズ』50年の軌跡 ユアン・マクレガー＆森川智之ナレーションの特別映像(リアルサウンド)",
+   "summary": "『スター・ウォーズ』シリーズの50周年を記念し、50年の軌跡をたどる特別映像が全世界で公開された。【写真】『スター・ウォーズ』ポスタービジュアル 1977年にアメリカで公開された劇場映画『スター・ウォ",
+   "link": "https://news.yahoo.co.jp/articles/c78e12c1247b2f828f93ffec2a93d8e33de3fec0?source=rss",
+   "pubDate": "2027-01-01T14:33:30.000Z",
+   "firstSeen": "2027-01-01T15:17:54.560Z",
+   "image": null,
+   "source": "リアルサウンド（Yahoo!ニュース エンタメ）",
+   "sourceId": "yahoo-ent",
+   "syndicated": true,
+   "kind": "general",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "movie"
+   ],
+   "works": [
+    "スター・ウォーズ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "リアルサウンド（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/c78e12c1247b2f828f93ffec2a93d8e33de3fec0?source=rss",
+     "syndicated": true
+    },
+    {
+     "name": "クランクイン！（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/4d61970d93b705bd3976943ced9bcb93c31d15eb?source=rss",
+     "syndicated": true
+    },
+    {
+     "name": "シネマトゥデイ（Yahoo!ニュース エンタメ）",
+     "sourceId": "yahoo-ent",
+     "link": "https://news.yahoo.co.jp/articles/73f128fe78ea59e5d5d5c00daa3ee78a662d001b?source=rss",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "『アバター 伝説の少年アン』解説 Netflixは再出発、アニメは先へ",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcHdzTmsxQWxENXZTdzE1bTVFT2FGNkR0RFlqOTVGeEVhdDRxakFLMWxZazZ1WFVPRnY3VnRPSmdGQlNkZlRGNUphNGxIbUVwWldZN3pqeXVOc29wdDlpSTF1OXJVZDFMZEpXaklwV3Rfb04xaU1fU3VIWVBDd3V5aDBDc09PdXBz?oc=5",
+   "pubDate": "2027-01-01T14:17:43.000Z",
+   "firstSeen": "2027-01-01T15:17:54.560Z",
+   "image": null,
+   "source": "Martin Cid Magazine",
+   "sourceId": "gnews-anime",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "broadcast"
+   ],
+   "works": [
+    "アバター 伝説の少年アン"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Martin Cid Magazine",
+     "sourceId": "gnews-anime",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcHdzTmsxQWxENXZTdzE1bTVFT2FGNkR0RFlqOTVGeEVhdDRxakFLMWxZazZ1WFVPRnY3VnRPSmdGQlNkZlRGNUphNGxIbUVwWldZN3pqeXVOc29wdDlpSTF1OXJVZDFMZEpXaklwV3Rfb04xaU1fU3VIWVBDd3V5aDBDc09PdXBz?oc=5",
+     "via": "Googleニュース「アニメ」"
+    }
+   ]
+  },
   {
    "title": "Currency Reform Webtoon Gets Live-Action Series",
    "summary": "Story follows man whose life falls apart over small sum of money",
@@ -12482,9 +12731,22 @@
      "via": "Googleニュース「声優」"
     },
     {
+     "name": "日本海新聞",
+     "sourceId": "gnews-seiyu",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmeGRibm1MR1dNUU1RWXVtY3BzZVAyZ1ZVMFZTdm52RFdTYUZFb2NMTDZ3NnVIaG04amFfdU1aTVhPQzZ2LTdrWDJyT05Td2Rr?oc=5",
+     "via": "Googleニュース「声優」"
+    },
+    {
      "name": "ｄメニューニュース",
      "sourceId": "gnews-seiyu",
      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbmR6enB5M3RwbzR4Q1E5NHpwdm84aGIzd2hEcWlpdkNwaE9zX19SVC1jUXcweDZVRHVGSlE1bloyY29BLTZBYlU2MEp6ZVA5MV8xd3FvQzZ2MkpyTUV1LUxlMzU5Zk1TcnNuVDB3bmRDN3RLMGduUkZhcnFBanBVc0d2b3ItYzY3akhYQ1pxR2V4M0xw0gGaAUFVX3lxTE10eTJJYVc1QndMMnNEMkY4aVEzTmM1dkhNOGxXaXhGcFFpODJMYkxQeGlrTDA5QUE0UUk4dDBWMTJ5S2VLV01UVi13ZDVlUG9ILURZMVgzNnUzYVpmYVVNbUFQZVREbkw5ckxnVVotUGVoSUJxcmhqTTBGVU9qSXpnMmVVR0F2bmhJb3A4NmdUdDZ2NGpyY3NWUGc?oc=5",
+     "via": "Googleニュース「声優」",
+     "syndicated": true
+    },
+    {
+     "name": "共同通信（Yahoo!ニュース）",
+     "sourceId": "gnews-seiyu",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SNVBMUkdkYlF3VkhCZVhaczR4YWhudllmVkhUQ3podElwcGNqWFFXbFZjRlpYZkNPcUlaV1EzRWtzdko4RjFSM1AzRExKcFYwaTd6UnNYWVdnb2RjbkJ0U2NLcVgyZkNieThGVzRVeWg0Zm9TZzdNdDM2Mm8ySU0?oc=5",
      "via": "Googleニュース「声優」",
      "syndicated": true
     }
@@ -13500,6 +13762,32 @@
      "name": "にじめん",
      "sourceId": "nijimen",
      "link": "https://nijimen.kusuguru.co.jp/articles/693639"
+    }
+   ]
+  },
+  {
+   "title": "吹雪の日に出会ったのはモフモフな子狐と御曹司、虐げられた少女の結婚譚（試し読みあり）",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5rUmt4ZFgxNGpqS1UwNlU4c1h4THRkRnRXcTRuUUFQNWJRQ00teU5YWFdBd1RuX213eVdhNnh5dVk3QmNjdWNjX283ZHE?oc=5",
+   "pubDate": "2027-01-01T07:16:00.000Z",
+   "firstSeen": "2027-01-01T15:17:54.560Z",
+   "image": null,
+   "source": "コミックナタリー",
+   "sourceId": "natalie-comic",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [
+    "romance"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "コミックナタリー",
+     "sourceId": "natalie-comic",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5rUmt4ZFgxNGpqS1UwNlU4c1h4THRkRnRXcTRuUUFQNWJRQ00teU5YWFdBd1RuX213eVdhNnh5dVk3QmNjdWNjX283ZHE?oc=5"
     }
    ]
   },
@@ -14798,6 +15086,30 @@
    ]
   },
   {
+   "title": "阿座上洋平と大和田仁美が第一子誕生を報告",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE82YTlyeGI2emIxcEZab3pSdmk2X1JzZnJlY2lQdGpSbUc3eEUwQmNQTVZBcWxBaE5RajAwMTBvWTJkWHhCd1o4S09aaVQ?oc=5",
+   "pubDate": "2027-01-01T04:16:00.000Z",
+   "firstSeen": "2027-01-01T15:17:54.560Z",
+   "image": null,
+   "source": "コミックナタリー",
+   "sourceId": "natalie-comic",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "コミックナタリー",
+     "sourceId": "natalie-comic",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE82YTlyeGI2emIxcEZab3pSdmk2X1JzZnJlY2lQdGpSbUc3eEUwQmNQTVZBcWxBaE5RajAwMTBvWTJkWHhCd1o4S09aaVQ?oc=5"
+    }
+   ]
+  },
+  {
    "title": "『おデブ悪女』アニメ第1話は今夜22時30分｜あらすじ・声優・配信",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9iMVRDS0tGRDFxOC14UC1HbDB6MktaWlVCOEFyRDFHU0ZqU3FFR0l1dU4yX01zTU9fNTBRWHhmQXI5V241SnpXaDY2eEVXOUJ1N21TMHJvem9BcDZ1TllnQlQ3bktJdnF1a21yZUJmczNXZkU?oc=5",
@@ -16050,6 +16362,13 @@
      "name": "ライブドアニュース",
      "sourceId": "gnews-seiyu",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9TeDRudlNhVThTZ3ZMdTE1d1NRY21BUmVGcC0wRHhoNXdCaUdYUURpczhTV2tvdUxTRGNIaEJQX2pHTWxPenppc2pQbU1fVnR5TlpyM3JfbTZXcEQtbUE?oc=5",
+     "via": "Googleニュース「声優」",
+     "syndicated": true
+    },
+    {
+     "name": "Yahoo!ニュース",
+     "sourceId": "gnews-seiyu",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nZ19SQjIwaGRyeDVJVlUtYVFRQ0Q1bXpvT2xKSzQtN0lQeVFPTkNRcXZLcG9ZZ2diYjZQM0FYX0xsX040YW9FbUdQSXhMZnlCZjY4NEhaOFMzQjhfQXg2SUZfZjRSa2FhdlIxdngtMEpKMzBZOTlLUktNSlZubzQ?oc=5",
      "via": "Googleニュース「声優」",
      "syndicated": true
     }
@@ -22671,7 +22990,7 @@
    "pubDate": "2026-12-31T14:27:44.000Z",
    "firstSeen": "2026-12-31T15:17:57.275Z",
    "image": null,
-   "source": "ANIPLEX",
+   "source": "Aniplex",
    "sourceId": "gnews-anime",
    "syndicated": false,
    "kind": "aggregator",
@@ -22684,7 +23003,7 @@
    "spoiler": false,
    "sources": [
     {
-     "name": "ANIPLEX",
+     "name": "Aniplex",
      "sourceId": "gnews-anime",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZTDlVMmZUVnFFQW40QkhjWnFEb0ExZEtla2dOVXJPMjQ2VmZhWmtYRG51MHJNOG9YN0VJbWloOUcwMjc5QkxITW5RWC1yWkZ4SDFTdEM4VjF4WFU?oc=5",
      "via": "Googleニュース「アニメ」"
@@ -54616,10 +54935,10 @@
    "pubDate": "2026-12-28T03:00:00.000Z",
    "firstSeen": "2026-12-28T03:17:59.835Z",
    "image": null,
-   "source": "ナタリー",
-   "sourceId": "gnews-anime",
+   "source": "コミックナタリー",
+   "sourceId": "natalie-comic",
    "syndicated": false,
-   "kind": "aggregator",
+   "kind": "specialist",
    "lang": "ja",
    "score": 12,
    "categories": [
@@ -54630,10 +54949,9 @@
    "spoiler": false,
    "sources": [
     {
-     "name": "ナタリー",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBZMTJCdUg2SEdhUXUybGk5Yjc3OV84OUE1LUlLWV80Z0tOQ0lUcDRiZlVPNFp0WldwVDBrY20yNFNXeXNJQ1ZYdDYydGdTY2FmT0NDZklDbw?oc=5",
-     "via": "Googleニュース「アニメ」"
+     "name": "コミックナタリー",
+     "sourceId": "natalie-comic",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBZMTJCdUg2SEdhUXUybGk5Yjc3OV84OUE1LUlLWV80Z0tOQ0lUcDRiZlVPNFp0WldwVDBrY20yNFNXeXNJQ1ZYdDYydGdTY2FmT0NDZklDbw?oc=5"
     }
    ]
   },
@@ -198355,299 +198673,6 @@
      "name": "にじめん",
      "sourceId": "nijimen",
      "link": "https://nijimen.kusuguru.co.jp/topics/688138"
-    }
-   ]
-  },
-  {
-   "title": "＜バンドリ！＞テレビアニメ「BanG Dream！ MyGO!!!!! // Ave Mujica」 それぞれの「これから」に向き合う ビジュアル＆PV公開",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5RnZxZlV2dWVVck1XbHhwUFFfWlhkRWw3QkNYWk0wYU1lTEljQ080S0VNV043ZzQzTGw2RE93aFZUeTlPNV8weFgybU1jUl9HRE5ZVXBTNEpiSnRnNjRwVXd1U3pfbWNHYi1SY09XNEd6Undaa29qSlZ1YklSOXM?oc=5",
-   "pubDate": "2026-12-17T09:19:00.000Z",
-   "firstSeen": "2026-12-17T10:06:13.601Z",
-   "image": null,
-   "source": "Yahoo!ニュース",
-   "sourceId": "gnews-anime",
-   "syndicated": true,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 16,
-   "categories": [
-    "visual"
-   ],
-   "works": [
-    "BanG Dream! MyGO!!!!! // Ave Mujica"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Yahoo!ニュース",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5RnZxZlV2dWVVck1XbHhwUFFfWlhkRWw3QkNYWk0wYU1lTEljQ080S0VNV043ZzQzTGw2RE93aFZUeTlPNV8weFgybU1jUl9HRE5ZVXBTNEpiSnRnNjRwVXd1U3pfbWNHYi1SY09XNEd6Undaa29qSlZ1YklSOXM?oc=5",
-     "via": "Googleニュース「アニメ」",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "アニメ化してほしいゲームは？【家庭用編】「ぽこ あ ポケモン」「ゼルダの伝説」「大逆転裁判」…新展開が続く人気シリーズに注目！＜26年下半期版＞",
-   "summary": "",
-   "link": "https://animeanime.jp/article/2026/12/17/105707.html",
-   "pubDate": "2026-12-17T09:15:03.000Z",
-   "firstSeen": "2026-12-17T09:18:01.712Z",
-   "image": null,
-   "source": "アニメ！アニメ！",
-   "sourceId": "animeanime",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 17,
-   "categories": [
-    "new",
-    "game",
-    "movie"
-   ],
-   "works": [
-    "ぽこ あ ポケモン",
-    "ゼルダの伝説",
-    "大逆転裁判"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "アニメ！アニメ！",
-     "sourceId": "animeanime",
-     "link": "https://animeanime.jp/article/2026/12/17/105707.html"
-    },
-    {
-     "name": "アニメ！アニメ！（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/599b82c86effe1b5af888175c1d0385d0e428672?source=rss",
-     "syndicated": true
-    },
-    {
-     "name": "Yahoo!ニュース",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRaWpOT3FNMFlGNzBlbHFtd00yci1CRVZRMXc4TWhmTTQxdmVITFBidk5GZzEweTlFbVRsX0dLUmNQTklZSXQ2Ulk0MG9kOTBsODlqVG5tbUlUdkNyWkRoYkFzR1RZWmVTNzNzcnJEMnkxbUFNV2c3RmRVMzlOY1k?oc=5",
-     "via": "Googleニュース「アニメ」",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "TVアニメ『桃源暗鬼』2期12話のあらすじ公開！ 桃坂国領によって血の使用を封じられたものの、無陀野は桃たちを圧倒し…",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWaE9BdXFjdlRaWElVcENKQld6UHcydWY0NnYxUXZ0bGxXdk44Vy1uYWdiS0VsNGNhX0c0dm1lOFNGSUEtMUlZeC0xOVVjU0hQUGJsSg?oc=5",
-   "pubDate": "2026-12-17T09:11:15.000Z",
-   "firstSeen": "2026-12-17T09:18:01.712Z",
-   "image": null,
-   "source": "eeo",
-   "sourceId": "gnews-anime",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 16,
-   "categories": [],
-   "works": [
-    "桃源暗鬼"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "eeo",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWaE9BdXFjdlRaWElVcENKQld6UHcydWY0NnYxUXZ0bGxXdk44Vy1uYWdiS0VsNGNhX0c0dm1lOFNGSUEtMUlZeC0xOVVjU0hQUGJsSg?oc=5",
-     "via": "Googleニュース「アニメ」"
-    }
-   ]
-  },
-  {
-   "title": "TVアニメ『らんま1/2』3期12話のあらすじ公開！ シャンプーが猫飯店の新製品という肉まんを手に現れ…",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GOUFBYW1NY19WN3hjcUFWblRwQkc2ei1UYk1tc1B6SWpEbFd0YmdRQWFwbzk4MDNyU1JwTkJZSVZMMWNSU2VqWXg2clQzZXRTYW1KeA?oc=5",
-   "pubDate": "2026-12-17T09:11:15.000Z",
-   "firstSeen": "2026-12-17T09:18:01.712Z",
-   "image": null,
-   "source": "eeo",
-   "sourceId": "gnews-anime",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 16,
-   "categories": [],
-   "works": [
-    "らんま1/2"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "eeo",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GOUFBYW1NY19WN3hjcUFWblRwQkc2ei1UYk1tc1B6SWpEbFd0YmdRQWFwbzk4MDNyU1JwTkJZSVZMMWNSU2VqWXg2clQzZXRTYW1KeA?oc=5",
-     "via": "Googleニュース「アニメ」"
-    }
-   ]
-  },
-  {
-   "title": "『薬屋のひとりごと』第60話 あらすじ＆先行カット公開！",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaTUhrczNEZ2pLd0NRcjFKUmVkOVoybDdwSWxtVGhJWDgwVDFUdmhjdnJKbld2a3hhOWZKbW5rckdlNTY3UkFHYnJRQlRrSEUzVm1LZjVvb1NncjZwVW5BekJjYmZCTlFKZGlwRmNn?oc=5",
-   "pubDate": "2026-12-17T09:10:36.000Z",
-   "firstSeen": "2026-12-17T09:18:01.712Z",
-   "image": null,
-   "source": "Excite エキサイト",
-   "sourceId": "gnews-tvanime",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "works": [
-    "薬屋のひとりごと"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Excite エキサイト",
-     "sourceId": "gnews-tvanime",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaTUhrczNEZ2pLd0NRcjFKUmVkOVoybDdwSWxtVGhJWDgwVDFUdmhjdnJKbld2a3hhOWZKbW5rckdlNTY3UkFHYnJRQlRrSEUzVm1LZjVvb1NncjZwVW5BekJjYmZCTlFKZGlwRmNn?oc=5",
-     "via": "Googleニュース「TVアニメ 放送」"
-    }
-   ]
-  },
-  {
-   "title": "「PEANUTS」ルームウェア5点セットのアベイル店頭に注目！スヌーピーたちを可愛くデザインしたメンズ/レディース3商品",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/17/192877.html",
-   "pubDate": "2026-12-17T09:10:03.000Z",
-   "firstSeen": "2026-12-17T09:18:01.712Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "general",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/17/192877.html"
-    },
-    {
-     "name": "インサイド（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/bdefd9bb23a687f3269390e1f53dda8bf77bcd63?source=rss",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "Monogatari Off & Monster Season Anime's New Episode Previewed in Video",
-   "summary": "Eri Kitamura performs opening theme for episode airing on December 31",
-   "link": "https://www.animenewsnetwork.com/news/2026-12-17/monogatari-off-and-monster-season-anime-new-episode-previewed-in-video/.244920",
-   "pubDate": "2026-12-17T09:06:11.000Z",
-   "firstSeen": "2026-12-17T10:06:13.601Z",
-   "image": null,
-   "source": "Anime News Network",
-   "sourceId": "ann",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 8,
-   "categories": [
-    "music"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Anime News Network",
-     "sourceId": "ann",
-     "link": "https://www.animenewsnetwork.com/news/2026-12-17/monogatari-off-and-monster-season-anime-new-episode-previewed-in-video/.244920"
-    }
-   ]
-  },
-  {
-   "title": "オリコンニュース：アニメーション監督・山田尚子、実写映画に出演 坂東龍汰＆髙石あかりW主演作でビデオ店の店長役",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nUnJGSmRMX0dudWw2bEZtV2Zxa1FWMGdKb00zaXZHN0NBMG9CQjlmM3k0aG9rcWpSdTd4ZjVzREdGX1o2SDhGRkt0VThNem5GaEZXYVpoNGRUdjUxbXBGT0ZDNWl1RVlC?oc=5",
-   "pubDate": "2026-12-17T09:06:00.000Z",
-   "firstSeen": "2026-12-17T09:18:01.712Z",
-   "image": null,
-   "source": "毎日新聞",
-   "sourceId": "gnews-movie",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "cast",
-    "movie",
-    "stage"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "毎日新聞",
-     "sourceId": "gnews-movie",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nUnJGSmRMX0dudWw2bEZtV2Zxa1FWMGdKb00zaXZHN0NBMG9CQjlmM3k0aG9rcWpSdTd4ZjVzREdGX1o2SDhGRkt0VThNem5GaEZXYVpoNGRUdjUxbXBGT0ZDNWl1RVlC?oc=5",
-     "via": "Googleニュース「劇場版 アニメ」"
-    },
-    {
-     "name": "南日本新聞",
-     "sourceId": "gnews-movie",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wbHJtX2lOM0NsekJZQ2dCNVFhTHhCV1Jvdm92RnJoTmZiS3p0dVVGN1F5R3UxTTBSX3N6Ukk4WkEtc3NSTTJfV1NTRWlBSzA1YlgwLUtSTWRaajRWUVZLSGVWRENDckE?oc=5",
-     "via": "Googleニュース「劇場版 アニメ」"
-    },
-    {
-     "name": "山陽新聞",
-     "sourceId": "gnews-movie",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1IeFlWb2lMWjNJUzhqTmRJTEs2Q2EzVnBnT25Zb2oxU1Nuc2ZNT3BrazAxbVJuajJBbEgwLV80TUg5MWdoRHhnNXhSYkFmdTZWUGw5SmVQZGtEMEJodnVfYWhZUUw1aGNlZC1KUnRvbHhhVFVzbUFZ?oc=5",
-     "via": "Googleニュース「劇場版 アニメ」"
-    },
-    {
-     "name": "オリコン（Yahoo!ニュース エンタメ）",
-     "sourceId": "yahoo-ent",
-     "link": "https://news.yahoo.co.jp/articles/80ad0b6fc49398b89b5929d6bcc458a0977308c3?source=rss",
-     "syndicated": true
-    },
-    {
-     "name": "Infoseek",
-     "sourceId": "gnews-movie",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB5N3pXcEJZU0lWQXJDbS1oY0N3STBBRVkweEEwYU1LaEdzWDlOaTBtcFBPMTEtUFNLcGZBejF1ajRGVGswQUZXd3QwUktLeFhDM3E4MVBBcXVsX1BadEE?oc=5",
-     "via": "Googleニュース「劇場版 アニメ」",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "ふたりで吹かせる、新しい風── #佐久間大介 #梶裕貴、CUT1月号に対談掲載！ 『 #風を継ぐもの 』で念願のアニメ共演を果たしたふたりの、友情とリスペクト迸るインタビューを抜粋してご紹介します",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE16VTd1Yi05SzE0UHA4MEtSZkJzazBLOE1GTzA3MmFXZjUwdEJ2aTZHVmxMR2tjNmVzUnQ0c3dPZWEyMXlpNG9ZU2l4WG0?oc=5",
-   "pubDate": "2026-12-17T09:04:56.000Z",
-   "firstSeen": "2026-12-17T12:17:56.351Z",
-   "image": null,
-   "source": "rockinon.com",
-   "sourceId": "gnews-anime",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "works": [
-    "#風を継ぐもの"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "rockinon.com",
-     "sourceId": "gnews-anime",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE16VTd1Yi05SzE0UHA4MEtSZkJzazBLOE1GTzA3MmFXZjUwdEJ2aTZHVmxMR2tjNmVzUnQ0c3dPZWEyMXlpNG9ZU2l4WG0?oc=5",
-     "via": "Googleニュース「アニメ」"
     }
    ]
   }
