@@ -1,11 +1,11 @@
 {
- "generatedAt": "2027-01-01T19:19:53.119Z",
+ "generatedAt": "2027-01-01T20:19:05.945Z",
  "count": 6000,
  "dedupe": {
-  "exact": 6867,
+  "exact": 6868,
   "syndicated": 745,
   "similar": 942,
-  "syndicatedTotal": 7331,
+  "syndicatedTotal": 7328,
   "syndicatedLeft": 1202
  },
  "calendar": [
@@ -10401,7 +10401,7 @@
    "lang": "ja",
    "ok": true,
    "error": null,
-   "fetched": 100,
+   "fetched": 0,
    "archived": 740,
    "accepted": 739
   },
@@ -10421,9 +10421,9 @@
    "name": "声優グランプリ",
    "kind": "specialist",
    "lang": "ja",
-   "ok": false,
-   "error": "Request timed out after 30000ms",
-   "fetched": 0,
+   "ok": true,
+   "error": null,
+   "fetched": 10,
    "archived": 52,
    "accepted": 50
   },
@@ -10432,9 +10432,9 @@
    "name": "アニメーションビジネス・ジャーナル",
    "kind": "specialist",
    "lang": "ja",
-   "ok": false,
-   "error": "Request timed out after 30000ms",
-   "fetched": 0,
+   "ok": true,
+   "error": null,
+   "fetched": 10,
    "archived": 9,
    "accepted": 9
   },
@@ -10489,9 +10489,9 @@
    "lang": "ja",
    "ok": true,
    "error": null,
-   "fetched": 100,
-   "archived": 2896,
-   "accepted": 2686
+   "fetched": 0,
+   "archived": 2894,
+   "accepted": 2684
   },
   {
    "id": "natalie-eiga",
@@ -10501,7 +10501,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 997,
+   "archived": 995,
    "accepted": 173
   },
   {
@@ -10567,8 +10567,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 30044,
-   "accepted": 3509
+   "archived": 30011,
+   "accepted": 3506
   },
   {
    "id": "prtimes",
@@ -10578,7 +10578,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 25051,
+   "archived": 25044,
    "accepted": 558
   },
   {
@@ -10589,8 +10589,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 686,
-   "accepted": 686
+   "archived": 687,
+   "accepted": 687
   },
   {
    "id": "mal",
@@ -10611,8 +10611,8 @@
    "ok": true,
    "error": null,
    "fetched": 10,
-   "archived": 222,
-   "accepted": 222
+   "archived": 221,
+   "accepted": 221
   }
  ],
  "items": [
@@ -10665,6 +10665,32 @@
      "name": "CBR Anime News",
      "sourceId": "cbr-anime",
      "link": "https://www.cbr.com/mushoku-tensei-season-3-cour-2-first-look/"
+    }
+   ]
+  },
+  {
+   "title": "Blue Box Season 2 ‒ Episode 12",
+   "summary": "We can just let these kids enjoy their happy Valentine's day together and assume that everything is going to work out just fine in the end.",
+   "link": "https://www.animenewsnetwork.com/review/blue-box-season-2/episode-12/.245363",
+   "pubDate": "2027-01-01T18:30:00.000Z",
+   "firstSeen": "2027-01-01T20:18:18.310Z",
+   "image": null,
+   "source": "Anime News Network",
+   "sourceId": "ann",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [
+    "new"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Anime News Network",
+     "sourceId": "ann",
+     "link": "https://www.animenewsnetwork.com/review/blue-box-season-2/episode-12/.245363"
     }
    ]
   },
@@ -14608,7 +14634,7 @@
    "firstSeen": "2027-01-01T07:18:02.465Z",
    "image": null,
    "source": "オリコンニュース",
-   "sourceId": "gnews-seiyu",
+   "sourceId": "gnews-anime",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -14624,9 +14650,9 @@
    "sources": [
     {
      "name": "オリコンニュース",
-     "sourceId": "gnews-seiyu",
+     "sourceId": "gnews-anime",
      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BS3ZrVmJuMU01ZFJIT1h5VjNGX002ZThaQlZNVC1TVDl3YTVGdXZSZW9NUmxUM0hRd0d1QmpSVkVXVWNxaW1UYnJLR2VFM0xTZWlN?oc=5",
-     "via": "Googleニュース「声優」"
+     "via": "Googleニュース「アニメ」"
     }
    ]
   },
@@ -198614,33 +198640,6 @@
      "sourceId": "yahoo-ent",
      "link": "https://news.yahoo.co.jp/articles/8ee90108e554640ff503e2f3f15a2f2a7a9506ea?source=rss",
      "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "どんな“ゆる旅”があなたを待っている!? TVアニメ『てつりょー！』診断チャート",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ROF9PSXBocHIza2NRTmFVVWNUdlJ6Y202enJneHFIRXg0ZjlPZXU1Q0pxU005S1RMTUhxcHRYZmxWWXdTbnAtSXlMSnllY25uSWJmVDV1MjllS1dHZ291bTVKZVNEMXh3UXpB?oc=5",
-   "pubDate": "2026-12-17T10:00:00.000Z",
-   "firstSeen": "2026-12-17T10:18:10.613Z",
-   "image": null,
-   "source": "アニメイトタイムズ",
-   "sourceId": "gnews-tvanime",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 12,
-   "categories": [],
-   "works": [
-    "てつりょー!"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "アニメイトタイムズ",
-     "sourceId": "gnews-tvanime",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ROF9PSXBocHIza2NRTmFVVWNUdlJ6Y202enJneHFIRXg0ZjlPZXU1Q0pxU005S1RMTUhxcHRYZmxWWXdTbnAtSXlMSnllY25uSWJmVDV1MjllS1dHZ291bTVKZVNEMXh3UXpB?oc=5",
-     "via": "Googleニュース「TVアニメ 放送」"
     }
    ]
   }
